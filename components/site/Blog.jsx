@@ -180,17 +180,17 @@ function label(t) {
   return s.replace(/whatsapp/gi, 'WhatsApp').replace(/nom-004/gi, 'NOM-004').replace(/méxico/gi, 'México').replace(/excel/gi, 'Excel');
 }
 
-// "Sobre el autor" at the end of guides with a named author (lib/authors.js).
+// Author box at the end of guides with a named author (lib/authors.js). The name is the
+// heading; no label above it.
 function AuthorBox({ a }) {
   return (
-    <aside aria-labelledby="sobre-el-autor" style={{ marginTop: '56px', maxWidth: '720px', display: 'flex', flexWrap: 'wrap', gap: '20px', alignItems: 'flex-start', borderRadius: '24px', background: '#F2E9E5', padding: 'clamp(22px,3.5vw,32px)' }}>
-      <img src={a.image} width="88" height="88" alt={a.name} style={{ borderRadius: '18px', objectFit: 'cover', flex: '0 0 auto', background: '#FFFFFF' }} />
+    <aside aria-labelledby="autor-nombre" style={{ marginTop: '56px', maxWidth: '720px', display: 'flex', flexWrap: 'wrap', gap: '20px', alignItems: 'flex-start', borderRadius: '24px', background: '#F2E9E5', padding: 'clamp(22px,3.5vw,32px)' }}>
+      <img src={a.image} width="88" height="88" alt="" loading="lazy" decoding="async" style={{ borderRadius: '16px', objectFit: 'cover', flex: '0 0 auto', background: '#FFFFFF' }} />
       <div style={{ flex: '1 1 260px', minWidth: 0 }}>
-        <p id="sobre-el-autor" style={{ margin: 0, fontSize: '13px', fontWeight: 600, letterSpacing: '0.04em', textTransform: 'uppercase', color: '#4B5D69' }}>Sobre el autor</p>
-        <p style={{ margin: '6px 0 0', fontSize: '18px', fontWeight: 600, color: '#0E2A3B' }}>
-          <a href={a.url} rel="author" style={{ color: 'inherit', textDecoration: 'none' }}>{a.name}</a>
-        </p>
-        <p style={{ margin: '2px 0 0', fontSize: '14px', color: '#4B5D69' }}>{a.role}</p>
+        <h2 id="autor-nombre" translate="no" style={{ margin: 0, fontSize: '20px', lineHeight: 1.3, letterSpacing: '-0.01em', fontWeight: 600, color: '#0E2A3B' }}>
+          <a href={a.url} rel="author" style={{ color: 'inherit', display: 'inline-block', padding: '9px 0', margin: '-9px 0' }}>{a.name}</a>
+        </h2>
+        <p style={{ margin: '4px 0 0', fontSize: '14px', color: '#4B5D69' }}>{a.role}</p>
         <p style={{ margin: '12px 0 0', fontSize: '15px', lineHeight: 1.6, color: '#33495A' }}>{a.bio}</p>
         <p style={{ margin: '10px 0 0', fontSize: '14px', lineHeight: 1.6, color: '#4B5D69' }}>{a.method}</p>
       </div>
@@ -242,9 +242,9 @@ export function BlogPost({ post, index }) {
           <p style={{ margin: '18px 0 0', fontSize: '18px', lineHeight: 1.6, color: '#33495A', maxWidth: '700px' }}>{post.lead}</p>
           <p style={{ margin: '22px 0 0', fontSize: '14px', color: '#4B5D69', display: 'flex', flexWrap: 'wrap', gap: '6px 18px' }}>
             {author ? (
-              <a href={author.url} rel="author" style={{ color: '#0E2A3B', fontWeight: 500, display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
-                <img src={author.image} width="28" height="28" alt="" style={{ borderRadius: '999px', objectFit: 'cover' }} />
-                Por {author.name}
+              <a href={author.url} rel="author" style={{ color: '#0E2A3B', fontWeight: 500, display: 'inline-flex', alignItems: 'center', gap: '8px', minHeight: '44px', margin: '-8px 0' }}>
+                <img src={author.image} width="28" height="28" alt="" decoding="async" style={{ borderRadius: '999px', objectFit: 'cover' }} />
+                <span>Por <span translate="no">{author.name}</span></span>
               </a>
             ) : (
               <a href="/quien-lo-hace/" rel="author" style={{ color: '#0E2A3B', fontWeight: 500 }}>

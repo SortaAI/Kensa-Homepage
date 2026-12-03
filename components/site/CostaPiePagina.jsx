@@ -128,7 +128,7 @@ export default class CostaPiePagina extends Logic {
                     {' '}
                     <div>
                       {' '}
-                      <h2 style={{ margin: '0 0 12px', fontSize: '13px', fontWeight: '500', color: '#5F707B' }}>
+                      <h2 style={{ margin: '0 0 12px', fontSize: '13px', fontWeight: '500', color: '#4B5D69' }}>
                         {c?.title}
                       </h2>{' '}
                       <ul
@@ -215,7 +215,7 @@ export default class CostaPiePagina extends Logic {
                 </a>
               </span>{' '}
             </div>{' '}
-            <p style={{ margin: '12px 0 0', fontSize: '12px', color: '#5F707B' }}>
+            <p style={{ margin: '12px 0 0', fontSize: '12px', color: '#4B5D69' }}>
               {'Kensa trata los datos por cuenta de cada clínica. La clínica sigue siendo la responsable de ellos.'}
             </p>{' '}
           </div>{' '}

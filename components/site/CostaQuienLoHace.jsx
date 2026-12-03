@@ -218,7 +218,7 @@ export default class CostaQuienLoHace extends Logic {
                 }}
               >
                 {' '}
-                <span style={{ fontSize: '13px', fontWeight: '500', color: '#5F707B' }}>{'Escuchar'}</span>{' '}
+                <span style={{ fontSize: '13px', fontWeight: '500', color: '#4B5D69' }}>{'Escuchar'}</span>{' '}
                 <span style={{ fontSize: '18px', fontWeight: '600', letterSpacing: '-0.01em' }}>
                   {'Hablo antes de vender.'}
                 </span>{' '}
@@ -240,7 +240,7 @@ export default class CostaQuienLoHace extends Logic {
                 }}
               >
                 {' '}
-                <span style={{ fontSize: '13px', fontWeight: '500', color: '#5F707B' }}>{'Claridad'}</span>{' '}
+                <span style={{ fontSize: '13px', fontWeight: '500', color: '#4B5D69' }}>{'Claridad'}</span>{' '}
                 <span style={{ fontSize: '18px', fontWeight: '600', letterSpacing: '-0.01em' }}>
                   {'Digo lo que Kensa no hace.'}
                 </span>{' '}
@@ -260,7 +260,7 @@ export default class CostaQuienLoHace extends Logic {
                 }}
               >
                 {' '}
-                <span style={{ fontSize: '13px', fontWeight: '500', color: '#5F707B' }}>{'Cercanía'}</span>{' '}
+                <span style={{ fontSize: '13px', fontWeight: '500', color: '#4B5D69' }}>{'Cercanía'}</span>{' '}
                 <span style={{ fontSize: '18px', fontWeight: '600', letterSpacing: '-0.01em' }}>
                   {'En español y por WhatsApp.'}
                 </span>{' '}
