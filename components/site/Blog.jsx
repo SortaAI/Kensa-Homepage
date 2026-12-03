@@ -3,6 +3,7 @@ import { G } from '@/lib/gradients';
 import resourceIcons from '@/lib/resourceIcons.json';
 import BlogBrowser from './BlogBrowser';
 import { whatsapp } from '@/lib/contact';
+import { authorFor } from '@/lib/authors';
 
 // Guides link to WhatsApp with #whatsapp-<message key>; the number lives in lib/contact.js.
 const withWhatsApp = (html) => html.replace(/href="#whatsapp-([a-z]+)"/g, (_, k) => `href="${whatsapp(k)}" data-wa="guia"`);
@@ -179,6 +180,24 @@ function label(t) {
   return s.replace(/whatsapp/gi, 'WhatsApp').replace(/nom-004/gi, 'NOM-004').replace(/méxico/gi, 'México').replace(/excel/gi, 'Excel');
 }
 
+// "Sobre el autor" at the end of guides with a named author (lib/authors.js).
+function AuthorBox({ a }) {
+  return (
+    <aside aria-labelledby="sobre-el-autor" style={{ marginTop: '56px', maxWidth: '720px', display: 'flex', flexWrap: 'wrap', gap: '20px', alignItems: 'flex-start', borderRadius: '24px', background: '#F2E9E5', padding: 'clamp(22px,3.5vw,32px)' }}>
+      <img src={a.image} width="88" height="88" alt={a.name} style={{ borderRadius: '18px', objectFit: 'cover', flex: '0 0 auto', background: '#FFFFFF' }} />
+      <div style={{ flex: '1 1 260px', minWidth: 0 }}>
+        <p id="sobre-el-autor" style={{ margin: 0, fontSize: '13px', fontWeight: 600, letterSpacing: '0.04em', textTransform: 'uppercase', color: '#4B5D69' }}>Sobre el autor</p>
+        <p style={{ margin: '6px 0 0', fontSize: '18px', fontWeight: 600, color: '#0E2A3B' }}>
+          <a href={a.url} rel="author" style={{ color: 'inherit', textDecoration: 'none' }}>{a.name}</a>
+        </p>
+        <p style={{ margin: '2px 0 0', fontSize: '14px', color: '#4B5D69' }}>{a.role}</p>
+        <p style={{ margin: '12px 0 0', fontSize: '15px', lineHeight: 1.6, color: '#33495A' }}>{a.bio}</p>
+        <p style={{ margin: '10px 0 0', fontSize: '14px', lineHeight: 1.6, color: '#4B5D69' }}>{a.method}</p>
+      </div>
+    </aside>
+  );
+}
+
 export function BlogPost({ post, index }) {
   const all = flatEntries(index);
   const me = all.find((e) => e.slug === post.slug);
@@ -186,6 +205,7 @@ export function BlogPost({ post, index }) {
   // Guides can carry FAQs (post.faqs: [[question, answer], ...]); they are shown at the end
   // and repeated as FAQPage structured data by the page, so both always match.
   const faqs = post.faqs || [];
+  const author = authorFor(post);
   const tocItems = faqs.length ? [...post.toc, ['#preguntas-frecuentes', 'Preguntas frecuentes']] : post.toc;
   const toc = tocItems.map(([href, label]) => (
     <a key={href} href={href}>
@@ -221,9 +241,16 @@ export function BlogPost({ post, index }) {
           </h1>
           <p style={{ margin: '18px 0 0', fontSize: '18px', lineHeight: 1.6, color: '#33495A', maxWidth: '700px' }}>{post.lead}</p>
           <p style={{ margin: '22px 0 0', fontSize: '14px', color: '#4B5D69', display: 'flex', flexWrap: 'wrap', gap: '6px 18px' }}>
-            <a href="/quien-lo-hace/" rel="author" style={{ color: '#0E2A3B', fontWeight: 500 }}>
-              Equipo de Kensa
-            </a>
+            {author ? (
+              <a href={author.url} rel="author" style={{ color: '#0E2A3B', fontWeight: 500, display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
+                <img src={author.image} width="28" height="28" alt="" style={{ borderRadius: '999px', objectFit: 'cover' }} />
+                Por {author.name}
+              </a>
+            ) : (
+              <a href="/quien-lo-hace/" rel="author" style={{ color: '#0E2A3B', fontWeight: 500 }}>
+                Equipo de Kensa
+              </a>
+            )}
             {meta.map((t) => (
               <span key={t}>{t}</span>
             ))}
@@ -260,6 +287,7 @@ export function BlogPost({ post, index }) {
                 ))}
               </section>
             ) : null}
+            {author ? <AuthorBox a={author} /> : null}
             {related ? (
               <div
                 className="kn-prose kn-related"

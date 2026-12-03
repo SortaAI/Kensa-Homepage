@@ -3,6 +3,7 @@ import { readContent, postSlugs, readIndex } from '@/lib/content';
 import { buildMeta, shareImage, SITE } from '@/lib/seo';
 import JsonLd from '@/components/site/JsonLd';
 import { graph, breadcrumbs, faqPage } from '@/lib/schema';
+import { authorFor, authorSchema } from '@/lib/authors';
 
 export const dynamicParams = false;
 
@@ -14,12 +15,13 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const post = readContent('recursos', `${slug}.json`);
   const iso = post.dates.map((d) => d.iso).filter(Boolean).sort();
+  const author = authorFor(post);
   return buildMeta({
     path: `/recursos/${slug}/`,
     title: post.seoTitle || `${post.title} | Kensa`,
     description: post.description || post.lead,
     type: 'article',
-    extra: { publishedTime: iso[0], modifiedTime: iso[iso.length - 1], authors: ['Equipo de Kensa'], section: post.label },
+    extra: { publishedTime: iso[0], modifiedTime: iso[iso.length - 1], authors: [author ? author.name : 'Equipo de Kensa'], section: post.label },
   });
 }
 
@@ -30,6 +32,7 @@ export default async function Page({ params }) {
   const group = index.groups.find((g) => g.entries.some((e) => e.slug === slug));
   const iso = post.dates.map((d) => d.iso).filter(Boolean).sort();
   const url = `${SITE}/recursos/${slug}/`;
+  const author = authorFor(post);
   const article = {
     '@type': 'BlogPosting',
     '@id': `${url}#article`,
@@ -42,7 +45,7 @@ export default async function Page({ params }) {
     dateModified: iso[iso.length - 1],
     inLanguage: 'es-MX',
     articleSection: group ? group.title : undefined,
-    author: { '@type': 'Organization', name: 'Equipo de Kensa', url: `${SITE}/quien-lo-hace/` },
+    author: author ? authorSchema(author) : { '@type': 'Organization', name: 'Equipo de Kensa', url: `${SITE}/quien-lo-hace/` },
     publisher: { '@id': `${SITE}/#organization` },
   };
   // HowTo for step-by-step guides (post.howto: { name, steps: [[name, text], ...] }).
