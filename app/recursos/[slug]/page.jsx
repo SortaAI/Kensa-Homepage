@@ -40,7 +40,8 @@ export default async function Page({ params }) {
     description: post.description || post.lead,
     url,
     mainEntityOfPage: url,
-    image: `${SITE}${shareImage(`/recursos/${slug}/`)}`,
+    // Download previews (post.images) go first so image search can tie them to the article.
+    image: [...(post.images || []).map((src) => `${SITE}${src}`), `${SITE}${shareImage(`/recursos/${slug}/`)}`],
     datePublished: iso[0],
     dateModified: iso[iso.length - 1],
     inLanguage: 'es-MX',
