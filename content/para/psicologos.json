@@ -1,0 +1,61 @@
+{
+  "slug": "psicologos",
+  "label": "Psicólogos",
+  "title": "Agenda y formatos para tu consultorio de psicología",
+  "lead": "En psicología, el primer mensaje suele ser el más difícil para el paciente. Kensa ordena las solicitudes de WhatsApp, la agenda de sesiones y los formatos de primera vez, para que tú o tu recepción respondan a tiempo sin mezclar la consulta con el celular personal.",
+  "intro": "Mira el flujo con datos de ejemplo y revisa si encaja con la forma en que trabajas.",
+  "body": "<h2 id=\"una-ruta-clara-desde-el-primer-mensaje\">Una ruta clara desde el primer mensaje</h2>\n<p>Muchas personas escriben fuera de horario o con dudas sobre costos, modalidad y disponibilidad. El asistente ofrece un menú para agendar, reagendar o pedir atención de una persona. Las solicitudes de cita requieren confirmación de tu equipo: no es un chatbot con IA ni da orientación clínica. (<a href=\"/funciones/asistente-de-whatsapp/\">Asistente de WhatsApp</a>)</p>\n<p>Cuando alguien necesita hablar con una persona, la conversación pasa a la bandeja compartida, donde se ve qué está pendiente y quién ya contestó. (<a href=\"/funciones/mensajes/\">Mensajes</a>)</p>\n<h2 id=\"sesiones-frecuentes-sin-perder-el-hilo\">Sesiones frecuentes sin perder el hilo</h2>\n<p>Si atiendes a tus pacientes cada semana o cada quince días, la agenda respeta tu horario, la duración de cada sesión y tus días cerrados, y avisa al paciente cuando confirmas. (<a href=\"/funciones/agenda/\">Agenda</a>)</p>\n<p>Cuando alguien cancela, recepción puede ofrecer el espacio en orden a hasta cinco personas de la lista de espera, una por una. No es una garantía de ocupar cada cancelación, pero evita repartir el mismo horario a varias personas a la vez. (<a href=\"/funciones/lista-de-espera/\">Lista de espera</a>)</p>\n<h2 id=\"cuestionarios-y-consentimientos-antes-de-la-primera-sesion\">Cuestionarios y consentimientos antes de la primera sesión</h2>\n<p>Puedes subir tus propios formatos, por ejemplo un cuestionario de primera vez, un consentimiento informado o tu aviso de privacidad, y revisar los campos antes de usarlos. (<a href=\"/funciones/tus-propios-formatos/\">Tus propios formatos</a>)</p>\n<p>El paciente los llena y firma desde su celular antes de llegar, y tú los revisas antes de la sesión. Kensa no interpreta las respuestas ni sustituye tu valoración profesional. (<a href=\"/funciones/formatos-en-el-celular/\">Formatos en el celular</a>)</p>\n<h2 id=\"privacidad-decide-que-se-guarda-y-cuanto-tiempo\">Privacidad: decide qué se guarda y cuánto tiempo</h2>\n<p>La información de salud mental es especialmente sensible. Las conversaciones se quedan en la cuenta de la clínica, puedes borrar una conversación si el paciente lo pide y elegir cuánto tiempo se guardan los chats. (<a href=\"/funciones/mensajes/\">Mensajes</a>)</p>\n<p>Kensa es una herramienta de recepción, agenda y documentos. No es un expediente psicológico completo ni un espacio para notas de sesión: revisa en la demo qué parte de tu proceso quieres llevar aquí y cuál no.</p>\n<h2 id=\"que-revisar-en-la-demostracion\">Qué revisar en la demostración</h2>\n<ul><li><strong>El primer contacto:</strong> qué ve el paciente al escribir y cuándo responde una persona.</li><li><strong>Las sesiones:</strong> cómo se agenda y se reagenda una sesión frecuente.</li><li><strong>El formato:</strong> cómo queda tu cuestionario de primera vez en el celular.</li><li><strong>La privacidad:</strong> quién del equipo ve cada conversación y cuánto tiempo se conserva.</li></ul>\n<p>La oferta para clínicas fundadoras incluye 45 días sin costo y después un precio fundador por sede más IVA, reducido mientras continúes con Kensa. El importe y las condiciones se confirman por escrito durante la demostración. (<a href=\"/precios/\">Precios</a>)</p>",
+  "cta": "Solicitar una demo para mi consultorio",
+  "microcopy": "Comparte únicamente datos de contacto de tu consultorio. No incluyas nombres ni información de pacientes.",
+  "links": [
+    [
+      "Cómo funciona",
+      "/como-funciona/"
+    ],
+    [
+      "Agenda",
+      "/funciones/agenda/"
+    ],
+    [
+      "Tus propios formatos",
+      "/funciones/tus-propios-formatos/"
+    ],
+    [
+      "Formatos en el celular",
+      "/funciones/formatos-en-el-celular/"
+    ],
+    [
+      "Lista de espera",
+      "/funciones/lista-de-espera/"
+    ],
+    [
+      "Precios",
+      "/precios/"
+    ],
+    [
+      "Consentimiento informado",
+      "/recursos/consentimiento-informado-formato/"
+    ],
+    [
+      "Aviso de privacidad para consultorios",
+      "/recursos/aviso-privacidad-consultorio-medico/"
+    ]
+  ],
+  "flow": {
+    "msg": "Hola, quisiera agendar una primera sesión. ¿Tienen horario por la tarde?",
+    "request": "Primera sesión · jueves, 6:00 p. m.",
+    "docs": [
+      "Cuestionario de primera vez",
+      "Consentimiento informado",
+      "Aviso de privacidad"
+    ]
+  },
+  "shot": {
+    "src": "/img/iphone-whatsapp-asistente.webp",
+    "alt": "Conversación de WhatsApp en la que el asistente de la clínica ofrece agendar, reagendar o hablar con el doctor",
+    "caption": "El asistente ofrece opciones fijas. Tu equipo confirma cada cita.",
+    "before": 1,
+    "w": 1086,
+    "h": 2234
+  }
+}

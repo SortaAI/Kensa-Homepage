@@ -1,0 +1,61 @@
+{
+  "slug": "pediatras",
+  "label": "Pediatras",
+  "title": "Recepción para pediatras, pensada para mamás y papás",
+  "lead": "En pediatría quien escribe, agenda y firma casi nunca es el paciente. Kensa ordena las solicitudes de las familias por WhatsApp, la agenda y los formatos, para que recepción sepa qué falta antes de que el niño llegue al consultorio.",
+  "intro": "Mira el flujo con datos de ejemplo y revisa si encaja con tu consultorio.",
+  "body": "<h2 id=\"las-familias-escriben-a-cualquier-hora\">Las familias escriben a cualquier hora</h2>\n<p>Las mamás y los papás preguntan por horarios, vacunas, consultas de control y cambios de cita, muchas veces de noche. El asistente ofrece un menú para agendar, reagendar o pedir atención de una persona. Las solicitudes de cita requieren confirmación de tu equipo: no es un chatbot con IA ni da orientación clínica. (<a href=\"/funciones/asistente-de-whatsapp/\">Asistente de WhatsApp</a>)</p>\n<p>Una duda sobre síntomas no se resuelve en el menú: cuando hace falta una persona, la conversación pasa a la bandeja de tu equipo, que decide cómo responder. (<a href=\"/funciones/mensajes/\">Mensajes</a>)</p>\n<h2 id=\"la-ficha-del-nino-llenada-antes-de-llegar\">La ficha del niño, llenada antes de llegar</h2>\n<p>La madre, el padre o el tutor pueden completar desde su celular la ficha de identificación, los antecedentes y los datos de contacto antes de la primera consulta. Así no llenan papeles con el niño en brazos en la sala de espera. (<a href=\"/funciones/formatos-en-el-celular/\">Formatos en el celular</a>)</p>\n<p>Los datos compartidos se completan entre los formatos del paquete de esa visita, por ejemplo el nombre del menor y del responsable. No se copian respuestas de otras consultas ni de otros pacientes. (<a href=\"/funciones/autollenado/\">Autollenado</a>)</p>\n<h2 id=\"consentimientos-firmados-por-quien-corresponde\">Consentimientos firmados por quien corresponde</h2>\n<p>Puedes subir tus propios formatos de consentimiento y revisar los campos antes de enviarlos. (<a href=\"/funciones/tus-propios-formatos/\">Tus propios formatos</a>)</p>\n<p>Con menores de edad, la clínica debe confirmar quién firma: la madre, el padre o el tutor legal. Kensa registra la firma en el formato, pero la verificación de la identidad y la representación sigue siendo responsabilidad de tu equipo.</p>\n<h2 id=\"controles-de-nino-sano-y-espacios-que-se-liberan\">Controles de niño sano y espacios que se liberan</h2>\n<p>La agenda respeta tus horarios, la duración de cada tipo de cita y tus días cerrados. Cuando una familia cancela, recepción puede ofrecer el espacio en orden a la lista de espera, con diez minutos para responder dentro del horario de la clínica. (<a href=\"/funciones/lista-de-espera/\">Lista de espera</a>)</p>\n<h2 id=\"que-revisar-en-la-demostracion\">Qué revisar en la demostración</h2>\n<ul><li><strong>La solicitud:</strong> qué recibe recepción cuando escribe una familia.</li><li><strong>La ficha:</strong> cómo se capturan los datos del menor y del responsable.</li><li><strong>La firma:</strong> cómo queda registrado quién firmó el consentimiento.</li><li><strong>La cancelación:</strong> cómo se ofrece un espacio libre.</li></ul>\n<p>La oferta para clínicas fundadoras incluye 45 días sin costo y después un precio fundador por sede más IVA, reducido mientras continúes con Kensa. El importe y las condiciones se confirman por escrito durante la demostración. (<a href=\"/precios/\">Precios</a>)</p>",
+  "cta": "Solicitar una demo para mi consultorio pediátrico",
+  "microcopy": "Comparte únicamente datos de contacto de tu consultorio. No incluyas nombres ni información de pacientes.",
+  "links": [
+    [
+      "Cómo funciona",
+      "/como-funciona/"
+    ],
+    [
+      "Agenda",
+      "/funciones/agenda/"
+    ],
+    [
+      "Tus propios formatos",
+      "/funciones/tus-propios-formatos/"
+    ],
+    [
+      "Formatos en el celular",
+      "/funciones/formatos-en-el-celular/"
+    ],
+    [
+      "Lista de espera",
+      "/funciones/lista-de-espera/"
+    ],
+    [
+      "Precios",
+      "/precios/"
+    ],
+    [
+      "Ficha de identificación del paciente",
+      "/recursos/ficha-identificacion-paciente/"
+    ],
+    [
+      "Consentimiento informado",
+      "/recursos/consentimiento-informado-formato/"
+    ]
+  ],
+  "flow": {
+    "msg": "Hola, ¿tienen espacio esta semana para la consulta de control de mi hija?",
+    "request": "Consulta de control · martes, 9:30 a. m.",
+    "docs": [
+      "Ficha de identificación",
+      "Antecedentes",
+      "Consentimiento del tutor"
+    ]
+  },
+  "shot": {
+    "src": "/img/hero-iphone-paciente.webp",
+    "alt": "Celular con la ficha de identificación lista para llenarse antes de la consulta",
+    "caption": "La familia llena la ficha desde su celular antes de llegar.",
+    "before": 1,
+    "w": 543,
+    "h": 1117
+  }
+}

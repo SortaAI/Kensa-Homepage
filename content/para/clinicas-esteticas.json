@@ -1,0 +1,61 @@
+{
+  "slug": "clinicas-esteticas",
+  "label": "Clínicas estéticas",
+  "title": "Agenda y consentimientos para tu clínica estética",
+  "lead": "En una clínica estética casi todo empieza en WhatsApp: precios, promociones, disponibilidad y dudas antes de reservar. Kensa ordena esas conversaciones, la agenda y los formatos, para que cada tratamiento llegue con su cuestionario y su consentimiento firmados.",
+  "intro": "Mira el flujo con datos de ejemplo y revisa si encaja con tu clínica.",
+  "body": "<h2 id=\"de-la-pregunta-por-whatsapp-a-la-cita-confirmada\">De la pregunta por WhatsApp a la cita confirmada</h2>\n<p>El asistente ofrece un menú para agendar, reagendar o pedir atención de una persona. Las solicitudes de cita requieren confirmación de tu equipo: no es un chatbot con IA ni da orientación clínica. (<a href=\"/funciones/asistente-de-whatsapp/\">Asistente de WhatsApp</a>)</p>\n<p>Las preguntas sobre un tratamiento, contraindicaciones o resultados las atiende tu equipo desde la bandeja compartida, donde se ve quién ya contestó. (<a href=\"/funciones/mensajes/\">Mensajes</a>)</p>\n<h2 id=\"cuestionario-previo-y-consentimiento-antes-de-llegar\">Cuestionario previo y consentimiento, antes de llegar</h2>\n<p>Puedes subir tus propios formatos, por ejemplo el cuestionario previo, un consentimiento para toxina botulínica, rellenos o láser, y la autorización de fotografías, y revisar los campos antes de usarlos. (<a href=\"/funciones/tus-propios-formatos/\">Tus propios formatos</a>)</p>\n<p>La paciente los llena y firma desde su celular antes de la cita, y recepción ve qué está listo y qué falta. La clínica revisa que cada consentimiento corresponda al tratamiento y a sus obligaciones. (<a href=\"/funciones/formatos-en-el-celular/\">Formatos en el celular</a>)</p>\n<h2 id=\"documentos-que-no-cambian-despues-de-firmarse\">Documentos que no cambian después de firmarse</h2>\n<p>Cuando un documento está firmado, se puede sellar para que no cambie después y conservarlo con la cita. (<a href=\"/funciones/expedientes-sellados/\">Expedientes sellados</a>)</p>\n<h2 id=\"cancelaciones-que-no-dejan-la-cabina-vacia\">Cancelaciones que no dejan la cabina vacía</h2>\n<p>Recepción puede ordenar hasta cinco candidatos de la lista de espera y ofrecer el espacio uno por uno, con diez minutos para responder dentro del horario de la clínica. (<a href=\"/funciones/lista-de-espera/\">Lista de espera</a>)</p>\n<p>Si necesitas venta de paquetes, inventario o comisiones, pregunta en la demo qué está disponible hoy: Kensa se concentra en recepción, agenda y documentos.</p>\n<h2 id=\"que-revisar-en-la-demostracion\">Qué revisar en la demostración</h2>\n<ul><li><strong>La solicitud:</strong> qué recibe recepción y quién confirma.</li><li><strong>El consentimiento:</strong> cómo se prepara uno por tratamiento.</li><li><strong>La firma:</strong> cómo se firma y se sella el documento.</li><li><strong>La cancelación:</strong> cómo se ofrece un espacio libre.</li></ul>\n<p>La oferta para clínicas fundadoras incluye 45 días sin costo y después un precio fundador por sede más IVA, reducido mientras continúes con Kensa. El importe y las condiciones se confirman por escrito durante la demostración. (<a href=\"/precios/\">Precios</a>)</p>",
+  "cta": "Solicitar una demo para mi clínica",
+  "microcopy": "Comparte únicamente datos de contacto de tu clínica. No incluyas nombres ni información de pacientes.",
+  "links": [
+    [
+      "Cómo funciona",
+      "/como-funciona/"
+    ],
+    [
+      "Agenda",
+      "/funciones/agenda/"
+    ],
+    [
+      "Tus propios formatos",
+      "/funciones/tus-propios-formatos/"
+    ],
+    [
+      "Formatos en el celular",
+      "/funciones/formatos-en-el-celular/"
+    ],
+    [
+      "Lista de espera",
+      "/funciones/lista-de-espera/"
+    ],
+    [
+      "Precios",
+      "/precios/"
+    ],
+    [
+      "Consentimiento informado",
+      "/recursos/consentimiento-informado-formato/"
+    ],
+    [
+      "Firma electrónica de pacientes",
+      "/recursos/firma-electronica-pacientes-consultorio/"
+    ]
+  ],
+  "flow": {
+    "msg": "Hola, quiero agendar una valoración para un tratamiento facial.",
+    "request": "Valoración · jueves, 4:00 p. m.",
+    "docs": [
+      "Cuestionario previo",
+      "Consentimiento del tratamiento",
+      "Autorización de fotografías"
+    ]
+  },
+  "shot": {
+    "src": "/img/combo-firma.webp",
+    "alt": "Documento sellado con su huella digital, junto a la ventana para comprobar que el registro no cambió",
+    "caption": "Al firmar, los documentos quedan sellados y se puede comprobar que no cambiaron.",
+    "before": 2,
+    "w": 1880,
+    "h": 1300
+  }
+}

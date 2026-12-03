@@ -131,7 +131,10 @@ export function BlogIndex({ index }) {
         <div className="kn-for">
           <p>
             <strong>¿Quieres ver cómo se resuelve en tu clínica?</strong> Explora el flujo de recepción para{' '}
-            <a href="/para/consultorios-medicos/">consultorios médicos</a> y <a href="/para/clinicas-dentales/">clínicas dentales</a>.
+            <a href="/para/consultorios-medicos/">consultorios médicos</a>, <a href="/para/clinicas-dentales/">clínicas dentales</a>,{' '}
+            <a href="/para/psicologos/">psicólogos</a>, <a href="/para/pediatras/">pediatras</a>, <a href="/para/ginecologos/">ginecólogos</a>,{' '}
+            <a href="/para/dermatologos/">dermatólogos</a>, <a href="/para/fisioterapeutas/">fisioterapeutas</a>,{' '}
+            <a href="/para/nutriologos/">nutriólogos</a> y <a href="/para/clinicas-esteticas/">clínicas estéticas</a>.
           </p>
         </div>
       </section>

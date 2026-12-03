@@ -1,0 +1,60 @@
+{
+  "slug": "dermatologos",
+  "label": "Dermatólogos",
+  "title": "Recepción para dermatología, de la consulta al procedimiento",
+  "lead": "En dermatología se mezclan consultas, revisiones y procedimientos, cada uno con su duración y sus documentos. Kensa conecta WhatsApp, la agenda y los formatos para que recepción sepa qué cita es cuál y qué falta antes de cada una.",
+  "intro": "Mira el flujo con datos de ejemplo y revisa si encaja con tu consultorio.",
+  "body": "<h2 id=\"muchas-solicitudes-un-solo-lugar-para-atenderlas\">Muchas solicitudes, un solo lugar para atenderlas</h2>\n<p>El asistente ofrece un menú para agendar, reagendar o pedir atención de una persona. Las solicitudes de cita requieren confirmación de tu equipo: no es un chatbot con IA ni da orientación clínica. (<a href=\"/funciones/asistente-de-whatsapp/\">Asistente de WhatsApp</a>)</p>\n<p>Las fotos de lesiones o las dudas clínicas no se resuelven en el menú: la conversación pasa a la bandeja de tu equipo, que decide qué responder y cuándo agendar. (<a href=\"/funciones/mensajes/\">Mensajes</a>)</p>\n<h2 id=\"una-agenda-con-lista-de-espera\">Una agenda con lista de espera</h2>\n<p>Si tu agenda se llena con semanas de anticipación, cada cancelación cuenta. Recepción puede ordenar hasta cinco candidatos y ofrecer el espacio uno por uno, con diez minutos para responder dentro del horario de la clínica. Es un proceso controlado, no una garantía de ocupar cada cancelación. (<a href=\"/funciones/lista-de-espera/\">Lista de espera</a>)</p>\n<h2 id=\"un-consentimiento-para-cada-procedimiento\">Un consentimiento para cada procedimiento</h2>\n<p>Puedes subir tus propios formatos, por ejemplo consentimientos para crioterapia, biopsia, láser o peeling, y revisar los campos detectados antes de usarlos. (<a href=\"/funciones/tus-propios-formatos/\">Tus propios formatos</a>)</p>\n<p>Cada visita lleva su propio paquete de documentos. El paciente los llena y firma desde su celular antes de llegar, y recepción ve qué está listo y qué falta. (<a href=\"/funciones/preparar-visitas/\">Preparar visitas</a>)</p>\n<h2 id=\"que-no-hace-kensa\">Qué no hace Kensa</h2>\n<p>Kensa se concentra en recepción, agenda y documentos. No es un sistema para guardar y comparar fotografías clínicas ni para dar seguimiento a lesiones: si eso es central para ti, revísalo en la demo antes de decidir.</p>\n<h2 id=\"que-revisar-en-la-demostracion\">Qué revisar en la demostración</h2>\n<ul><li><strong>La solicitud:</strong> qué recibe recepción y quién confirma.</li><li><strong>Los tipos de cita:</strong> cómo se distingue una consulta de un procedimiento.</li><li><strong>El consentimiento:</strong> cómo se prepara uno por procedimiento.</li><li><strong>La cancelación:</strong> cómo se ofrece un espacio libre.</li></ul>\n<p>La oferta para clínicas fundadoras incluye 45 días sin costo y después un precio fundador por sede más IVA, reducido mientras continúes con Kensa. El importe y las condiciones se confirman por escrito durante la demostración. (<a href=\"/precios/\">Precios</a>)</p>",
+  "cta": "Solicitar una demo para mi consultorio",
+  "microcopy": "Comparte únicamente datos de contacto de tu consultorio. No incluyas nombres ni información de pacientes.",
+  "links": [
+    [
+      "Cómo funciona",
+      "/como-funciona/"
+    ],
+    [
+      "Agenda",
+      "/funciones/agenda/"
+    ],
+    [
+      "Tus propios formatos",
+      "/funciones/tus-propios-formatos/"
+    ],
+    [
+      "Formatos en el celular",
+      "/funciones/formatos-en-el-celular/"
+    ],
+    [
+      "Lista de espera",
+      "/funciones/lista-de-espera/"
+    ],
+    [
+      "Precios",
+      "/precios/"
+    ],
+    [
+      "Consentimiento informado",
+      "/recursos/consentimiento-informado-formato/"
+    ],
+    [
+      "Cubrir cancelaciones",
+      "/recursos/cubrir-cancelaciones-citas-medicas/"
+    ]
+  ],
+  "flow": {
+    "msg": "Hola, ¿tienen lugar para una consulta? Quiero que revisen un lunar.",
+    "request": "Consulta dermatológica · viernes, 12:30 p. m.",
+    "docs": [
+      "Ficha de identificación",
+      "Consentimiento informado"
+    ]
+  },
+  "shot": {
+    "src": "/img/pantalla-ofrecer-horario.webp",
+    "alt": "Pantalla para ofrecer un horario libre a dos pacientes de la lista de espera, en orden",
+    "caption": "Cuando alguien cancela, recepción elige a quién ofrecer el espacio y en qué orden.",
+    "before": 2,
+    "w": 612,
+    "h": 1310
+  }
+}
