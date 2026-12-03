@@ -1,0 +1,61 @@
+{
+  "slug": "fisioterapeutas",
+  "label": "Fisioterapeutas",
+  "title": "Agenda y formatos para fisioterapia, sesión tras sesión",
+  "lead": "Un tratamiento de fisioterapia son muchas citas, y cada una puede moverse. Kensa ordena las solicitudes de WhatsApp, la agenda y la valoración inicial, para que tu equipo pase menos tiempo reacomodando horarios y más tiempo con los pacientes.",
+  "intro": "Mira el flujo con datos de ejemplo y revisa si encaja con tu clínica.",
+  "body": "<h2 id=\"reagendar-sin-perseguir-mensajes\">Reagendar sin perseguir mensajes</h2>\n<p>Un paciente que no puede llegar a su sesión de mañana escribe por WhatsApp. El asistente ofrece un menú para agendar, reagendar o pedir atención de una persona. Las solicitudes de cita requieren confirmación de tu equipo: no es un chatbot con IA ni da orientación clínica. (<a href=\"/funciones/asistente-de-whatsapp/\">Asistente de WhatsApp</a>)</p>\n<p>Todo tu equipo ve en la bandeja qué está pendiente y quién ya contestó, aunque haya varios fisioterapeutas atendiendo. (<a href=\"/funciones/mensajes/\">Mensajes</a>)</p>\n<h2 id=\"llena-los-huecos-que-deja-una-cancelacion\">Llena los huecos que deja una cancelación</h2>\n<p>En fisioterapia las cancelaciones de último momento son frecuentes. Recepción puede ordenar hasta cinco candidatos de la lista de espera y ofrecer el espacio uno por uno, con diez minutos para responder dentro del horario de la clínica. (<a href=\"/funciones/lista-de-espera/\">Lista de espera</a>)</p>\n<h2 id=\"la-valoracion-inicial-antes-de-la-primera-sesion\">La valoración inicial, antes de la primera sesión</h2>\n<p>Puedes subir tu propio formato de valoración inicial, cuestionario de dolor o consentimiento de tratamiento y revisar los campos antes de usarlo. (<a href=\"/funciones/tus-propios-formatos/\">Tus propios formatos</a>)</p>\n<p>El paciente responde desde su celular antes de llegar, y tú confirmas en la primera sesión lo que reportó. Lo que llena el paciente no sustituye tu evaluación. (<a href=\"/funciones/formatos-en-el-celular/\">Formatos en el celular</a>)</p>\n<h2 id=\"varios-fisioterapeutas-una-sola-recepcion\">Varios fisioterapeutas, una sola recepción</h2>\n<p>Si tu clínica tiene varios profesionales, cada persona entra con su propio usuario y su rol. La agenda evita empalmes y respeta los horarios que configuras. (<a href=\"/funciones/equipo-y-roles/\">Equipo y roles</a>)</p>\n<p>Si necesitas paquetes de sesiones, cobros o planes de ejercicio, pregunta en la demo qué está disponible hoy: Kensa se concentra en recepción, agenda y documentos.</p>\n<h2 id=\"que-revisar-en-la-demostracion\">Qué revisar en la demostración</h2>\n<ul><li><strong>El cambio de cita:</strong> qué pasa cuando un paciente pide reagendar.</li><li><strong>La serie de sesiones:</strong> cómo se agenda un tratamiento de varias semanas.</li><li><strong>La valoración:</strong> cómo queda tu formato en el celular.</li><li><strong>La cancelación:</strong> cómo se ofrece un espacio libre.</li></ul>\n<p>La oferta para clínicas fundadoras incluye 45 días sin costo y después un precio fundador por sede más IVA, reducido mientras continúes con Kensa. El importe y las condiciones se confirman por escrito durante la demostración. (<a href=\"/precios/\">Precios</a>)</p>",
+  "cta": "Solicitar una demo para mi clínica",
+  "microcopy": "Comparte únicamente datos de contacto de tu clínica. No incluyas nombres ni información de pacientes.",
+  "links": [
+    [
+      "Cómo funciona",
+      "/como-funciona/"
+    ],
+    [
+      "Agenda",
+      "/funciones/agenda/"
+    ],
+    [
+      "Tus propios formatos",
+      "/funciones/tus-propios-formatos/"
+    ],
+    [
+      "Formatos en el celular",
+      "/funciones/formatos-en-el-celular/"
+    ],
+    [
+      "Lista de espera",
+      "/funciones/lista-de-espera/"
+    ],
+    [
+      "Precios",
+      "/precios/"
+    ],
+    [
+      "Equipo y roles",
+      "/funciones/equipo-y-roles/"
+    ],
+    [
+      "Reducir inasistencias",
+      "/recursos/reducir-inasistencias-citas-medicas/"
+    ]
+  ],
+  "flow": {
+    "msg": "No voy a poder llegar mañana. ¿Puedo cambiar mi sesión?",
+    "action": "Reagendar",
+    "request": "Sesión reagendada · miércoles, 5:00 p. m.",
+    "docs": [
+      "Valoración inicial",
+      "Consentimiento de tratamiento"
+    ]
+  },
+  "shot": {
+    "src": "/img/pantalla-agenda-semana.webp",
+    "alt": "Agenda semanal con citas confirmadas y dos por confirmar",
+    "caption": "Una semana de sesiones, con las citas por confirmar marcadas aparte.",
+    "before": 1,
+    "w": 1880,
+    "h": 1348
+  }
+}

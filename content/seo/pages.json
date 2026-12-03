@@ -160,5 +160,47 @@
     "description": "Organiza WhatsApp, citas, lista de espera y formatos en la recepción de tu clínica dental. Revisa el alcance de Kensa en una demostración.",
     "og": "Conecta la recepción de tu clínica dental",
     "priority": 0.8
+  },
+  "/para/psicologos/": {
+    "title": "Software para psicólogos: agenda y WhatsApp | Kensa",
+    "description": "Organiza citas por WhatsApp, cuestionarios de primera sesión y consentimientos en tu consultorio de psicología. Tu equipo confirma cada cita. Solicita una demo.",
+    "og": "Agenda y formatos para tu consultorio de psicología",
+    "priority": 0.8
+  },
+  "/para/pediatras/": {
+    "title": "Software para pediatras: citas por WhatsApp | Kensa",
+    "description": "Atiende a mamás y papás por WhatsApp, confirma citas y envía la ficha del paciente y los consentimientos antes de la consulta pediátrica. Solicita una demo.",
+    "og": "Recepción para pediatras, pensada para mamás y papás",
+    "priority": 0.8
+  },
+  "/para/ginecologos/": {
+    "title": "Software para ginecólogos: agenda y formatos | Kensa",
+    "description": "Organiza citas por WhatsApp, historia clínica gineco-obstétrica y consentimientos en tu consultorio de ginecología, con privacidad. Solicita una demo de Kensa.",
+    "og": "Recepción para ginecología, del primer mensaje a la consulta",
+    "priority": 0.8
+  },
+  "/para/dermatologos/": {
+    "title": "Software para dermatólogos: citas y consentimientos | Kensa",
+    "description": "Organiza citas por WhatsApp, lista de espera y consentimientos por procedimiento en tu consultorio de dermatología. Tu equipo confirma cada cita. Solicita una demo.",
+    "og": "Recepción para dermatología, de la consulta al procedimiento",
+    "priority": 0.8
+  },
+  "/para/fisioterapeutas/": {
+    "title": "Software para fisioterapeutas: agenda y WhatsApp | Kensa",
+    "description": "Organiza sesiones de fisioterapia por WhatsApp, valoraciones iniciales y lista de espera en tu consultorio o clínica de rehabilitación. Solicita una demo de Kensa.",
+    "og": "Agenda y formatos para fisioterapia",
+    "priority": 0.8
+  },
+  "/para/nutriologos/": {
+    "title": "Software para nutriólogos: citas y cuestionarios | Kensa",
+    "description": "Organiza citas por WhatsApp, cuestionarios de primera vez y consultas de seguimiento en tu consultorio de nutrición. Tu equipo confirma cada cita. Solicita una demo.",
+    "og": "Agenda y cuestionarios para tu consulta de nutrición",
+    "priority": 0.8
+  },
+  "/para/clinicas-esteticas/": {
+    "title": "Software para clínicas estéticas y consentimientos | Kensa",
+    "description": "Organiza citas por WhatsApp, cuestionarios previos y consentimientos por tratamiento en tu clínica de medicina estética. Tu equipo confirma cada cita. Solicita una demo.",
+    "og": "Agenda y consentimientos para tu clínica estética",
+    "priority": 0.8
   }
 }

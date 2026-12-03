@@ -47,6 +47,22 @@ class Logic extends DCLogic {
           ],
         },
       ],
+      // Hand-added: one link per audience page (/para/), shown as a full-width row so the
+      // long list does not stretch one column.
+      spec: {
+        title: 'Para tu especialidad',
+        links: [
+          { t: 'Consultorios médicos', href: '/para/consultorios-medicos/' },
+          { t: 'Clínicas dentales', href: '/para/clinicas-dentales/' },
+          { t: 'Psicólogos', href: '/para/psicologos/' },
+          { t: 'Pediatras', href: '/para/pediatras/' },
+          { t: 'Ginecólogos', href: '/para/ginecologos/' },
+          { t: 'Dermatólogos', href: '/para/dermatologos/' },
+          { t: 'Fisioterapeutas', href: '/para/fisioterapeutas/' },
+          { t: 'Nutriólogos', href: '/para/nutriologos/' },
+          { t: 'Clínicas estéticas', href: '/para/clinicas-esteticas/' },
+          ],
+      },
     };
   }
 }
@@ -128,7 +144,7 @@ export default class CostaPiePagina extends Logic {
                     {' '}
                     <div>
                       {' '}
-                      <h2 style={{ margin: '0 0 12px', fontSize: '13px', fontWeight: '500', color: '#5F707B' }}>
+                      <h2 style={{ margin: '0 0 12px', fontSize: '13px', fontWeight: '500', color: '#4B5D69' }}>
                         {c?.title}
                       </h2>{' '}
                       <ul
@@ -182,6 +198,16 @@ export default class CostaPiePagina extends Logic {
                     </div>{' '}
                   </React.Fragment>
                 ))}{' '}
+                <div style={{ gridColumn: '1 / -1' }}>
+                  <h2 style={{ margin: '0 0 12px', fontSize: '13px', fontWeight: '500', color: '#4B5D69' }}>{v.spec?.title}</h2>
+                  <ul style={{ listStyle: 'none', margin: '0', padding: '0', columns: '3 150px', columnGap: '24px' }}>
+                    {(v.spec?.links || []).map((l) => (
+                      <li key={l.href} style={{ breakInside: 'avoid', padding: '5px 0' }}>
+                        <a href={l.href} style={{ textDecoration: 'none', color: '#0E2A3B' }}>{l.t}</a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>{' '}
             </div>{' '}
             <div
@@ -215,7 +241,7 @@ export default class CostaPiePagina extends Logic {
                 </a>
               </span>{' '}
             </div>{' '}
-            <p style={{ margin: '12px 0 0', fontSize: '12px', color: '#5F707B' }}>
+            <p style={{ margin: '12px 0 0', fontSize: '12px', color: '#4B5D69' }}>
               {'Kensa trata los datos por cuenta de cada clínica. La clínica sigue siendo la responsable de ellos.'}
             </p>{' '}
           </div>{' '}

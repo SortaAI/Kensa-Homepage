@@ -1,0 +1,60 @@
+{
+  "slug": "nutriologos",
+  "label": "Nutriólogos",
+  "title": "Agenda y cuestionarios para tu consulta de nutrición",
+  "lead": "En nutrición la primera consulta es larga y las siguientes llegan cada pocas semanas. Kensa ordena las solicitudes de WhatsApp, la agenda y los cuestionarios previos, para que la consulta se use en el plan y no en llenar papeles.",
+  "intro": "Mira el flujo con datos de ejemplo y revisa si encaja con tu consultorio.",
+  "body": "<h2 id=\"mensajes-ordenados-tambien-fuera-de-horario\">Mensajes ordenados, también fuera de horario</h2>\n<p>Muchas personas preguntan por costos, modalidad y horarios antes de decidirse. El asistente ofrece un menú para agendar, reagendar o pedir atención de una persona. Las solicitudes de cita requieren confirmación de tu equipo: no es un chatbot con IA ni da orientación clínica. (<a href=\"/funciones/asistente-de-whatsapp/\">Asistente de WhatsApp</a>)</p>\n<p>Las preguntas sobre el plan o la alimentación las responde una persona desde la bandeja compartida. (<a href=\"/funciones/mensajes/\">Mensajes</a>)</p>\n<h2 id=\"el-cuestionario-de-primera-vez-antes-de-llegar\">El cuestionario de primera vez, antes de llegar</h2>\n<p>Puedes subir tu propio cuestionario de hábitos, historia clínica nutricional o recordatorio de 24 horas y revisar los campos antes de usarlo. (<a href=\"/funciones/tus-propios-formatos/\">Tus propios formatos</a>)</p>\n<p>El paciente lo responde con calma desde su celular, y tú llegas a la consulta sabiendo qué revisar. Las respuestas del paciente no sustituyen tu evaluación ni tus mediciones. (<a href=\"/funciones/formatos-en-el-celular/\">Formatos en el celular</a>)</p>\n<h2 id=\"seguimientos-que-no-se-pierden\">Seguimientos que no se pierden</h2>\n<p>La agenda respeta tus horarios, la duración de cada tipo de consulta y tus días cerrados, y le avisa al paciente cuando confirmas. (<a href=\"/funciones/agenda/\">Agenda</a>)</p>\n<p>Cuando alguien cancela, recepción puede ofrecer el espacio en orden a la lista de espera, una persona a la vez. (<a href=\"/funciones/lista-de-espera/\">Lista de espera</a>)</p>\n<h2 id=\"que-no-hace-kensa\">Qué no hace Kensa</h2>\n<p>Kensa se concentra en recepción, agenda y documentos. No calcula planes de alimentación ni registra medidas antropométricas: si eso es parte central de tu flujo, revisa en la demo cómo convive Kensa con la herramienta que ya usas.</p>\n<h2 id=\"que-revisar-en-la-demostracion\">Qué revisar en la demostración</h2>\n<ul><li><strong>La solicitud:</strong> qué recibe recepción y quién confirma.</li><li><strong>El cuestionario:</strong> cómo queda en el celular del paciente.</li><li><strong>El seguimiento:</strong> cómo se agenda la siguiente consulta.</li><li><strong>La cancelación:</strong> cómo se ofrece un espacio libre.</li></ul>\n<p>La oferta para clínicas fundadoras incluye 45 días sin costo y después un precio fundador por sede más IVA, reducido mientras continúes con Kensa. El importe y las condiciones se confirman por escrito durante la demostración. (<a href=\"/precios/\">Precios</a>)</p>",
+  "cta": "Solicitar una demo para mi consultorio",
+  "microcopy": "Comparte únicamente datos de contacto de tu consultorio. No incluyas nombres ni información de pacientes.",
+  "links": [
+    [
+      "Cómo funciona",
+      "/como-funciona/"
+    ],
+    [
+      "Agenda",
+      "/funciones/agenda/"
+    ],
+    [
+      "Tus propios formatos",
+      "/funciones/tus-propios-formatos/"
+    ],
+    [
+      "Formatos en el celular",
+      "/funciones/formatos-en-el-celular/"
+    ],
+    [
+      "Lista de espera",
+      "/funciones/lista-de-espera/"
+    ],
+    [
+      "Precios",
+      "/precios/"
+    ],
+    [
+      "Preconsulta digital",
+      "/recursos/preconsulta-digital/"
+    ],
+    [
+      "Mensajes para confirmar citas",
+      "/recursos/mensajes-confirmar-citas-whatsapp/"
+    ]
+  ],
+  "flow": {
+    "msg": "Hola, me gustaría agendar mi primera consulta de nutrición.",
+    "request": "Primera consulta · sábado, 10:00 a. m.",
+    "docs": [
+      "Cuestionario de hábitos",
+      "Recordatorio de 24 horas"
+    ]
+  },
+  "shot": {
+    "src": "/img/laptop-preparar-visitas.webp",
+    "alt": "Pantalla de Preparar visitas con las próximas citas y el estado de sus documentos",
+    "caption": "Antes de cada día, ves qué citas tienen sus documentos listos.",
+    "before": 2,
+    "w": 1920,
+    "h": 1440
+  }
+}
