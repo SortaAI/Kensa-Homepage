@@ -54,8 +54,8 @@
     "priority": 0.7
   },
   "/funciones/agenda/": {
-    "title": "Agenda médica en línea con avisos por WhatsApp | Kensa",
-    "description": "Agenda para clínicas que evita empalmes, respeta tus días cerrados y le avisa al paciente por WhatsApp cuando confirmas su cita. Vista de día, semana y mes.",
+    "title": "Software de agenda médica en línea con WhatsApp | Kensa",
+    "description": "Software de agenda médica para consultorios en México: evita empalmes, respeta tus días cerrados y avisa al paciente por WhatsApp al confirmar. Vista de día, semana y mes.",
     "og": "Agenda médica con avisos por WhatsApp",
     "priority": 0.8
   },

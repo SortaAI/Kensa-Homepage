@@ -5,6 +5,7 @@ import { DCLogic, link } from '@/lib/dc';
 import CostaEncabezado from './CostaEncabezado';
 import CostaPiePagina from './CostaPiePagina';
 import WaNote from './WaNote';
+import { FAQ_FUNCIONES } from '@/lib/faqs';
 
 const CSS =
   'body{margin:0}\n/* motion */\n.kn-btn,.kn-ghost{transition:background-color .15s ease-out,border-color .15s ease-out,color .15s ease-out,transform .2s cubic-bezier(.16,1,.3,1),box-shadow .2s ease-out}\n.kn-btn:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(24,100,138,0.22)}\n.kn-btn:active{transform:translateY(0);box-shadow:0 2px 6px rgba(24,100,138,0.18);transition-duration:.08s}\n.kn-ghost:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(14,42,59,0.08)}\nli a > span[aria-hidden] svg{transition:transform .2s cubic-bezier(.16,1,.3,1)}\nli a:hover > span[aria-hidden] svg,li a:focus-visible > span[aria-hidden] svg{transform:translateX(3px)}\n.kn-card{transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s ease-out}\n.kn-card:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(14,42,59,0.10)}\nbutton[aria-expanded="true"] + *{animation:kn-open .3s cubic-bezier(.16,1,.3,1)}\n@keyframes kn-open{from{opacity:0;transform:translateY(-4px)}}\n[data-rv="pre"]{opacity:0;transform:translateY(14px)}\n[data-rv="in"]{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}\n@media (prefers-reduced-motion:reduce){[data-rv]{opacity:1 !important;transform:none !important}.kn-card:hover,.kn-btn:hover,.kn-ghost:hover,li a:hover > span[aria-hidden] svg{transform:none !important}button[aria-expanded="true"] + *{animation:none}}';
@@ -316,7 +317,7 @@ class Logic extends DCLogic {
         h: 1084,
         alt: 'Kensa en una laptop: la agenda semanal con citas confirmadas y por confirmar',
         maxw: '100%',
-        h1: 'Una agenda que conoce tus horarios.',
+        h1: 'Software de agenda médica que conoce tus horarios.',
         sub: 'Evita empalmes, respeta tus días cerrados y le avisa al paciente cuando confirmas.',
         facts: K([
           ['calendar', 'Vista de día, semana y mes'],
@@ -693,6 +694,7 @@ class Logic extends DCLogic {
     var full = Object.assign({}, f, {
       icon: I(order[idx][3]),
       hasNote: !!f.note,
+      faqs: FAQ_FUNCIONES[slug] || null,
       links: f.links.map(L),
       guides: (GUIDES[slug] || []).map(([t, g]) => ({ title: t, href: '/recursos/' + g + '/' })),
       maxw: f.maxw || '100%',
@@ -1656,7 +1658,7 @@ export default class FuncionPlantilla extends Logic {
               >
                 {' '}
                 <span
-                  style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '13px', color: '#5F707B' }}
+                  style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '13px', color: '#4B5D69' }}
                 >
                   <svg
                     aria-hidden={'true'}
@@ -1694,6 +1696,19 @@ export default class FuncionPlantilla extends Logic {
                 </p>{' '}
               </>
             ) : null}{' '}
+            {v.f?.faqs ? (
+              <section aria-labelledby={'funcion-faq'} style={{ marginTop: '56px', maxWidth: '760px' }}>
+                <h2 id={'funcion-faq'} style={{ margin: '0 0 12px', fontSize: 'clamp(24px,3vw,32px)', lineHeight: '1.2', fontWeight: '600' }}>
+                  {'Preguntas frecuentes'}
+                </h2>
+                {v.f.faqs.map(([q, a], i) => (
+                  <details key={i} className={'kn-faq'} style={{ borderTop: '1px solid #E3D9D3', padding: '4px 0' }}>
+                    <summary style={{ cursor: 'pointer', padding: '14px 0', fontSize: '17px', fontWeight: '500', lineHeight: '1.4' }}>{q}</summary>
+                    <p style={{ margin: '0 0 16px', fontSize: '16px', lineHeight: '1.6', color: '#33495A', maxWidth: '38em' }}>{a}</p>
+                  </details>
+                ))}
+              </section>
+            ) : null}
             <div
               style={{
                 marginTop: '32px',
