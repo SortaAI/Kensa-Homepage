@@ -1,16 +1,62 @@
 {
   "slug": "consultorios-medicos",
   "label": "Consultorios médicos",
-  "title": "Recepción para consultorios médicos, del mensaje al documento",
-  "lead": "Cuando una cita comienza en WhatsApp, cambia en la agenda y termina en varios formatos, recepción necesita saber qué sigue. Kensa conecta esos pasos para que tu equipo dé seguimiento sin reconstruir cada visita entre conversaciones y documentos.",
+  "title": "Software para consultorio médico",
+  "lead": "Kensa junta en un solo lugar las citas que llegan por WhatsApp, la agenda y los formatos que el paciente llena en su celular antes de la consulta. Tu equipo confirma cada cita y sabe qué falta para cada visita, sin reconstruirla entre chats y papeles.",
   "intro": "Mira el flujo con datos de ejemplo y revisa si encaja con la operación de tu consultorio.",
-  "body": "<h2 id=\"una-cita-necesita-mas-que-una-hora-disponible\">Una cita necesita más que una hora disponible</h2>\n<p>El paciente pregunta por un horario, alguien responde, recepción confirma y después llega la preparación de la visita. Si no está claro quién sigue cada pendiente, el equipo vuelve a revisar el chat o pregunta a otra persona.</p>\n<p>Kensa reúne la agenda, las solicitudes pendientes, los formatos y el seguimiento de recepción. La idea no es quitarle el control a tu equipo, sino darle un lugar más claro para trabajar.</p>\n<h2 id=\"whatsapp-con-una-ruta-hacia-recepcion\">WhatsApp con una ruta hacia recepción</h2>\n<p>El asistente presenta opciones para agendar, reagendar o pedir atención de una persona. Las solicitudes normales de cita requieren confirmación del equipo; no es un chatbot que interpreta cualquier consulta ni una herramienta de diagnóstico. (<a href=\"/funciones/asistente-de-whatsapp/\">Asistente de WhatsApp</a>)</p>\n<p>Cuando hace falta intervención humana, la conversación pasa a Mensajes. Así puedes separar el menú inicial de la atención que debe revisar tu equipo. (<a href=\"/funciones/asistente-de-whatsapp/\">Asistente</a>)</p>\n<h2 id=\"conserva-los-formatos-con-los-que-ya-trabajas\">Conserva los formatos con los que ya trabajas</h2>\n<p>Puedes partir de un PDF, escaneo o foto de hasta 20 páginas y revisar los campos detectados sobre el documento. La configuración es asistida: el equipo debe revisar los campos antes de usar el formato con pacientes. (<a href=\"/funciones/tus-propios-formatos/\">Tus propios formatos</a>)</p>\n<p>Los datos compartidos pueden completarse entre los formatos del paquete de esa visita. No se copian automáticamente respuestas de consultas anteriores ni entre pacientes. (<a href=\"/funciones/autollenado/\">Autollenado</a>)</p>\n<h2 id=\"da-seguimiento-a-un-espacio-que-se-libero\">Da seguimiento a un espacio que se liberó</h2>\n<p>La lista de espera permite que recepción ordene hasta cinco candidatos y envíe ofertas una por una, con diez minutos para responder durante el horario de la clínica. Es un proceso administrativo controlado, no una garantía de ocupar todas las cancelaciones. (<a href=\"/funciones/lista-de-espera/\">Lista de espera</a>)</p>\n<h2 id=\"para-quien-puede-encajar\">¿Para quién puede encajar?</h2>\n<p>Puede ser útil si tu equipo coordina citas por WhatsApp, usa formatos propios y necesita un seguimiento más claro entre recepción y profesionales. Si buscas reemplazar todo tu sistema clínico, revisa primero el alcance: no deberías asumir que una herramienta de recepción sustituye todas las funciones de un expediente o sistema administrativo.</p>\n<p>Durante la demo, muestra el recorrido que necesitas y pregunta qué está disponible hoy. Usa formatos en blanco, no expedientes reales.</p>\n<h2 id=\"que-revisar-en-la-demostracion\">Qué revisar en la demostración</h2>\n<ul><li><strong>La solicitud:</strong> Qué recibe recepción y quién confirma.</li><li><strong>La visita:</strong> Cómo se ve el pendiente y qué información falta.</li><li><strong>El formato:</strong> Cómo se revisan los campos antes del envío.</li><li><strong>La cancelación:</strong> Cómo se eligen candidatos y se detiene una oferta.</li><li><strong>El documento:</strong> Qué puede revisar y exportar el equipo.</li></ul>\n<p>La oferta pública para clínicas fundadoras incluye 45 días sin costo y después un precio fundador por sede más IVA, reducido mientras continúes con Kensa. El importe y las condiciones se confirman por escrito durante la demostración. (<a href=\"/precios/\">Precios</a>)</p>",
+  "points": [
+    [
+      "Citas por WhatsApp, confirmadas por tu equipo",
+      "El paciente agenda o reagenda desde un menú en tu mismo número. Ninguna cita entra a la agenda sin que alguien la confirme.",
+      "/funciones/asistente-de-whatsapp/",
+      "Ver el asistente"
+    ],
+    [
+      "Agenda para uno o varios médicos",
+      "Vista de día, semana y mes, sin citas empalmadas. Cada médico y cada persona de recepción entra con su propio usuario y rol.",
+      "/funciones/agenda/",
+      "Ver la agenda"
+    ],
+    [
+      "Tus formatos, llenados antes de llegar",
+      "Subes tu ficha, historia clínica o consentimiento en PDF o foto. El paciente lo llena y lo firma en su celular.",
+      "/funciones/tus-propios-formatos/",
+      "Ver cómo se digitaliza"
+    ]
+  ],
+  "body": "<h2 id=\"que-hace-kensa-en-un-consultorio-medico\">Qué hace Kensa en un consultorio médico</h2>\n<p>Una cita empieza en WhatsApp, cambia en la agenda y termina en varios formatos. Kensa conecta esos pasos: la solicitud llega a recepción, tu equipo la confirma, el paciente recibe sus documentos y el día de la consulta ya sabes qué llenó.</p>\n<p>Recepción trabaja en una sola pantalla con las citas del día, las solicitudes por confirmar y lo que falta de cada visita. (<a href=\"/funciones/hoy-y-pacientes/\">Hoy y pacientes</a>)</p>\n<h2 id=\"whatsapp-con-una-ruta-hacia-recepcion\">WhatsApp con una ruta hacia recepción</h2>\n<p>El asistente ofrece opciones para agendar, reagendar o hablar con una persona. Las solicitudes de cita requieren confirmación del equipo: no es un chatbot que contesta preguntas clínicas ni una herramienta de diagnóstico. (<a href=\"/funciones/asistente-de-whatsapp/\">Asistente de WhatsApp</a>)</p>\n<p>Cuando hace falta una persona, la conversación pasa a una bandeja compartida donde se ve quién ya contestó. (<a href=\"/funciones/mensajes/\">Mensajes</a>)</p>\n<h2 id=\"conserva-los-formatos-con-los-que-ya-trabajas\">Conserva los formatos con los que ya trabajas</h2>\n<p>Puedes partir de un PDF, escaneo o foto de hasta 20 páginas y revisar los campos detectados sobre el documento antes de usarlo con pacientes. (<a href=\"/funciones/tus-propios-formatos/\">Tus propios formatos</a>)</p>\n<p>Los datos que se repiten, como nombre o fecha de nacimiento, se completan entre los formatos de esa visita. No se copian respuestas de consultas anteriores ni entre pacientes. (<a href=\"/funciones/autollenado/\">Autollenado</a>)</p>\n<h2 id=\"da-seguimiento-a-un-espacio-que-se-libero\">Da seguimiento a un espacio que se liberó</h2>\n<p>Cuando alguien cancela, recepción elige hasta cinco candidatos de la lista de espera y Kensa les ofrece el horario uno por uno, con diez minutos para responder y solo en horario de la clínica. (<a href=\"/funciones/lista-de-espera/\">Lista de espera</a>)</p>\n<h2 id=\"que-incluye-y-que-no\">Qué incluye y qué no</h2>\n<p>Kensa cubre la recepción: WhatsApp, agenda, formatos, firmas y lista de espera. No incluye receta electrónica, facturación ni inventario, y funciona junto con el expediente o sistema clínico que ya usas.</p>\n<p>En la demostración, lleva un formato en blanco y una cita de ejemplo, no expedientes reales.</p>\n<h2 id=\"que-revisar-en-la-demostracion\">Qué revisar en la demostración</h2>\n<ul><li><strong>La solicitud:</strong> qué recibe recepción y quién confirma.</li><li><strong>La visita:</strong> cómo se ve el pendiente y qué información falta.</li><li><strong>El formato:</strong> cómo se revisan los campos antes del envío.</li><li><strong>La cancelación:</strong> cómo se eligen candidatos y se detiene una oferta.</li><li><strong>El documento:</strong> qué puede revisar y exportar el equipo.</li></ul>\n<p>La oferta para clínicas fundadoras incluye 45 días sin costo y después un precio fundador por sede más IVA, reducido mientras continúes con Kensa. El importe y las condiciones se confirman por escrito durante la demostración. (<a href=\"/precios/\">Precios</a>)</p>",
+  "faqs": [
+    [
+      "¿Cuál es el mejor software para un consultorio médico?",
+      "El que resuelve lo que hoy te quita más tiempo. Si tu problema es la recepción (mensajes de WhatsApp, confirmar citas, perseguir formatos), Kensa está hecho para eso. Si buscas receta electrónica o facturación, necesitas otro sistema; Kensa funciona junto con él."
+    ],
+    [
+      "¿Hay un software para consultorio médico gratis?",
+      "Kensa no es gratis, pero la prueba estándar dura 14 días y el piloto de clínicas fundadoras 45 días, sin costo de suscripción. Si prefieres empezar sin software, descarga nuestra agenda de citas médicas en Excel."
+    ],
+    [
+      "¿Funciona con varios médicos en el mismo consultorio?",
+      "Sí. Cada médico y cada persona de recepción tiene su usuario y su rol, y la agenda evita empalmes. El precio es por ubicación, no por médico ni por usuario."
+    ],
+    [
+      "¿Mis pacientes tienen que descargar una app?",
+      "No. Usan WhatsApp y el navegador de su celular para pedir cita, llenar formatos y firmar."
+    ],
+    [
+      "¿Cuánto cuesta?",
+      "Estándar cuesta $1,499 MXN al mes + IVA por consultorio o sucursal. Las primeras 10 ubicaciones que sigan después del piloto pagan $999 MXN al mes + IVA."
+    ]
+  ],
   "cta": "Solicitar una demo para mi consultorio",
   "microcopy": "Comparte únicamente datos de contacto de tu clínica. No incluyas nombres, expedientes ni información de pacientes.",
   "links": [
     [
       "Cómo funciona",
       "/como-funciona/"
+    ],
+    [
+      "Hoy y pacientes",
+      "/funciones/hoy-y-pacientes/"
     ],
     [
       "Agenda",
@@ -35,6 +81,26 @@
     [
       "Recepción con varios médicos",
       "/recursos/organizar-recepcion-varios-medicos/"
+    ],
+    [
+      "Agenda de citas médicas en Excel",
+      "/recursos/agenda-citas-medicas-excel/"
     ]
-  ]
+  ],
+  "flow": {
+    "msg": "Hola, quiero agendar una consulta para esta semana.",
+    "request": "Consulta general · miércoles, 10:30 a. m.",
+    "docs": [
+      "Ficha de identificación",
+      "Aviso de privacidad"
+    ]
+  },
+  "shot": {
+    "src": "/img/laptop-agenda-dia.webp",
+    "alt": "Agenda del día en Kensa con citas confirmadas y solicitudes por confirmar de pacientes ficticios",
+    "caption": "La agenda del día: citas confirmadas y solicitudes por confirmar.",
+    "before": 2,
+    "w": 1920,
+    "h": 1440
+  }
 }

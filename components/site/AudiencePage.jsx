@@ -4,7 +4,9 @@ import { whatsapp } from '@/lib/contact';
 import FlowGraphic, { FLOW_CSS } from './FlowGraphic';
 
 // Layout for the audience pages (/para/<slug>/). Optional "flow" adds the animated hero
-// illustration; optional "shot" places a product screenshot before the body's h2 number "before".
+// illustration; optional "shot" places a product screenshot before the body's h2 number "before";
+// optional "points" ([title, text, href, linkText]) adds a three-up summary under the hero; optional
+// "faqs" ([question, answer]) adds a FAQ block that the route repeats as FAQPage structured data.
 const AUD_CSS = `
 .kn-aud-hero{display:grid;grid-template-columns:minmax(0,1fr);gap:48px;align-items:center}
 @media (min-width:960px){.kn-aud-hero--flow{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}}
@@ -16,6 +18,12 @@ const AUD_CSS = `
 .kn-aud .kn-shot{padding:clamp(16px,3vw,28px) clamp(16px,3vw,28px) 14px;border-radius:24px;border:1px solid #E6DCD6;background:radial-gradient(70% 80% at 0% 0%,#CFDDEB 0%,transparent 70%),radial-gradient(60% 70% at 100% 55%,#F2CDB9 0%,transparent 70%),#F8F4F1}
 .kn-aud .kn-shot img{max-width:100%;width:auto;max-height:520px;margin:0 auto;border:0;border-radius:0;background:none}
 .kn-aud .kn-shot figcaption{text-align:center;margin-top:14px;color:#4B5D69;text-wrap:balance}
+.kn-aud-points{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:0 40px}
+@media (min-width:860px){.kn-aud-points{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.kn-aud-points li{border-top:1px solid #DCCFC7;padding:20px 0 24px}
+.kn-aud-points h2{margin:0;font-size:19px;line-height:1.3;letter-spacing:-0.01em;font-weight:600;color:#0E2A3B;text-wrap:balance}
+.kn-aud-points p{margin:10px 0 12px;line-height:1.65;color:#33495A;text-wrap:pretty}
+.kn-aud-points a{color:#18648A;font-weight:500;text-underline-offset:3px}
 ${FLOW_CSS}`;
 
 function withShot(body, shot) {
@@ -45,7 +53,20 @@ export default function AudiencePage({ page }) {
           {page.flow ? <FlowGraphic flow={page.flow} /> : null}
         </div>
       </section>
-      <section className="wrap kn-aud" style={{ paddingTop: '56px', paddingBottom: '88px' }}>
+      {page.points ? (
+        <section className="wrap" aria-label="Qué resuelve Kensa" style={{ paddingTop: '48px' }}>
+          <ul className="kn-aud-points">
+            {page.points.map(([title, text, href, more]) => (
+              <li key={title}>
+                <h2>{title}</h2>
+                <p>{text}</p>
+                {href ? <a href={href}>{more}</a> : null}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+      <section className="wrap kn-aud" style={{ paddingTop: page.points ? '40px' : '56px', paddingBottom: '88px' }}>
         <div className="kn-article-grid">
           <aside className="kn-toc" aria-label="Explora Kensa"><p>Explora Kensa</p><nav>{page.links.map(([label, href]) => <a key={href} href={href}>{label}</a>)}</nav></aside>
           <div>
@@ -59,6 +80,17 @@ export default function AudiencePage({ page }) {
               ) : null}
               {rest ? <div dangerouslySetInnerHTML={{ __html: rest }} /> : null}
             </article>
+            {page.faqs ? (
+              <section className="kn-prose kn-faq" aria-labelledby="preguntas-frecuentes" style={{ marginTop: '56px' }}>
+                <h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+                {page.faqs.map(([q, a]) => (
+                  <details key={q}>
+                    <summary>{q}</summary>
+                    <p>{a}</p>
+                  </details>
+                ))}
+              </section>
+            ) : null}
             <nav className="kn-prose" aria-label="Recursos relacionados" style={{ marginTop: '40px' }}>
               <h2>Sigue explorando</h2>
               <ul>{page.links.map(([label, href]) => <li key={href}><a href={href}>{label}</a></li>)}</ul>

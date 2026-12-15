@@ -1,10 +1,52 @@
 {
   "slug": "ginecologos",
   "label": "Ginecólogos",
-  "title": "Recepción para ginecología, del primer mensaje a la consulta",
-  "lead": "Una paciente escribe para pedir cita, otra para reagendar su control prenatal y otra para preguntar por un resultado. Kensa ordena esos mensajes, la agenda y los formatos, para que tu equipo dé seguimiento sin depender de un celular personal.",
+  "title": "Software para ginecología y obstetricia",
+  "lead": "Kensa ordena las citas por WhatsApp, la historia clínica gineco-obstétrica y los consentimientos de tu consultorio de ginecología. Una paciente pide cita, otra reagenda su control prenatal y otra pregunta por un resultado: tu equipo da seguimiento sin depender de un celular personal.",
   "intro": "Mira el flujo con datos de ejemplo y revisa si encaja con tu consultorio.",
+  "points": [
+    [
+      "Citas y controles prenatales por WhatsApp",
+      "La paciente pide o reagenda su cita desde un menú y tu equipo confirma cada solicitud antes de que entre a la agenda.",
+      "/funciones/agenda/",
+      "Ver la agenda"
+    ],
+    [
+      "Historia clínica gineco-obstétrica en el celular",
+      "Subes tu propio formato y la paciente lo llena antes de llegar. Tú revisas sus respuestas en consulta.",
+      "/funciones/tus-propios-formatos/",
+      "Ver cómo se digitaliza"
+    ],
+    [
+      "Consentimientos firmados y sellados",
+      "Envías el consentimiento de cada procedimiento, la paciente lo firma y el documento queda sellado para que no cambie.",
+      "/funciones/expedientes-sellados/",
+      "Ver expedientes sellados"
+    ]
+  ],
   "body": "<h2 id=\"solicitudes-ordenadas-atencion-humana-cuando-hace-falta\">Solicitudes ordenadas, atención humana cuando hace falta</h2>\n<p>El asistente ofrece un menú para agendar, reagendar o pedir atención de una persona. Las solicitudes de cita requieren confirmación de tu equipo: no es un chatbot con IA ni da orientación clínica. (<a href=\"/funciones/asistente-de-whatsapp/\">Asistente de WhatsApp</a>)</p>\n<p>Las preguntas sobre resultados, síntomas o embarazo las atiende una persona del equipo desde la bandeja compartida, donde se ve quién ya contestó. (<a href=\"/funciones/mensajes/\">Mensajes</a>)</p>\n<h2 id=\"tu-historia-clinica-llenada-desde-el-celular\">Tu historia clínica, llenada desde el celular</h2>\n<p>Puedes subir tu propia historia clínica gineco-obstétrica, ficha de identificación o cuestionario de primera vez y revisar los campos antes de usarlos. (<a href=\"/funciones/tus-propios-formatos/\">Tus propios formatos</a>)</p>\n<p>La paciente responde desde su celular antes de la consulta y tú revisas lo que llenó. Lo que contesta la paciente no sustituye tu interrogatorio ni tu exploración. (<a href=\"/funciones/formatos-en-el-celular/\">Formatos en el celular</a>)</p>\n<h2 id=\"consentimientos-para-cada-procedimiento\">Consentimientos para cada procedimiento</h2>\n<p>Si haces procedimientos en consultorio, puedes preparar un consentimiento por procedimiento y enviarlo en el paquete de documentos de esa visita. La clínica revisa que el contenido corresponda al procedimiento y a sus obligaciones antes de enviarlo.</p>\n<p>Cuando el documento está firmado, se puede sellar para que no cambie después. (<a href=\"/funciones/expedientes-sellados/\">Expedientes sellados</a>)</p>\n<h2 id=\"privacidad-para-datos-sensibles\">Privacidad para datos sensibles</h2>\n<p>La información ginecológica y reproductiva es un dato personal sensible. Las conversaciones se quedan en la cuenta de la clínica, cada persona del equipo entra con su propio usuario y puedes elegir cuánto tiempo se guardan los chats. (<a href=\"/seguridad/\">Seguridad</a>)</p>\n<h2 id=\"que-revisar-en-la-demostracion\">Qué revisar en la demostración</h2>\n<ul><li><strong>La solicitud:</strong> qué recibe recepción y quién confirma.</li><li><strong>Los controles:</strong> cómo se agenda y se reagenda una consulta de seguimiento.</li><li><strong>El formato:</strong> cómo queda tu historia clínica en el celular.</li><li><strong>El consentimiento:</strong> cómo se envía, se firma y se sella.</li></ul>\n<p>La oferta para clínicas fundadoras incluye 45 días sin costo y después un precio fundador por sede más IVA, reducido mientras continúes con Kensa. El importe y las condiciones se confirman por escrito durante la demostración. (<a href=\"/precios/\">Precios</a>)</p>",
+  "faqs": [
+    [
+      "¿Qué software sirve para un consultorio de ginecología y obstetricia?",
+      "Depende de qué quieras ordenar. Kensa cubre la recepción: citas por WhatsApp, historia clínica que la paciente llena en su celular, consentimientos firmados y lista de espera. Funciona junto con el expediente o sistema que ya usas, no lo reemplaza."
+    ],
+    [
+      "¿Kensa sirve para controles prenatales?",
+      "Sí. Tu equipo agenda y reagenda cada control desde la agenda y la paciente recibe el aviso por WhatsApp. Kensa no da orientación clínica: las dudas sobre síntomas o embarazo las contesta una persona de tu equipo."
+    ],
+    [
+      "¿Puedo usar mi propia historia clínica gineco-obstétrica?",
+      "Sí. Subes tu formato en PDF o una foto, Kensa detecta los campos y tu equipo los revisa antes de enviarlo a la primera paciente."
+    ],
+    [
+      "¿Cómo se protegen los datos ginecológicos de mis pacientes?",
+      "Son datos personales sensibles. Cada persona del equipo entra con su propio usuario, las conversaciones se quedan en la cuenta de la clínica y tú eliges cuánto tiempo se guardan los chats."
+    ],
+    [
+      "¿Cuánto cuesta?",
+      "Estándar cuesta $1,499 MXN al mes + IVA por consultorio o sucursal, sin cobro por usuario. Las clínicas fundadoras tienen 45 días de piloto sin costo de suscripción."
+    ]
+  ],
   "cta": "Solicitar una demo para mi consultorio",
   "microcopy": "Comparte únicamente datos de contacto de tu consultorio. No incluyas nombres ni información de pacientes.",
   "links": [

@@ -150,15 +150,15 @@
     "priority": 0.3
   },
   "/para/consultorios-medicos/": {
-    "title": "Recepción para consultorios médicos | Kensa",
-    "description": "Conecta WhatsApp, agenda y formatos en la recepción de tu consultorio. Mantén el seguimiento en manos de tu equipo. Solicita una demo de Kensa.",
-    "og": "Recepción para consultorios médicos, del mensaje al documento",
+    "title": "Software para consultorio médico con WhatsApp | Kensa",
+    "description": "Software para consultorio médico: citas por WhatsApp confirmadas por tu equipo, agenda para varios médicos y formatos que el paciente llena en su celular. Pide una demo.",
+    "og": "Software para consultorio médico",
     "priority": 0.8
   },
   "/para/clinicas-dentales/": {
-    "title": "Recepción dental con WhatsApp y formatos | Kensa",
-    "description": "Organiza WhatsApp, citas, lista de espera y formatos en la recepción de tu clínica dental. Revisa el alcance de Kensa en una demostración.",
-    "og": "Conecta la recepción de tu clínica dental",
+    "title": "Software para consultorio dental con WhatsApp | Kensa",
+    "description": "Software para consultorio dental: citas por WhatsApp, historia clínica odontológica que el paciente llena en su celular y lista de espera para cancelaciones. Pide una demo.",
+    "og": "Software para consultorio dental y clínicas dentales",
     "priority": 0.8
   },
   "/para/psicologos/": {
@@ -174,9 +174,9 @@
     "priority": 0.8
   },
   "/para/ginecologos/": {
-    "title": "Software para ginecólogos: agenda y formatos | Kensa",
-    "description": "Organiza citas por WhatsApp, historia clínica gineco-obstétrica y consentimientos en tu consultorio de ginecología, con privacidad. Solicita una demo de Kensa.",
-    "og": "Recepción para ginecología, del primer mensaje a la consulta",
+    "title": "Software para ginecología y obstetricia | Kensa",
+    "description": "Software para ginecólogos: citas y controles prenatales por WhatsApp, historia clínica gineco-obstétrica en el celular y consentimientos firmados. Solicita una demo.",
+    "og": "Software para ginecología y obstetricia",
     "priority": 0.8
   },
   "/para/dermatologos/": {
