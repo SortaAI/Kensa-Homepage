@@ -1,12 +1,54 @@
 {
   "slug": "clinicas-dentales",
   "label": "Clínicas dentales",
-  "title": "Conecta la recepción de tu clínica dental",
-  "lead": "Una solicitud de cita no termina cuando alguien responde el WhatsApp. Falta confirmar el horario, preparar los formatos y dejar claro qué debe revisar recepción antes de la visita.",
-  "intro": "Kensa conecta ese recorrido para que tu equipo dé seguimiento al mensaje, la cita y los documentos.",
-  "body": "<h2 id=\"una-herramienta-de-recepcion-no-una-promesa-de-reemplazarlo-todo\">Una herramienta de recepción, no una promesa de reemplazarlo todo</h2>\n<p>Si ya trabajas con un sistema dental, primero revisa qué parte del proceso quieres resolver. Esta propuesta se concentra en recepción, agenda y documentos; no afirma que Kensa incluya odontograma, facturación, inventario o todas las funciones de una suite odontológica.</p>\n<p>Tampoco presupone una integración automática con tu sistema actual. En la demostración, confirma cómo funcionaría el flujo y qué trabajo seguiría haciendo el equipo.</p>\n<h2 id=\"trabaja-con-documentos-que-tu-clinica-reconoce\">Trabaja con documentos que tu clínica reconoce</h2>\n<p>Puedes preparar tus formatos a partir de un PDF, escaneo o foto y revisar los campos antes de usarlos. Esto permite evaluar el proceso con un formato en blanco de la clínica, sin compartir información real de pacientes. (<a href=\"/funciones/tus-propios-formatos/\">Tus propios formatos</a>)</p>\n<p>La configuración de un documento no sustituye la revisión clínica o legal de su contenido. Antes de enviar consentimientos o formularios, la clínica debe comprobar que corresponden al procedimiento, al paciente y a sus obligaciones.</p>\n<h2 id=\"solicitudes-y-conversaciones-con-intervencion-del-equipo\">Solicitudes y conversaciones con intervención del equipo</h2>\n<p>El menú de WhatsApp ofrece rutas para agendar, reagendar y pedir atención humana. Las solicitudes normales no se convierten en citas sin confirmación del equipo; no se trata de una recepcionista de IA que resuelve cualquier conversación clínica. (<a href=\"/funciones/asistente-de-whatsapp/\">Asistente</a>)</p>\n<h2 id=\"un-proceso-ordenado-para-ofrecer-una-cancelacion\">Un proceso ordenado para ofrecer una cancelación</h2>\n<p>Recepción puede seleccionar y ordenar candidatos de la lista de espera. Kensa ofrece el espacio de forma secuencial, con un tiempo definido para responder; no envía la misma promesa de disponibilidad a todos al mismo tiempo. (<a href=\"/funciones/lista-de-espera/\">Lista de espera</a>)</p>\n<p>Aceptar un horario anterior puede significar mover una cita que ya existía. Por eso conviene distinguir “espacio ocupado” de “visita adicional completada” al evaluar resultados.</p>\n<h2 id=\"prueba-el-recorrido-antes-de-decidir\">Prueba el recorrido antes de decidir</h2>\n<p>Lleva a la demo un ejemplo ficticio: una solicitud de primera visita, un formato en blanco y una cancelación. Revisa quién confirma, qué ve recepción y cómo se comparte o conserva el documento.</p>\n<p>La oferta actual se cotiza por sede, incluye al equipo de esa ubicación y se confirma por escrito. El piloto publicado para clínicas fundadoras es de 45 días sin costo, seguido de un precio fundador reducido mientras continúen con Kensa. (<a href=\"/precios/\">Precios</a>)</p>",
-  "cta": "Quiero revisar el flujo de mi recepción",
-  "microcopy": "Sin información de pacientes. Trabajaremos con datos de ejemplo.",
+  "title": "Software para consultorio dental y clínicas dentales",
+  "lead": "Kensa ordena las citas que llegan por WhatsApp, la agenda de tus sillones y los formatos que el paciente llena en su celular antes de la cita. Tu equipo confirma cada solicitud y llega a la consulta con la historia clínica y el consentimiento ya firmados.",
+  "intro": "Mira el flujo con datos de ejemplo y revisa si encaja con tu clínica dental.",
+  "points": [
+    [
+      "Citas dentales por WhatsApp",
+      "El paciente agenda, reagenda o pide hablar con recepción desde tu mismo número. Tu equipo confirma antes de que la cita entre a la agenda.",
+      "/funciones/asistente-de-whatsapp/",
+      "Ver el asistente"
+    ],
+    [
+      "Historia clínica odontológica en el celular",
+      "Subes tu propio formato y el paciente lo llena antes de llegar, con los datos repetidos ya completados.",
+      "/funciones/tus-propios-formatos/",
+      "Ver cómo se digitaliza"
+    ],
+    [
+      "Cancelaciones cubiertas con lista de espera",
+      "Cuando alguien cancela, ofreces el horario uno por uno a los pacientes que tú eliges.",
+      "/funciones/lista-de-espera/",
+      "Ver la lista de espera"
+    ]
+  ],
+  "body": "<h2 id=\"que-hace-kensa-en-una-clinica-dental\">Qué hace Kensa en una clínica dental</h2>\n<p>Una cita dental empieza en WhatsApp, pasa por la agenda y necesita formatos firmados antes de sentarse en el sillón. Kensa conecta esos pasos para que recepción sepa qué sigue con cada paciente.</p>\n<p>Kensa se concentra en recepción, agenda y documentos. No incluye odontograma, presupuestos, facturación ni inventario, y funciona junto con el sistema dental que ya usas.</p>\n<h2 id=\"trabaja-con-documentos-que-tu-clinica-reconoce\">Trabaja con los formatos que tu clínica ya usa</h2>\n<p>Puedes preparar tu historia clínica odontológica, ficha de identificación o consentimiento a partir de un PDF, escaneo o foto y revisar los campos antes de usarlos. (<a href=\"/funciones/tus-propios-formatos/\">Tus propios formatos</a>)</p>\n<p>El paciente llena y firma desde su celular, y el documento firmado se puede sellar para que no cambie después. La clínica revisa que cada consentimiento corresponda al procedimiento antes de enviarlo. (<a href=\"/funciones/expedientes-sellados/\">Expedientes sellados</a>)</p>\n<h2 id=\"solicitudes-y-conversaciones-con-intervencion-del-equipo\">Solicitudes y conversaciones con intervención del equipo</h2>\n<p>El menú de WhatsApp ofrece rutas para agendar, reagendar y pedir atención humana. Las solicitudes no se convierten en citas sin confirmación del equipo; no es una recepcionista de IA que responde preguntas clínicas. (<a href=\"/funciones/asistente-de-whatsapp/\">Asistente de WhatsApp</a>)</p>\n<h2 id=\"un-proceso-ordenado-para-ofrecer-una-cancelacion\">Un proceso ordenado para ofrecer una cancelación</h2>\n<p>Recepción elige y ordena candidatos de la lista de espera. Kensa ofrece el espacio de forma secuencial, con un tiempo definido para responder, en lugar de prometer el mismo horario a todos al mismo tiempo. (<a href=\"/funciones/lista-de-espera/\">Lista de espera</a>)</p>\n<h2 id=\"prueba-el-recorrido-antes-de-decidir\">Prueba el recorrido antes de decidir</h2>\n<p>Lleva a la demo un ejemplo ficticio: una solicitud de primera visita, un formato en blanco y una cancelación. Revisa quién confirma, qué ve recepción y cómo se conserva el documento firmado.</p>\n<p>El piloto para clínicas fundadoras es de 45 días sin costo, seguido de un precio fundador por sede más IVA, reducido mientras continúes con Kensa. El importe y las condiciones se confirman por escrito. (<a href=\"/precios/\">Precios</a>)</p>",
+  "faqs": [
+    [
+      "¿Kensa es un software dental completo?",
+      "No. Kensa cubre la recepción de tu clínica dental: citas por WhatsApp, agenda, formatos firmados en el celular y lista de espera. No incluye odontograma, presupuestos ni facturación; funciona junto con el sistema que ya usas."
+    ],
+    [
+      "¿Hay un software para consultorio dental gratis?",
+      "Kensa no es gratis, pero la prueba estándar dura 14 días y el piloto de clínicas fundadoras 45 días, sin costo de suscripción."
+    ],
+    [
+      "¿Puedo usar mi propia historia clínica odontológica?",
+      "Sí. Subes tu formato en PDF o una foto, Kensa detecta los campos y tu equipo los revisa antes de enviarlo a pacientes."
+    ],
+    [
+      "¿Funciona si atienden varios dentistas?",
+      "Sí. Cada dentista y cada persona de recepción tiene su usuario y su rol, y la agenda evita empalmes. El precio es por ubicación, no por usuario."
+    ],
+    [
+      "¿Cuánto cuesta?",
+      "Estándar cuesta $1,499 MXN al mes + IVA por clínica o sucursal. Las primeras 10 ubicaciones que sigan después del piloto pagan $999 MXN al mes + IVA."
+    ]
+  ],
+  "cta": "Solicitar una demo para mi clínica dental",
+  "microcopy": "Comparte únicamente datos de contacto de tu clínica. No incluyas nombres ni información de pacientes.",
   "links": [
     [
       "Cómo funciona",
@@ -35,6 +77,26 @@
     [
       "Recepción con varios médicos",
       "/recursos/organizar-recepcion-varios-medicos/"
+    ],
+    [
+      "Consentimiento informado",
+      "/recursos/consentimiento-informado-formato/"
     ]
-  ]
+  ],
+  "flow": {
+    "msg": "Hola, quiero agendar una limpieza dental.",
+    "request": "Limpieza dental · jueves, 4:30 p. m.",
+    "docs": [
+      "Historia clínica dental",
+      "Consentimiento informado"
+    ]
+  },
+  "shot": {
+    "src": "/img/pantalla-tus-formatos.webp",
+    "alt": "Kensa mostrando los campos detectados en la ficha odontológica de la clínica, listos para revisar antes de enviarla",
+    "caption": "Tus propios formatos, revisados antes de enviarlos.",
+    "before": 2,
+    "w": 1168,
+    "h": 1464
+  }
 }
