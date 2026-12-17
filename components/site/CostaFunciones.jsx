@@ -149,8 +149,8 @@ class Logic extends DCLogic {
         {
           id: 'conecta',
           n: '1',
-          name: 'Conecta',
-          line: 'El paciente te escribe por WhatsApp.',
+          name: 'Recibe',
+          line: 'Las solicitudes llegan a un solo lugar.',
           features: [
             F(
               'Asistente de WhatsApp',
@@ -177,7 +177,7 @@ class Logic extends DCLogic {
           id: 'agenda',
           n: '2',
           name: 'Agenda',
-          line: 'Citas con horarios reales.',
+          line: 'Citas con horarios reales, también las que registra recepción.',
           features: [
             F(
               'Agenda y solicitudes',

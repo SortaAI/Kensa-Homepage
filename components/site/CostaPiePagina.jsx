@@ -108,7 +108,7 @@ export default class CostaPiePagina extends Logic {
                 </a>{' '}
                 <p style={{ margin: '0', fontSize: '15px', lineHeight: '1.6', color: '#4B5D69' }}>
                   {
-                    'El flujo de tu clínica, del primer mensaje por WhatsApp al expediente firmado. Hecho para clínicas en México.'
+                    'El flujo de tu clínica, de la solicitud al expediente firmado. Hecho para clínicas en México.'
                   }
                 </p>{' '}
                 <a

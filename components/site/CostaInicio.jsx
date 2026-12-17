@@ -72,7 +72,7 @@ class Logic extends DCLogic {
       return { isImg: true, isSeal: false, isOffer: false, src: src, alt: alt, w: w, h: h, bg: G[gi++ % G.length] };
     };
     var jobNames = [
-      'Contesta WhatsApp',
+      'Contesta mensajes',
       'Acomoda la agenda',
       'Llama cuando alguien cancela',
       'Reparte formatos',
@@ -85,8 +85,8 @@ class Logic extends DCLogic {
     var data = [
       {
         ic: 'M6.094 11.229A8.01 8.01 0 0 1 6 10c0-4.418 3.605-8 8.053-8 4.447 0 8.052 3.582 8.052 8a7.94 7.94 0 0 1-.52 2.835c-.07.182-.105.274-.12.345a.897.897 0 0 0-.024.194c-.002.073.008.153.028.314l.403 3.27c.043.355.065.532.006.66a.5.5 0 0 1-.257.252c-.13.055-.306.03-.66-.022l-3.184-.467c-.167-.024-.25-.037-.326-.036a.898.898 0 0 0-.2.021 2.989 2.989 0 0 0-.358.122 8.174 8.174 0 0 1-4.07.42M7.632 22C10.597 22 13 19.538 13 16.5S10.597 11 7.632 11c-2.965 0-5.369 2.462-5.369 5.5 0 .61.097 1.198.277 1.747.075.232.113.348.126.427.013.083.015.13.01.213-.005.08-.025.17-.065.351L2 22l2.995-.409c.163-.022.245-.034.316-.033.076 0 .115.005.19.02.07.013.173.05.381.123a5.246 5.246 0 0 0 1.75.299Z',
-        verb: 'Conecta',
-        line: 'El paciente escribe por WhatsApp. Lo que necesita a una persona llega a tu bandeja.',
+        verb: 'Recibe',
+        line: 'Las solicitudes llegan por WhatsApp o las registra recepción. Lo que necesita a una persona llega a tu bandeja.',
         shot: img(
           '/img/combo-conecta.webp',
           'El paciente reagenda por WhatsApp con el asistente y la bandeja de Mensajes de Kensa en una laptop',
@@ -478,7 +478,7 @@ export default class CostaInicio extends Logic {
                   position: 'relative',
                 }}
               >
-                {'WhatsApp, agenda, lista de espera y documentos de tu clínica, en un solo flujo.'}
+                {'Solicitudes, agenda, lista de espera, formatos y expedientes de tu clínica, en un solo flujo. Tu equipo confirma cada paso.'}
               </p>{' '}
               <>
                 {v.notSent ? (
@@ -708,7 +708,7 @@ export default class CostaInicio extends Logic {
               <span aria-hidden={'true'} style={{ color: '#9AAAB5' }}>
                 {'/'}
               </span>{' '}
-              <span>{'Sobre WhatsApp'}</span>
+              <span>{'Tu equipo confirma cada cita'}</span>
               <span aria-hidden={'true'} style={{ color: '#9AAAB5' }}>
                 {'/'}
               </span>{' '}
@@ -799,10 +799,10 @@ export default class CostaInicio extends Logic {
                   >
                     <span style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
                       <span style={{ fontSize: '17px', fontWeight: '500' }}>
-                        {'“Todo el día contesto lo mismo por WhatsApp.”'}
+                        {'“Todo el día contesto lo mismo.”'}
                       </span>
                       <span style={{ fontSize: '14px', color: '#4B5D69' }}>
-                        {'El asistente resuelve lo de siempre y te pasa lo demás.'}
+                        {'El asistente de WhatsApp resuelve lo de siempre y te pasa lo demás.'}
                       </span>
                     </span>
                     <span aria-hidden={'true'} style={{ color: '#5F707B', display: 'flex' }}>
@@ -1191,6 +1191,20 @@ export default class CostaInicio extends Logic {
                   <dt style={{ flex: '0 0 220px', fontWeight: '500' }}>{'Pacientes más contentos'}</dt>
                   <dd style={{ flex: '1 1 200px', margin: '0', color: '#B9C7D0' }}>
                     {'Todo desde su celular, a su ritmo.'}
+                  </dd>
+                </div>{' '}
+                <div
+                  style={{
+                    borderTop: '1px solid #24475C',
+                    padding: '18px 0',
+                    display: 'flex',
+                    flexWrap: 'wrap',
+                    gap: '4px 24px',
+                  }}
+                >
+                  <dt style={{ flex: '0 0 220px', fontWeight: '500' }}>{'El día, a la vista'}</dt>
+                  <dd style={{ flex: '1 1 200px', margin: '0', color: '#B9C7D0' }}>
+                    {'Citas, pendientes y documentos en una sola pantalla.'}
                   </dd>
                 </div>{' '}
                 <div

@@ -135,7 +135,7 @@ export default class CostaPrecios extends Logic {
             <div id="planes" style={{ scrollMarginTop: '24px', maxWidth: '1000px', margin: '40px auto 0', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))', gap: '24px' }}>
               {[
                 { name: 'Clínicas fundadoras', price: '$999', founder: true, description: 'Para las primeras clínicas que construyen Kensa con nosotros.', features: ['Todo Kensa, sin límites de citas ni cobro por usuario', '45 días gratis, contados desde que tu clínica está lista', 'Precio de fundador fijo mientras tu suscripción siga activa', 'Configuración personal: dejamos tus formatos y tu agenda listos', 'Línea directa con Emiliano, el fundador', 'Voz en lo que construimos después'], cta: 'Quiero ser clínica fundadora' },
-                { name: 'Estándar', price: '$1,499', founder: false, description: 'Todo lo que tu recepción necesita, en un solo lugar.', features: ['Todo Kensa, sin límites de citas ni cobro por usuario', '14 días gratis, contados desde que tu clínica está lista', 'Todo tu equipo, sin cobro por usuario', 'Soporte por WhatsApp y correo', 'Sin plazo forzoso: cancela cuando quieras'], cta: 'Empezar prueba gratis' },
+                { name: 'Estándar', price: '$1,499', founder: false, description: 'Recepción, médicos y dirección trabajan en un solo lugar.', features: ['Todo Kensa, sin límites de citas ni cobro por usuario', '14 días gratis, contados desde que tu clínica está lista', 'Todo tu equipo, sin cobro por usuario', 'Soporte por WhatsApp y correo', 'Sin plazo forzoso: cancela cuando quieras'], cta: 'Empezar prueba gratis' },
               ].map((plan) => (
                 <section key={plan.name} className="kn-card" aria-label={plan.name} style={{ background: plan.founder ? '#F2E9E5' : '#FFFFFF', border: '1px solid #D6CBC4', borderRadius: '24px', padding: 'clamp(24px,4vw,36px)', display: 'flex', flexDirection: 'column', gap: '16px' }}>
                   <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '12px' }}>
@@ -351,7 +351,7 @@ export default class CostaPrecios extends Logic {
             <h2 id="incluye-kensa" style={{ margin: '0 0 32px', fontSize: 'clamp(28px,3.4vw,40px)', fontWeight: 600, letterSpacing: '-0.03em' }}>Lo que incluye todo Kensa</h2>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))', gap: '28px 40px' }}>
               {[
-                ['WhatsApp con tu mismo número', 'Tus pacientes agendan, reagendan o piden hablar con el doctor desde un menú automático. Tu equipo contesta todo desde una sola bandeja.'],
+                ['Solicitudes en un solo lugar', 'Tus pacientes agendan, reagendan o piden hablar con el doctor desde un menú en tu mismo número de WhatsApp. Tu equipo contesta todo desde una sola bandeja.'],
                 ['Agenda sin empalmes', 'Horarios, días cerrados y solicitudes por confirmar. Las confirmaciones salen por WhatsApp.'],
                 ['Lista de espera para cubrir cancelaciones', 'Cuando alguien cancela, tu equipo elige a quién ofrecerle el horario. Kensa envía las ofertas por WhatsApp, una por una, para ayudarte a recuperar ese espacio.'],
                 ['Formatos que se llenan solos', 'El paciente escribe sus datos una vez y salen en todos los formatos de la visita. Usa nuestra biblioteca de 7 formatos o sube los tuyos.'],
