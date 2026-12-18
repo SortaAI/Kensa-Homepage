@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/c/:path*",
+      "destination": "https://sortawa-fkfqapbtezdvbsg6.canadacentral-01.azurewebsites.net/c/:path*"
+    }
+  ]
+}
