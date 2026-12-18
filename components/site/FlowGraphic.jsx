@@ -1,5 +1,5 @@
 // The hero illustration of the specialty pages: a WhatsApp request becomes a confirmed
-// visit with its forms ready. Pure CSS: it plays once on load and, with reduced motion,
+// visit with its forms ready, and the visit ends signed and sealed. Pure CSS: it plays once on load and, with reduced motion,
 // shows the finished state. The text lives in content/para/<slug>.json under "flow".
 const ACTIONS = ['Agendar', 'Reagendar', 'Hablar con recepción'];
 
@@ -14,7 +14,7 @@ function Check() {
 
 export default function FlowGraphic({ flow }) {
   const { msg, action = 'Agendar', request, docs } = flow;
-  const label = `Ejemplo: un paciente escribe por WhatsApp, recepción confirma la cita (${request}) y los formatos ${docs.join(', ')} quedan listos.`;
+  const label = `Ejemplo: un paciente escribe por WhatsApp, recepción confirma la cita (${request}), los formatos ${docs.join(', ')} quedan listos y, tras la consulta, el expediente queda firmado y sellado.`;
   const t = (i) => ({ '--d': `${i * 0.45}s` });
   return (
     <figure className="kn-flow" role="img" aria-label={label}>
@@ -49,6 +49,13 @@ export default function FlowGraphic({ flow }) {
             <li key={d} style={t(7 + i)}><Check />{d}</li>
           ))}
         </ul>
+        <p className="kn-flow__seal kn-flow__step" style={t(8 + docs.length)}>
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="4" y="10.5" width="16" height="10.5" rx="2.5" />
+            <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" />
+          </svg>
+          Tras la consulta: firmado y sellado
+        </p>
       </div>
     </figure>
   );
@@ -79,6 +86,8 @@ export const FLOW_CSS = `
 .kn-flow__docs{list-style:none;margin:0;padding:12px 0 0;border-top:1px solid #EEE6E2;display:flex;flex-direction:column;gap:8px}
 .kn-flow__docs li{display:flex;align-items:center;gap:8px}
 .kn-flow__check circle{fill:#E2F3E8}
+.kn-flow__seal{display:flex;align-items:center;gap:8px;margin:12px 0 0;padding-top:12px;border-top:1px solid #EEE6E2;font-size:13px;color:#4B5D69}
+.kn-flow__seal svg{flex:0 0 16px;fill:none;stroke:#18648A;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .kn-flow__check path{fill:none;stroke:#1D6436;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 @media (prefers-reduced-motion:no-preference){
   .kn-flow__step{animation:kn-flow-in .6s cubic-bezier(.16,1,.3,1) var(--d) both}

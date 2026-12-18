@@ -38,12 +38,12 @@ class Logic extends DCLogic {
     };
     var groups = [
       {
-        title: 'Conecta y agenda',
+        title: 'Agenda y solicitudes',
         items: [
-          X('Asistente de WhatsApp', 'Responde y canaliza, de día y de noche.', 'Funcion-Asistente.dc.html', 'chat'),
-          X('Mensajes', 'Una bandeja para todo el equipo.', 'Funcion-Mensajes.dc.html', 'inbox'),
           X('Agenda', 'Horarios reales, sin empalmes.', 'Funcion-Agenda.dc.html', 'calendar'),
           X('Lista de espera', 'Las cancelaciones se vuelven a ocupar.', 'Funcion-ListaDeEspera.dc.html', 'refresh'),
+          X('Asistente de WhatsApp', 'Responde y canaliza, de día y de noche.', 'Funcion-Asistente.dc.html', 'chat'),
+          X('Mensajes', 'Una bandeja para todo el equipo.', 'Funcion-Mensajes.dc.html', 'inbox'),
         ],
       },
       {
@@ -209,7 +209,7 @@ export default class CostaMegaMenu extends Logic {
               {'Un solo flujo, 6 pasos.'}
             </p>{' '}
             <p style={{ margin: '0', fontSize: '14px', lineHeight: '1.55', color: '#B9C7D0' }}>
-              {'Del primer mensaje por WhatsApp al expediente firmado. Cada función le pasa su trabajo a la siguiente.'}
+              {'De la solicitud al expediente firmado. Cada función le pasa su trabajo a la siguiente.'}
             </p>{' '}
             <a
               href={link('Costa-ComoFunciona-cs03.dc.html')}

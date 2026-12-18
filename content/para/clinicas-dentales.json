@@ -2,12 +2,12 @@
   "slug": "clinicas-dentales",
   "label": "Clínicas dentales",
   "title": "Software para consultorio dental y clínicas dentales",
-  "lead": "Kensa ordena las citas que llegan por WhatsApp, la agenda de tus sillones y los formatos que el paciente llena en su celular antes de la cita. Tu equipo confirma cada solicitud y llega a la consulta con la historia clínica y el consentimiento ya firmados.",
+  "lead": "Kensa ordena la agenda de tus sillones, las citas que llegan por WhatsApp o registra recepción, y los formatos que el paciente llena en su celular antes de la cita. Tu equipo confirma cada solicitud y llega a la consulta con la historia clínica y el consentimiento ya firmados.",
   "intro": "Mira el flujo con datos de ejemplo y revisa si encaja con tu clínica dental.",
   "points": [
     [
-      "Citas dentales por WhatsApp",
-      "El paciente agenda, reagenda o pide hablar con recepción desde tu mismo número. Tu equipo confirma antes de que la cita entre a la agenda.",
+      "Citas dentales confirmadas por tu equipo",
+      "El paciente agenda, reagenda o pide hablar con recepción por WhatsApp, desde tu mismo número. Tu equipo confirma antes de que la cita entre a la agenda.",
       "/funciones/asistente-de-whatsapp/",
       "Ver el asistente"
     ],

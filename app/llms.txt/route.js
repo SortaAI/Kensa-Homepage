@@ -16,7 +16,7 @@ export function GET() {
   const body = [
     '# Kensa',
     '',
-    '> Kensa es software para la recepción de clínicas y consultorios en México. Conecta el WhatsApp de la clínica, la agenda, la lista de espera y los formatos médicos: el paciente agenda, llena y firma desde su celular, y el doctor firma un expediente sellado. Las clínicas fundadoras tienen un piloto de 45 días sin costo.',
+    '> Kensa es software para la recepción de clínicas y consultorios en México. Conecta las solicitudes de los pacientes (por WhatsApp o desde recepción), la agenda, la lista de espera y los formatos médicos: el equipo confirma cada cita, el paciente llena y firma desde su celular, y el doctor firma un expediente sellado. Las clínicas fundadoras tienen un piloto de 45 días sin costo.',
     '',
     'El asistente de WhatsApp es un menú automático, no un chatbot con IA, y no agenda citas sin que el equipo de la clínica confirme. Funciona con el número actual de WhatsApp Business de la clínica.',
     '',
