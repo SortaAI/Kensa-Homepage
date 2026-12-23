@@ -17,7 +17,7 @@ export const TRIAL = '/contacto/?interes=prueba';
 const CSS = `
 .mp{color:#0E2A3B}
 .mp h1,.mp h2,.mp h3{text-wrap:balance}
-.mp p{text-wrap:pretty}
+.mp p,.mp li,.mp small{text-wrap:pretty}
 .mp-hero{position:relative;text-align:center;padding:clamp(40px,6vw,88px) 0 0;isolation:isolate}
 .mp-hero__arc{position:absolute;left:50%;top:40px;width:1480px;height:1480px;margin-left:-740px;border-radius:50%;border:1px solid rgba(24,100,138,.16);pointer-events:none;z-index:-1;-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 30%,transparent 48%);mask-image:linear-gradient(to bottom,#000 0,#000 30%,transparent 48%)}
 .mp-hero__glow{position:absolute;left:-40vw;right:-40vw;top:-120px;bottom:0;z-index:-2;pointer-events:none;background:radial-gradient(820px 460px at 50% 170px,rgba(224,152,122,.15),rgba(249,244,240,0) 72%),radial-gradient(900px 420px at 50% 640px,rgba(24,100,138,.07),rgba(249,244,240,0) 72%)}

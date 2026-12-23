@@ -14,20 +14,19 @@ class Logic extends DCLogic {
           title: 'Producto',
           links: [
             { t: 'Kensa Contigo', href: 'Contigo.dc.html' },
-            { t: 'Funciones', href: 'Costa-Funciones-cs02.dc.html' },
-            { t: 'Cómo funciona', href: 'Costa-ComoFunciona-cs03.dc.html' },
-            { t: 'Precios', href: 'Costa-Precios-cs04.dc.html' },
-            { t: 'Seguridad', href: 'Costa-Seguridad-cs05.dc.html' },
+            { t: 'Kensa Responde', href: '/producto/responde/' },
+            { t: 'Kensa Agenda', href: '/producto/agenda/' },
+            { t: 'Kensa Papeles', href: '/producto/papeles/' },
+            { t: 'Kensa Expedientes', href: '/producto/expedientes/' },
           ],
         },
         {
-          title: 'Funciones',
+          title: 'Conoce Kensa',
           links: [
-            { t: 'Agenda', href: 'Funcion-Agenda.dc.html' },
-            { t: 'Asistente de WhatsApp', href: 'Funcion-Asistente.dc.html' },
-            { t: 'Lista de espera', href: 'Funcion-ListaDeEspera.dc.html' },
-            { t: 'Formatos médicos', href: 'Funcion-Biblioteca.dc.html' },
-            { t: 'Expedientes sellados', href: 'Funcion-ExpedientesSellados.dc.html' },
+            { t: 'Cómo funciona', href: 'Costa-ComoFunciona-cs03.dc.html' },
+            { t: 'Precios', href: 'Costa-Precios-cs04.dc.html' },
+            { t: 'Seguridad', href: 'Costa-Seguridad-cs05.dc.html' },
+            { t: 'Todas las funciones', href: 'Costa-Funciones-cs02.dc.html' },
           ],
         },
         {
@@ -114,7 +113,7 @@ export default class CostaPiePagina extends Logic {
                 </p>{' '}
                 <a
                   className={'kn-btn'}
-                  href={link('Costa-Contacto-cs06.dc.html')}
+                  href={'/contacto/?interes=prueba'}
                   style={{
                     alignSelf: 'flex-start',
                     marginTop: '6px',
@@ -127,7 +126,7 @@ export default class CostaPiePagina extends Logic {
                     color: '#FFFFFF',
                   }}
                 >
-                  {'Agenda una demo'}
+                  {'Prueba 45 días gratis'}
                 </a>{' '}
               </div>{' '}
               <div
