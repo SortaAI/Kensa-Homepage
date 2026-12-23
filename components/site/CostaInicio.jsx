@@ -1,4 +1,5 @@
 'use client';
+import ContigoBand from './ContigoBand';
 // Generated from the design canvas, Costa palette (Costa-Inicio-cs01.dc.html), then edited by hand where noted.
 import React from 'react';
 import { DCLogic, link } from '@/lib/dc';
@@ -1225,6 +1226,7 @@ export default class CostaInicio extends Logic {
               </dl>{' '}
             </section>{' '}
           </div>{' '}
+          <ContigoBand />{' '}
           <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '32px 72px' }}>

@@ -13,6 +13,7 @@ class Logic extends DCLogic {
         {
           title: 'Producto',
           links: [
+            { t: 'Kensa Contigo', href: 'Contigo.dc.html' },
             { t: 'Funciones', href: 'Costa-Funciones-cs02.dc.html' },
             { t: 'Cómo funciona', href: 'Costa-ComoFunciona-cs03.dc.html' },
             { t: 'Precios', href: 'Costa-Precios-cs04.dc.html' },
@@ -22,8 +23,8 @@ class Logic extends DCLogic {
         {
           title: 'Funciones',
           links: [
-            { t: 'Asistente de WhatsApp', href: 'Funcion-Asistente.dc.html' },
             { t: 'Agenda', href: 'Funcion-Agenda.dc.html' },
+            { t: 'Asistente de WhatsApp', href: 'Funcion-Asistente.dc.html' },
             { t: 'Lista de espera', href: 'Funcion-ListaDeEspera.dc.html' },
             { t: 'Formatos médicos', href: 'Funcion-Biblioteca.dc.html' },
             { t: 'Expedientes sellados', href: 'Funcion-ExpedientesSellados.dc.html' },

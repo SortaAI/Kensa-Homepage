@@ -6,7 +6,7 @@ import CostaMegaMenu from './CostaMegaMenu';
 import CostaDropdown from './CostaDropdown';
 
 const CSS =
-  'body{margin:0}\n@keyframes kn-drop{from{opacity:0;transform:translateY(-6px)}}\n#menu-funciones,#menu-recursos,#menu-movil{animation:kn-drop .22s cubic-bezier(.16,1,.3,1)}\n@media (prefers-reduced-motion:reduce){#menu-funciones,#menu-recursos,#menu-movil{animation:none}}\n@media (max-width:600px){.kn-nav{padding:6px 6px 6px 16px !important;gap:8px !important}.kn-navdemo{padding:10px 14px !important;font-size:14px !important}}';
+  '@media (max-width:1180px){.kn-nav-opt{display:none !important}}@media (max-width:1320px){.kn-nav-opt2{display:none !important}}@media (max-width:1040px){.kn-navlinks,.kn-navlogin{display:none !important}.kn-navmenu{display:flex !important}}body{margin:0}\n@keyframes kn-drop{from{opacity:0;transform:translateY(-6px)}}\n#menu-funciones,#menu-recursos,#menu-movil{animation:kn-drop .22s cubic-bezier(.16,1,.3,1)}\n@media (prefers-reduced-motion:reduce){#menu-funciones,#menu-recursos,#menu-movil{animation:none}}\n@media (max-width:600px){.kn-nav{padding:6px 6px 6px 16px !important;gap:8px !important}.kn-navdemo{padding:10px 14px !important;font-size:14px !important}}';
 
 class Logic extends DCLogic {
   constructor(props) {
@@ -95,7 +95,7 @@ export default class CostaNavegacion extends Logic {
               />
             </a>{' '}
             <ul
-              className={'navlinks'}
+              className={'navlinks kn-navlinks'}
               style={{
                 listStyle: 'none',
                 margin: '0',
@@ -104,6 +104,7 @@ export default class CostaNavegacion extends Logic {
                 alignItems: 'center',
                 gap: '2px',
                 fontSize: '15px',
+                whiteSpace: 'nowrap',
               }}
             >
               {' '}
@@ -146,6 +147,21 @@ export default class CostaNavegacion extends Logic {
               <li>
                 <a
                   className={'kn-trigger'}
+                  href={link('Contigo.dc.html')}
+                  style={{
+                    display: 'block',
+                    textDecoration: 'none',
+                    color: '#0E2A3B',
+                    borderRadius: '999px',
+                    padding: '10px 14px',
+                  }}
+                >
+                  {'Contigo'}
+                </a>
+              </li>{' '}
+              <li className={'kn-nav-opt'}>
+                <a
+                  className={'kn-trigger'}
                   href={link('Costa-ComoFunciona-cs03.dc.html')}
                   style={{
                     display: 'block',
@@ -158,7 +174,7 @@ export default class CostaNavegacion extends Logic {
                   {'Cómo funciona'}
                 </a>
               </li>{' '}
-              <li>
+              <li className={'kn-nav-opt2'}>
                 <a
                   className={'kn-trigger'}
                   href={link('Costa-Seguridad-cs05.dc.html')}
@@ -229,9 +245,10 @@ export default class CostaNavegacion extends Logic {
               {' '}
               <a
                 href={'https://app.holakensa.com'}
-                className={'hide-sm kn-trigger'}
+                className={'hide-sm kn-trigger kn-navlogin'}
                 style={{
                   textDecoration: 'none',
+                  whiteSpace: 'nowrap',
                   color: '#0E2A3B',
                   fontSize: '15px',
                   padding: '11px 14px',
@@ -258,7 +275,7 @@ export default class CostaNavegacion extends Logic {
               </a>{' '}
               <button
                 type={'button'}
-                className={'kn-ghost show-sm'}
+                className={'kn-ghost show-sm kn-navmenu'}
                 aria-label={v.mLabel}
                 aria-expanded={v.mOpen}
                 aria-controls={v.mCtl}
@@ -382,6 +399,22 @@ export default class CostaNavegacion extends Logic {
                       }}
                     >
                       {'Funciones'}
+                    </a>
+                  </li>{' '}
+                  <li>
+                    <a
+                      className={'kn-item'}
+                      href={link('Contigo.dc.html')}
+                      style={{
+                        display: 'block',
+                        padding: '14px 12px',
+                        borderRadius: '12px',
+                        textDecoration: 'none',
+                        color: '#0E2A3B',
+                        fontSize: '16px',
+                      }}
+                    >
+                      {'Kensa Contigo'}
                     </a>
                   </li>{' '}
                   <li>

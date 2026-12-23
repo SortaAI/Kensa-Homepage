@@ -206,13 +206,13 @@ export default class CostaMegaMenu extends Logic {
             <p
               style={{ margin: '0', fontSize: '20px', fontWeight: '600', lineHeight: '1.25', letterSpacing: '-0.02em' }}
             >
-              {'Un solo flujo, 6 pasos.'}
+              {'Kensa Contigo'}
             </p>{' '}
             <p style={{ margin: '0', fontSize: '14px', lineHeight: '1.55', color: '#B9C7D0' }}>
-              {'De la solicitud al expediente firmado. Cada función le pasa su trabajo a la siguiente.'}
+              {'La parte que ven tus pacientes: tu propia página para agendar en línea y una invitación a dejar reseña en Google.'}
             </p>{' '}
             <a
-              href={link('Costa-ComoFunciona-cs03.dc.html')}
+              href={link('Contigo.dc.html')}
               style={{
                 marginTop: 'auto',
                 alignSelf: 'flex-start',
@@ -225,7 +225,7 @@ export default class CostaMegaMenu extends Logic {
                 color: '#0E2A3B',
               }}
             >
-              {'Ve cómo funciona'}
+              {'Conoce Contigo'}
             </a>{' '}
             <a
               href={link('Costa-Funciones-cs02.dc.html')}

@@ -358,6 +358,7 @@ export default class CostaPrecios extends Logic {
                 ['Firma desde el celular', 'Envía los formatos por WhatsApp, correo o enlace. El paciente llena y firma en su teléfono, sin descargar nada.'],
                 ['Expediente sellado', 'El doctor firma con su cédula verificada. El expediente queda bloqueado, con fecha, historial de acceso y página de verificación.'],
                 ['Equipo y roles', 'Recepción, doctores y administración, cada quien con su acceso.'],
+                ['Kensa Contigo', 'Tu propia página en holakensa.com para que los pacientes vean tus horarios libres y pidan su cita, más una invitación por WhatsApp a dejar reseña en Google después de cada visita atendida.'],
               ].map(([title, description]) => <div key={title} style={{ borderTop: '1px solid #DED3CD', paddingTop: '20px' }}><h3 style={{ margin: '0 0 10px', fontSize: '20px', fontWeight: 600 }}>{title}</h3><p style={{ margin: 0, color: '#4B5D69', fontSize: '16px', lineHeight: 1.7 }}>{description}</p></div>)}
             </div>
           </section>

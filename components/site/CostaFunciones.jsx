@@ -1,4 +1,5 @@
 'use client';
+import ContigoBand from './ContigoBand';
 // Generated from the design canvas, Costa palette (Costa-Funciones-cs02.dc.html), then edited by hand where noted.
 import React from 'react';
 import { DCLogic, link } from '@/lib/dc';
@@ -869,6 +870,7 @@ export default class CostaFunciones extends Logic {
               </section>{' '}
             </React.Fragment>
           ))}{' '}
+          <ContigoBand />{' '}
           <section
             data-rv={'1'}
             className={'wrap'}

@@ -11,6 +11,12 @@
     "og": "Seis pasos. Una sola herramienta",
     "priority": 0.9
   },
+  "/contigo/": {
+    "title": "Página para agendar citas en línea y reseñas en Google | Kensa",
+    "description": "Kensa Contigo le da a tu clínica su propia página conectada a tu agenda: el paciente ve tus horarios libres y pide su cita, y después de la visita recibe tu enlace de reseña en Google por WhatsApp.",
+    "og": "Tu página para que te encuentren y agenden",
+    "priority": 0.9
+  },
   "/como-funciona/": {
     "title": "Cómo digitalizar la recepción de tu clínica, paso a paso | Kensa",
     "description": "Así trabaja una clínica con Kensa: la paciente reagenda por WhatsApp, recepción confirma, llena sus formatos en el celular y el doctor firma un expediente sellado.",
