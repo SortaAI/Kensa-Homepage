@@ -17,6 +17,30 @@
     "og": "Tu página para que te encuentren y agenden",
     "priority": 0.9
   },
+  "/producto/responde/": {
+    "title": "Respuesta automática por WhatsApp para clínicas | Kensa Responde",
+    "description": "Un menú en tu mismo número de WhatsApp para agendar, reagendar o hablar con el doctor, y una bandeja para lo que necesita a tu equipo.",
+    "og": "Cada paciente recibe respuesta",
+    "priority": 0.8
+  },
+  "/producto/agenda/": {
+    "title": "Agenda médica con lista de espera | Kensa Agenda",
+    "description": "Agenda sin empalmes que respeta tus horarios y días cerrados. Confirmas en un clic y las cancelaciones se ofrecen a tu lista de espera.",
+    "og": "Sin empalmes, y los huecos se vuelven a ofrecer",
+    "priority": 0.8
+  },
+  "/producto/papeles/": {
+    "title": "Formatos médicos que el paciente llena en su celular | Kensa Papeles",
+    "description": "Manda los formatos por WhatsApp, correo o enlace. El paciente los llena y firma en su celular, y sus datos se escriben una sola vez.",
+    "og": "El paciente llena sus datos una sola vez",
+    "priority": 0.8
+  },
+  "/producto/expedientes/": {
+    "title": "Expediente clínico firmado y sellado | Kensa Expedientes",
+    "description": "Expedientes firmados con cédula verificada, bloqueados y sellados con huella SHA-256, con historial de accesos y paquete de evidencia.",
+    "og": "Firmados, protegidos y comprobables",
+    "priority": 0.8
+  },
   "/como-funciona/": {
     "title": "Cómo digitalizar la recepción de tu clínica, paso a paso | Kensa",
     "description": "Así trabaja una clínica con Kensa: la paciente reagenda por WhatsApp, recepción confirma, llena sus formatos en el celular y el doctor firma un expediente sellado.",
