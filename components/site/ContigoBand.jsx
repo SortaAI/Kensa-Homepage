@@ -6,8 +6,7 @@ import { link } from '@/lib/dc';
 const CSS = `
 .kn-cb{display:grid;grid-template-columns:minmax(0,1fr);gap:32px 56px;align-items:center;border-radius:28px;background:#0E2A3B;color:#F7F2EF;padding:clamp(28px,5vw,56px)}
 @media (min-width:900px){.kn-cb{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-.kn-cb__tag{margin:0;font-size:14px;font-weight:500;color:#F2C4AE}
-.kn-cb h2{margin:10px 0 0;font-size:clamp(28px,3.4vw,42px);line-height:1.1;letter-spacing:-0.03em;font-weight:600;text-wrap:balance}
+.kn-cb h2{margin:0;font-size:clamp(28px,3.4vw,42px);line-height:1.1;letter-spacing:-0.03em;font-weight:600;text-wrap:balance}
 .kn-cb p.kn-cb__lead{margin:18px 0 0;line-height:1.7;color:#DCE6EC;max-width:34em}
 .kn-cb ul{list-style:none;margin:22px 0 0;padding:0}
 .kn-cb li{text-wrap:pretty;border-top:1px solid rgba(220,230,236,.22);padding:12px 0;line-height:1.55;color:#DCE6EC}
@@ -25,10 +24,9 @@ export default function ContigoBand({ id = 'contigo' }) {
       <style dangerouslySetInnerHTML={{ __html: SHOT_SLOT_CSS + CSS }} />
       <div className="kn-cb">
         <div>
-          <p className="kn-cb__tag">Kensa Contigo · la parte que ven tus pacientes</p>
-          <h2 id={`${id}-t`}>Tu propia página para que te encuentren y agenden</h2>
+          <h2 id={`${id}-t`}>Kensa Contigo: tu propia página para que te encuentren y agenden</h2>
           <p className="kn-cb__lead">
-            Cada clínica en Kensa tiene su página en holakensa.com, conectada a su agenda. El paciente ve tus horarios
+            La parte de Kensa que ven tus pacientes. Cada clínica tiene su página en holakensa.com, conectada a su agenda. El paciente ve tus horarios
             libres y pide su cita; tu equipo la confirma desde Por confirmar.
           </p>
           <ul>
