@@ -8,6 +8,7 @@ import CostaPiePagina from './CostaPiePagina';
 import WaNote from './WaNote';
 import { CONTACT } from '@/lib/contact';
 import { NavIcon } from './navIcons';
+import NewBadge from './NewBadge';
 
 const TRIAL = '/contacto/?interes=prueba';
 const INCLUDED = [
@@ -392,7 +393,7 @@ export default class CostaPrecios extends Logic {
               {INCLUDED.map(([name, href, icon, what, items]) => (
                 <li key={name} className={name === 'Kensa Contigo' ? 'pr-mod pr-mod-dark' : 'pr-mod'}>
                   <a href={link(href)}>
-                    <span className="pr-mod-top"><i aria-hidden="true"><NavIcon name={icon} size={20} /></i><strong>{name}</strong></span>
+                    <span className="pr-mod-top"><i aria-hidden="true"><NavIcon name={icon} size={20} /></i><strong>{name}{name === 'Kensa Contigo' && <NewBadge dark />}</strong></span>
                     <span className="pr-mod-what">{what}</span>
                     <span className="pr-mod-list">{items.map((t) => <span key={t}><NavIcon name="check" size={14} />{t}</span>)}</span>
                     <span className="pr-mod-go">Ver {name.replace('Kensa ', '')}<NavIcon name="send" size={13} /></span>

@@ -4,6 +4,7 @@
 import React from 'react';
 import { link } from '@/lib/dc';
 import { NavIcon } from './navIcons';
+import NewBadge from './NewBadge';
 
 export const MENU_CSS = `
 .kn-mm{font-family:'Poppins',system-ui,sans-serif;color:#0E2A3B;box-sizing:border-box;width:100%;background:#FFFFFF;border:1px solid #E8DFDA;border-radius:24px;box-shadow:0 24px 60px rgba(14,42,59,0.14);padding:16px;display:grid;grid-template-columns:minmax(0,1fr) 300px;align-items:stretch;gap:16px}
@@ -52,7 +53,7 @@ export default function CostaMegaMenu() {
                 <a className="kn-mm__it" href={link(href)}>
                   <span className="kn-mm__ic"><NavIcon name={icon} size={20} /></span>
                   <span>
-                    <b>{name}</b>
+                    <b>{name}{name === 'Kensa Contigo' && <NewBadge />}</b>
                     <span className="kn-mm__l">{line}</span>
                   </span>
                 </a>

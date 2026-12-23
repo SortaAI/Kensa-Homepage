@@ -3,6 +3,7 @@
 import React from 'react';
 import { DCLogic, link } from '@/lib/dc';
 import { whatsapp } from '@/lib/contact';
+import NewBadge from './NewBadge';
 
 const CSS = 'body{margin:0}';
 
@@ -172,7 +173,7 @@ export default class CostaPiePagina extends Logic {
                                   gap: '6px',
                                 }}
                               >
-                                {l?.t}
+                                {l?.t}{l?.t === 'Kensa Contigo' && <NewBadge />}
                                 {l?.ext ? (
                                   <>
                                     <svg

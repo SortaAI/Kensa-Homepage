@@ -133,6 +133,7 @@ const CSS = `
 .mp-related a:hover{background:#F2E9E5}
 .mp-related svg{color:#18648A}
 @media (max-width:1100px){.mp-chip.c-far{display:none}}
+@media (max-width:1180px){.mp-chip.c-0{left:-12px!important}}
 @media (max-width:760px){.mp-chip{position:static;margin:10px auto 0;width:max-content;max-width:100%;white-space:normal}.mp-stage{display:flex;flex-direction:column}.mp-chip{box-shadow:none}.mp-stage .mp-slot{order:-1}.mp-chip.c-far{display:flex}.mp-lead{font-size:16px}.mp-trust{flex-direction:column;align-items:center}.mp-trust li+li::before{display:none}.mp-vig .mp-card:nth-child(n){margin-left:0}}
 @media (prefers-reduced-motion:reduce){.mp-chip{animation:none}.mp-btn:hover{transform:none}}
 `;
@@ -163,7 +164,7 @@ const SHOT_CSS = `.mp-media{position:relative}
 `;
 
 const POS = [
-  { left: '-28px', top: '12%' },
+  { left: '-84px', top: '50%' },
   { right: '-32px', top: '8%' },
   { left: '-36px', bottom: '14%' },
   { right: '-24px', bottom: '10%' },
@@ -171,7 +172,7 @@ const POS = [
 
 function Chip({ c, i }) {
   return (
-    <div className={`mp-chip t-${c.tone || 'blue'}${i > 1 ? ' c-far' : ''}`} aria-hidden="true" style={{ ...POS[i], animationDelay: `${0.15 + i * 0.12}s` }}>
+    <div className={`mp-chip c-${i} t-${c.tone || 'blue'}${i > 1 ? ' c-far' : ''}`} aria-hidden="true" style={{ ...POS[i], animationDelay: `${0.15 + i * 0.12}s` }}>
       <i><NavIcon name={c.icon} size={15} /></i>
       <span>
         {c.small ? <small>{c.small}</small> : null}
