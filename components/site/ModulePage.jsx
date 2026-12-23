@@ -137,6 +137,31 @@ const CSS = `
 @media (prefers-reduced-motion:reduce){.mp-chip{animation:none}.mp-btn:hover{transform:none}}
 `;
 
+const SHOT_CSS = `.mp-media{position:relative}
+.has-phone .mp-chip:nth-of-type(4){display:none}
+.has-phone + .mp-trust{margin-top:64px}
+.mp-win{position:relative;border-radius:18px;background:#FFFFFF;border:1px solid #E4D9D2;box-shadow:0 40px 90px -20px rgba(14,42,59,.22),0 12px 28px rgba(14,42,59,.06);overflow:hidden}
+.mp-win__bar{display:flex;align-items:center;gap:6px;height:30px;padding:0 14px;background:#F6F1EE;border-bottom:1px solid #EDE4DE}
+.mp-win__bar i{width:9px;height:9px;border-radius:50%;background:#DCCFC7}
+.mp-win__bar span{margin-left:12px;flex:0 1 260px;height:16px;border-radius:6px;background:#FFFFFF;border:1px solid #EDE4DE;font-size:10px;line-height:14px;color:#56656F;padding:0 8px;overflow:hidden;white-space:nowrap}
+.mp-win img,.mp-shotcard img,.mp-phone img,.mp-framed img{display:block;width:100%;height:auto}
+.mp-phone{position:absolute;z-index:3;right:-3%;bottom:-9%;width:clamp(120px,21%,220px);padding:7px;border-radius:34px;background:#0E2A3B;box-shadow:0 36px 70px -16px rgba(14,42,59,.45)}
+.mp-phone img{border-radius:27px}
+.mp-phone.is-framed{padding:0;background:none;box-shadow:none;filter:drop-shadow(0 30px 40px rgba(14,42,59,.28))}
+.mp-phone.is-framed img{border-radius:0}
+.mp-shot-wrap{position:relative;border-radius:28px;padding:clamp(20px,3.4vw,40px);background:radial-gradient(120% 90% at 100% 0%,#F6DCCD 0%,rgba(246,220,205,0) 60%),radial-gradient(100% 80% at 0% 100%,#D9E7F0 0%,rgba(217,231,240,0) 60%),#F7F1ED;display:flex;justify-content:center;align-items:center;overflow:hidden}
+.mp-shotcard{border-radius:14px;overflow:hidden;background:#FFFFFF;border:1px solid #E4D9D2;box-shadow:0 16px 30px -10px rgba(14,42,59,.16)}
+.k-crop{justify-content:flex-start;padding-right:0;padding-bottom:0;align-items:flex-end}
+.k-crop .mp-shotcard{flex:none;width:128%;border-radius:14px 0 0 0;border-right:0;border-bottom:0}
+.k-panel .mp-shotcard{width:min(100%,330px)}
+.k-panel{max-height:520px;align-items:flex-start}
+.k-panel .mp-shotcard{-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+.k-phone .mp-phone,.k-framed .mp-phone{position:static;width:min(62%,250px)}
+.k-framed{padding-bottom:0;align-items:flex-end;max-height:520px}
+.k-framed .mp-phone{width:min(56%,240px);margin-bottom:-28%}
+@media (max-width:760px){.mp-stage .mp-media{order:-1;margin-bottom:28px}.mp-phone{right:2%;bottom:-6%;width:26%;padding:4px;border-radius:20px}.mp-phone img{border-radius:16px}.mp-win__bar{height:22px}.mp-win__bar span{display:none}}
+`;
+
 const POS = [
   { left: '-28px', top: '12%' },
   { right: '-32px', top: '8%' },
@@ -167,6 +192,44 @@ function Slot({ shot }) {
   );
 }
 
+
+function Phone({ img, className = '' }) {
+  return (
+    <div className={`mp-phone${img.framed ? ' is-framed' : ''} ${className}`}>
+      <img src={img.src} width={img.w} height={img.h} alt={img.alt} loading="lazy" decoding="async" />
+    </div>
+  );
+}
+
+function Hero({ hero }) {
+  if (!hero.img) return <Slot shot={hero} />;
+  const i = hero.img;
+  return (
+    <div className="mp-media">
+      <figure className="mp-win" style={{ margin: 0 }}>
+        <div className="mp-win__bar" aria-hidden="true"><i /><i /><i /><span>{hero.url || 'app.holakensa.com'}</span></div>
+        <img src={i.src} width={i.w} height={i.h} alt={i.alt} fetchPriority="high" decoding="async" sizes="(max-width: 1040px) 100vw, 1000px" />
+      </figure>
+      {hero.phone ? <Phone img={hero.phone} /> : null}
+    </div>
+  );
+}
+
+function Shot({ img }) {
+  const k = img.kind;
+  return (
+    <div className={`mp-shot-wrap k-${k}`}>
+      {k === 'phone' || k === 'framed' ? (
+        <Phone img={img} />
+      ) : (
+        <div className="mp-shotcard">
+          <img src={img.src} width={img.w} height={img.h} alt={img.alt} loading="lazy" decoding="async" />
+        </div>
+      )}
+    </div>
+  );
+}
+
 function Vignette({ f }) {
   return (
     <div>
@@ -190,7 +253,7 @@ function Vignette({ f }) {
 export default function ModulePage({ m }) {
   return (
     <CostaShell>
-      <style dangerouslySetInnerHTML={{ __html: CSS }} />
+      <style dangerouslySetInnerHTML={{ __html: CSS + SHOT_CSS }} />
       <div className="mp">
         <div className="wrap">
           <section className="mp-hero" aria-labelledby="mp-h1">
@@ -210,9 +273,9 @@ export default function ModulePage({ m }) {
               )}
             </div>
             <p className="mp-small">Piloto de 45 días sin costo. Te ayudamos a configurarlo.</p>
-            <div className="mp-stage">
+            <div className={`mp-stage${m.hero.phone ? ' has-phone' : ''}`}>
               {m.chips.map((c, i) => <Chip c={c} i={i} key={c.text} />)}
-              <Slot shot={m.hero} />
+              <Hero hero={m.hero} />
             </div>
             <ul className="mp-trust">
               {m.trust.map((t) => <li key={t}>{t}</li>)}
@@ -256,7 +319,7 @@ export default function ModulePage({ m }) {
                       ))}
                     </ul>
                   </div>
-                  <Vignette f={f} />
+                  {f.img ? <Shot img={f.img} /> : <Vignette f={f} />}
                 </article>
               ))}
             </div>

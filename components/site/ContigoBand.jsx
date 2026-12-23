@@ -1,9 +1,13 @@
-import ShotSlot, { SHOT_SLOT_CSS } from './ShotSlot';
+import { SHOTS } from '@/lib/shots';
 import { link } from '@/lib/dc';
 
 // A band that introduces Kensa Contigo on pages about the rest of Kensa. It sits apart from
 // the reception flow on purpose: the flow is what the team does, Contigo is what patients see.
 const CSS = `
+.kn-cb__phones{display:flex;justify-content:center;align-items:flex-start;gap:clamp(12px,2.4vw,24px)}
+.kn-cb__phone{width:min(44%,230px);padding:6px;border-radius:32px;background:#1C3A4C;box-shadow:0 30px 60px -18px rgba(0,0,0,.55)}
+.kn-cb__phone:last-child{margin-top:48px}
+.kn-cb__phone img{display:block;width:100%;height:auto;border-radius:26px}
 .kn-cb{display:grid;grid-template-columns:minmax(0,1fr);gap:32px 56px;align-items:center;border-radius:28px;background:#0E2A3B;color:#F7F2EF;padding:clamp(28px,5vw,56px)}
 @media (min-width:900px){.kn-cb{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .kn-cb h2{margin:0;font-size:clamp(28px,3.4vw,42px);line-height:1.1;letter-spacing:-0.03em;font-weight:600;text-wrap:balance}
@@ -21,7 +25,7 @@ const CSS = `
 export default function ContigoBand({ id = 'contigo' }) {
   return (
     <section id={id} className="wrap" style={{ paddingTop: '120px' }} aria-labelledby={`${id}-t`}>
-      <style dangerouslySetInnerHTML={{ __html: SHOT_SLOT_CSS + CSS }} />
+      <style dangerouslySetInnerHTML={{ __html: CSS }} />
       <div className="kn-cb">
         <div>
           <h2 id={`${id}-t`}>Kensa Contigo: tu propia página para que te encuentren y agenden</h2>
@@ -39,12 +43,13 @@ export default function ContigoBand({ id = 'contigo' }) {
             <a className="kn-cb__link" href="https://www.holakensa.com/c/clinica-valle-norte/" target="_blank" rel="noopener">Ver una página de ejemplo</a>
           </div>
         </div>
-        <ShotSlot
-          frame="S140 + S141 · Mobile public page y elegir horario (780×1688)"
-          mockup="Dos iPhone 17 Pro lado a lado (diseño de dos dispositivos), fondo oscuro tono #0E2A3B"
-          note="Recortar la franja «Página de demostración» en ambos."
-          ratio="4 / 3"
-        />
+        <div className="kn-cb__phones">
+          {[SHOTS['contigo-inicio-movil'], SHOTS['contigo-agendar-movil']].map((img) => (
+            <div className="kn-cb__phone" key={img.src}>
+              <img src={img.src} width={img.w} height={img.h} alt={img.alt} loading="lazy" decoding="async" />
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );
