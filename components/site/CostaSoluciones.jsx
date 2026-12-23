@@ -8,11 +8,11 @@ import { NavIcon } from './navIcons';
 import { MENU_CSS } from './CostaMegaMenu';
 
 const SITUATIONS = [
-  ['Recepción saturada de WhatsApp', '/recursos/organizar-recepcion-varios-medicos/', 'inbox'],
+  ['Recepción saturada de WhatsApp', '/soluciones/recepcion-saturada-whatsapp/', 'inbox'],
   ['Pacientes que no regresan', '/contigo/', 'refresh'],
-  ['Citas canceladas de último momento', '/recursos/cubrir-cancelaciones-citas-medicas/', 'clock'],
-  ['Ya uso Doctoralia gratis', '/recursos/alternativa-a-doctoralia/', 'swap'],
-  ['Papeleo en cada consulta', '/recursos/reducir-papeleo-consultorio/', 'clipboard'],
+  ['Citas canceladas de último momento', '/soluciones/cancelaciones-de-ultimo-momento/', 'clock'],
+  ['Ya uso Doctoralia gratis', '/soluciones/ya-uso-doctoralia/', 'swap'],
+  ['Papeleo en cada consulta', '/soluciones/papeleo-en-cada-consulta/', 'clipboard'],
 ];
 
 const CLINICS = [

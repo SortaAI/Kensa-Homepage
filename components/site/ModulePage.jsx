@@ -90,6 +90,15 @@ const CSS = `
 .mp-flow h3{margin:10px 0 0;font-size:19px;line-height:1.3;font-weight:600}
 .mp-flow p{grid-column:2;margin:6px 0 0;font-size:15px;line-height:1.6;color:#4B5D69}
 @media (min-width:900px){.mp-flow li:not(:last-child)::after{content:"";position:absolute;top:50px;right:-17px;width:18px;height:2px;background:#D6CBC4}}
+.mp-mods{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@media (min-width:860px){.mp-mods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mp-mods a{display:flex;align-items:center;gap:16px;padding:20px;border-radius:20px;background:#FFFFFF;border:1px solid #E8DFDA;text-decoration:none;color:#0E2A3B;transition:background-color .15s ease-out,border-color .15s ease-out}
+.mp-mods a:hover{background:#F2E9E5;border-color:#D6CBC4}
+.mp-mods i{flex:0 0 48px;height:48px;border-radius:14px;display:grid;place-items:center;background:#E3EEF4;color:#18648A;font-style:normal}
+.mp-mods a>span{flex:1;min-width:0}
+.mp-mods b{display:block;font-size:17px;font-weight:600}
+.mp-mods a>span>span{display:block;margin-top:4px;font-size:15px;line-height:1.55;color:#4B5D69}
+.mp-mods svg{flex:0 0 auto;color:#4B5D69}
 .mp-obj{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:40px}
 @media (min-width:860px){.mp-obj{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .mp-obj>div{border-top:2px solid #0E2A3B;padding-top:20px}
@@ -187,7 +196,7 @@ export default function ModulePage({ m }) {
           <section className="mp-hero" aria-labelledby="mp-h1">
             <div className="mp-hero__glow" aria-hidden="true" />
             <div className="mp-hero__arc" aria-hidden="true" />
-            <nav className="mp-crumbs" aria-label="Migas de pan"><a href="/funciones/">Producto</a><span aria-hidden="true">/</span><span>{m.name}</span></nav>
+            <nav className="mp-crumbs" aria-label="Migas de pan"><a href={m.crumb ? m.crumb[1] : '/funciones/'}>{m.crumb ? m.crumb[0] : 'Producto'}</a><span aria-hidden="true">/</span><span>{m.name}</span></nav>
             <h1 id="mp-h1">
               {m.h1[0]} <span>{m.h1[1]}</span><em>.</em>
             </h1>
@@ -218,7 +227,7 @@ export default function ModulePage({ m }) {
                 <ul>{m.ba.before.map((t) => <li key={t}>{t}</li>)}</ul>
               </div>
               <div className="mp-ba__after">
-                <h3>Con {m.name}</h3>
+                <h3>{m.afterTitle || `Con ${m.name}`}</h3>
                 <ul>
                   {m.ba.after.map((t) => (
                     <li key={t}>
@@ -264,6 +273,23 @@ export default function ModulePage({ m }) {
             </ol>
           </section>
 
+
+          {m.modules ? (
+            <section className="mp-sec" aria-labelledby="mp-mods" data-rv="1">
+              <h2 id="mp-mods" className="mp-h2">Los módulos <span>que lo hacen</span><em>.</em></h2>
+              <ul className="mp-mods">
+                {m.modules.map(([name, href, icon, what]) => (
+                  <li key={name}>
+                    <a href={link(href)}>
+                      <i><NavIcon name={icon} size={22} /></i>
+                      <span><b>{name}</b><span>{what}</span></span>
+                      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14m-6-6 6 6-6 6" /></svg>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
           <section className="mp-sec" aria-labelledby="mp-obj" data-rv="1">
             <h2 id="mp-obj" className="mp-h2">Lo que nos <span>preguntan primero</span><em>.</em></h2>
             <div className="mp-obj">

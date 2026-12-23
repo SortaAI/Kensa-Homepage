@@ -41,6 +41,30 @@
     "og": "Firmados, protegidos y comprobables",
     "priority": 0.8
   },
+  "/soluciones/recepcion-saturada-whatsapp/": {
+    "title": "Recepción saturada de WhatsApp en tu clínica: cómo ordenarla | Kensa",
+    "description": "Un menú en tu mismo número de WhatsApp resuelve agendar, reagendar y pedir formatos. Tu equipo solo atiende lo que necesita a una persona.",
+    "og": "Que tu recepción deje de contestar lo mismo",
+    "priority": 0.7
+  },
+  "/soluciones/cancelaciones-de-ultimo-momento/": {
+    "title": "Cubrir citas canceladas de último momento con lista de espera | Kensa",
+    "description": "Cuando alguien cancela, tu equipo ofrece el horario a la lista de espera y Kensa manda las ofertas por WhatsApp, una por una.",
+    "og": "Un hueco que se vuelve a llenar",
+    "priority": 0.7
+  },
+  "/soluciones/ya-uso-doctoralia/": {
+    "title": "¿Ya usas Doctoralia? Ten tu propia página de citas | Kensa",
+    "description": "Conserva tu directorio y suma una página solo tuya, conectada a tu agenda, más confirmaciones, formatos y expediente en Kensa.",
+    "og": "Quédate en tu directorio y ten tu propia página",
+    "priority": 0.7
+  },
+  "/soluciones/papeleo-en-cada-consulta/": {
+    "title": "Menos papeleo en el consultorio: formatos en el celular | Kensa",
+    "description": "El paciente llena y firma sus formatos en el celular antes de la visita, escribiendo sus datos una vez, y terminan en un expediente firmado.",
+    "og": "Menos tabla y pluma, más consulta",
+    "priority": 0.7
+  },
   "/como-funciona/": {
     "title": "Cómo digitalizar la recepción de tu clínica, paso a paso | Kensa",
     "description": "Así trabaja una clínica con Kensa: la paciente reagenda por WhatsApp, recepción confirma, llena sus formatos en el celular y el doctor firma un expediente sellado.",
