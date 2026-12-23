@@ -219,6 +219,7 @@ export default function ModulePage({ m }) {
             </ul>
           </section>
 
+          {m.ba ? (
           <section className="mp-sec" aria-labelledby="mp-ba" data-rv="1">
             <h2 id="mp-ba" className="mp-h2">{m.ba.title[0]} <span>{m.ba.title[1]}</span><em>.</em></h2>
             <div className="mp-ba">
@@ -239,6 +240,7 @@ export default function ModulePage({ m }) {
               </div>
             </div>
           </section>
+          ) : null}
 
           <section className="mp-sec" aria-labelledby="mp-feats">
             <h2 id="mp-feats" className="mp-h2" data-rv="1">{m.featsTitle[0]} <span>{m.featsTitle[1]}</span><em>.</em></h2>
@@ -290,6 +292,7 @@ export default function ModulePage({ m }) {
               </ul>
             </section>
           ) : null}
+          {m.objections ? (
           <section className="mp-sec" aria-labelledby="mp-obj" data-rv="1">
             <h2 id="mp-obj" className="mp-h2">Lo que nos <span>preguntan primero</span><em>.</em></h2>
             <div className="mp-obj">
@@ -301,6 +304,7 @@ export default function ModulePage({ m }) {
               ))}
             </div>
           </section>
+          ) : null}
 
           <section className="mp-sec" aria-labelledby="mp-proof" data-rv="1">
             <div className="mp-proof">
