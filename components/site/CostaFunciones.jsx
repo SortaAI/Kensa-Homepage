@@ -1,5 +1,27 @@
 'use client';
 import ContigoBand from './ContigoBand';
+import { NavIcon } from './navIcons';
+
+const FN_MODULES = [
+  ['Kensa Contigo', 'Contigo.dc.html', 'browser', 'Tu página para que pidan su cita.'],
+  ['Kensa Responde', '/producto/responde/', 'chat', 'Respuesta en WhatsApp, también de noche.'],
+  ['Kensa Agenda', '/producto/agenda/', 'calendar', 'Sin empalmes y con lista de espera.'],
+  ['Kensa Papeles', '/producto/papeles/', 'file', 'Formatos que se llenan en el celular.'],
+  ['Kensa Expedientes', '/producto/expedientes/', 'shield', 'Firmados, bloqueados y comprobables.'],
+];
+const FN_CSS = `.fn-mods h2{margin:0 0 20px;font-size:15px;font-weight:500;color:#4B5D69;text-align:center;letter-spacing:0}
+.fn-mods ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.fn-mods a{display:flex;flex-direction:column;gap:8px;height:100%;padding:18px;border-radius:18px;background:#FFFFFF;border:1px solid #E4D9D2;text-decoration:none;color:#0E2A3B;transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s ease-out}
+.fn-mods a:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(14,42,59,0.09);color:#0E2A3B}
+.fn-mods li:first-child a{background:#0E2A3B;border-color:#0E2A3B;color:#FFFFFF}
+.fn-mods i{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:#EAF2F6;color:#18648A}
+.fn-mods li:first-child i{background:rgba(255,255,255,0.1);color:#F4C7B3}
+.fn-mods strong{font-size:16px;font-weight:600}
+.fn-mods span{font-size:14px;line-height:1.5;color:#4B5D69;text-wrap:pretty}
+.fn-mods li:first-child span{color:#DCE6EC}
+@media (max-width:1000px){.fn-mods ul{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:620px){.fn-mods ul{grid-template-columns:1fr 1fr}.fn-mods li:first-child{grid-column:1/-1}}
+@media (prefers-reduced-motion:reduce){.fn-mods a:hover{transform:none}}`;
 // Generated from the design canvas, Costa palette (Costa-Funciones-cs02.dc.html), then edited by hand where noted.
 import React from 'react';
 import { DCLogic, link } from '@/lib/dc';
@@ -378,7 +400,7 @@ export default class CostaFunciones extends Logic {
     const v = this.renderVals() || {};
     return (
       <>
-        <style dangerouslySetInnerHTML={{ __html: CSS }} />{' '}
+        <style dangerouslySetInnerHTML={{ __html: CSS + FN_CSS }} />{' '}
         <div
           style={{
             fontFamily: "'Poppins', system-ui, sans-serif",
@@ -450,6 +472,20 @@ export default class CostaFunciones extends Logic {
               ))}{' '}
             </nav>{' '}
           </section>{' '}
+          <section className="wrap fn-mods" aria-labelledby="fn-mods-h" style={{ paddingTop: '64px' }}>
+            <h2 id="fn-mods-h">Las funciones, agrupadas en cinco módulos</h2>
+            <ul>
+              {FN_MODULES.map(([name, href, icon, what]) => (
+                <li key={name}>
+                  <a href={link(href)}>
+                    <i aria-hidden="true"><NavIcon name={icon} size={20} /></i>
+                    <strong>{name}</strong>
+                    <span>{what}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
           <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '88px' }}>
             {' '}
             <div style={{ display: 'flex', gap: '56px', alignItems: 'flex-start' }}>
