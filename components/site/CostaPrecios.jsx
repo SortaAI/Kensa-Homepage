@@ -7,6 +7,42 @@ import CostaEncabezado from './CostaEncabezado';
 import CostaPiePagina from './CostaPiePagina';
 import WaNote from './WaNote';
 import { CONTACT } from '@/lib/contact';
+import { NavIcon } from './navIcons';
+
+const TRIAL = '/contacto/?interes=prueba';
+const INCLUDED = [
+  ['Kensa Contigo', 'Contigo.dc.html', 'browser', 'Tu propia página para que los pacientes pidan su cita.', ['Horarios libres a la vista', 'Solicitudes llegan a Por confirmar', 'Invitación a reseñar en Google']],
+  ['Kensa Responde', '/producto/responde/', 'chat', 'Cada mensaje de WhatsApp recibe respuesta, también de noche.', ['Menú en tu mismo número', 'Una bandeja para el equipo']],
+  ['Kensa Agenda', '/producto/agenda/', 'calendar', 'Citas sin empalmes y huecos que se vuelven a ofrecer.', ['Vista de día, semana y mes', 'Lista de espera, una oferta a la vez']],
+  ['Kensa Papeles', '/producto/papeles/', 'file', 'El paciente llena y firma en su celular.', ['7 formatos o los tuyos', 'Sus datos se escriben una vez']],
+  ['Kensa Expedientes', '/producto/expedientes/', 'shield', 'Expedientes firmados, bloqueados y comprobables.', ['Firma con cédula verificada', 'Sello y página de verificación']],
+];
+const INC_CSS = `.pr-inc-head{display:grid;grid-template-columns:1.1fr 1fr;gap:24px 48px;align-items:end;margin-bottom:36px}
+.pr-inc-head h2{margin:0;font-size:clamp(28px,3.4vw,40px);font-weight:600;letter-spacing:-0.03em;line-height:1.12}
+.pr-inc-head h2 span{color:#18648A}.pr-inc-head h2 em{font-style:normal;color:#E0987A}
+.pr-inc-head p{margin:0;color:#4B5D69;font-size:17px;line-height:1.6}
+.pr-mods{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pr-mod>a,.pr-mod-team{display:flex;flex-direction:column;gap:12px;height:100%;padding:24px;border-radius:22px;background:#FFFFFF;border:1px solid #E4D9D2;text-decoration:none;color:#0E2A3B;transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s ease-out,border-color .2s}
+.pr-mod>a:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(14,42,59,0.10);border-color:#D6CBC4;color:#0E2A3B}
+.pr-mod-dark{grid-row:span 2}
+.pr-mod-dark>a{background:#0E2A3B;border-color:#0E2A3B;color:#FFFFFF}.pr-mod-dark>a:hover{color:#FFFFFF;border-color:#0E2A3B}
+.pr-mod-team{background:#F2E9E5;border-color:#F2E9E5}
+.pr-mods>.pr-mod-team{grid-column:1/-1;flex-direction:row;align-items:center;gap:16px 24px;flex-wrap:wrap}
+.pr-mod-top{display:flex;align-items:center;gap:12px}
+.pr-mod-top i{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#EAF2F6;color:#18648A;flex:none}
+.pr-mod-dark .pr-mod-top i{background:rgba(255,255,255,0.1);color:#F4C7B3}
+.pr-mod-top strong{font-size:19px;font-weight:600;letter-spacing:-0.01em}
+.pr-mod-what{color:#4B5D69;font-size:15.5px;line-height:1.55;text-wrap:pretty}
+.pr-mod-dark .pr-mod-what{color:#DCE6EC;font-size:17px}
+.pr-mod-list{display:flex;flex-direction:column;gap:8px;margin-top:2px}
+.pr-mod-list span{display:flex;gap:8px;align-items:center;font-size:14.5px;color:#0E2A3B}
+.pr-mod-list svg{color:#2F7D5B;flex:none}
+.pr-mod-dark .pr-mod-list{margin-top:auto;padding-top:20px;border-top:1px solid rgba(255,255,255,0.14);gap:12px}
+.pr-mod-dark .pr-mod-list span{color:#FFFFFF;font-size:15.5px}.pr-mod-dark .pr-mod-list svg{color:#9FD8BD}
+.pr-mod-go{margin-top:auto;display:inline-flex;gap:6px;align-items:center;font-size:14.5px;font-weight:500;color:#18648A}
+.pr-mod-dark .pr-mod-go{margin-top:12px;color:#F4C7B3}
+@media (max-width:980px){.pr-mods{grid-template-columns:1fr 1fr}.pr-inc-head{grid-template-columns:1fr}}
+@media (max-width:620px){.pr-mods{grid-template-columns:1fr}.pr-mod-dark{grid-row:auto}}`;
 
 const CSS =
   'body{margin:0;background:#F9F4F0}\n:root{color-scheme:light}\n[id]{scroll-margin-top:24px}\nh1,h2,h3{text-wrap:balance}\np{text-wrap:pretty}\na,button,input,label{touch-action:manipulation;-webkit-tap-highlight-color:rgba(14,42,59,0.08)}\na,button{transition:background-color .15s ease-out,border-color .15s ease-out,color .15s ease-out}\nnav a:not([style*="background: #18648A"]):hover{text-decoration:underline}\n:is(a,button)[style*="background: #18648A"]:hover{background:#114E6C !important}\na[style*="border: 1px solid #D6CBC4"]:hover{background:#F2E9E5 !important;border-color:#0E2A3B !important}\nbutton[aria-expanded]:hover{color:#4B5D69 !important}\n.skip{position:absolute;left:-9999px;top:12px;z-index:10;background:#0E2A3B;color:#FFFFFF;padding:10px 16px;border-radius:999px;text-decoration:none}\n.skip:focus{left:16px}\n@media (prefers-reduced-motion:reduce){*{transition:none !important}}\n::selection{background:#0E2A3B;color:#FFFFFF}\n:focus-visible{outline:2px solid #0E2A3B;outline-offset:3px;border-radius:6px}\ninput{caret-color:#0E2A3B}\na{color:#0E2A3B}a:hover{color:#4B5D69}\n*{box-sizing:border-box}\nbutton{font:inherit;cursor:pointer}\n.wrap{width:100%;max-width:1200px;margin:0 auto;padding-left:clamp(16px,4vw,40px);padding-right:clamp(16px,4vw,40px)}\n@media (max-width:820px){.hide-sm{display:none !important}.navlinks{display:none !important}}\n.kn-item:hover,.kn-trigger:hover{background:#F2E9E5 !important}\n.show-sm{display:none}\n@media (max-width:820px){.navlinks,.hide-sm{display:none !important}.show-sm{display:flex !important}}\n/* motion */\n.kn-btn,.kn-ghost{transition:background-color .15s ease-out,border-color .15s ease-out,color .15s ease-out,transform .2s cubic-bezier(.16,1,.3,1),box-shadow .2s ease-out}\n.kn-btn:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(24,100,138,0.22)}\n.kn-btn:active{transform:translateY(0);box-shadow:0 2px 6px rgba(24,100,138,0.18);transition-duration:.08s}\n.kn-ghost:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(14,42,59,0.08)}\nli a > span[aria-hidden] svg{transition:transform .2s cubic-bezier(.16,1,.3,1)}\nli a:hover > span[aria-hidden] svg,li a:focus-visible > span[aria-hidden] svg{transform:translateX(3px)}\n.kn-card{transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s ease-out}\n.kn-card:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(14,42,59,0.10)}\nbutton[aria-expanded="true"] + *{animation:kn-open .3s cubic-bezier(.16,1,.3,1)}\n@keyframes kn-open{from{opacity:0;transform:translateY(-4px)}}\n[data-rv="pre"]{opacity:0;transform:translateY(14px)}\n[data-rv="in"]{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}\n@media (prefers-reduced-motion:reduce){[data-rv]{opacity:1 !important;transform:none !important}.kn-card:hover,.kn-btn:hover,.kn-ghost:hover,li a:hover > span[aria-hidden] svg{transform:none !important}button[aria-expanded="true"] + *{animation:none}}';
@@ -110,7 +146,7 @@ export default class CostaPrecios extends Logic {
     const v = this.renderVals() || {};
     return (
       <>
-        <style dangerouslySetInnerHTML={{ __html: CSS }} />{' '}
+        <style dangerouslySetInnerHTML={{ __html: CSS + INC_CSS }} />{' '}
         <div
           style={{
             fontFamily: "'Poppins', system-ui, sans-serif",
@@ -186,7 +222,7 @@ export default class CostaPrecios extends Logic {
                 >
                   {'¿Cuánto se te va en cancelaciones?'}
                 </h2>{' '}
-                <p style={{ margin: '0', fontSize: '13px', lineHeight: '1.5', color: '#B9C7D0' }}>
+                <p style={{ margin: '0', fontSize: '13px', lineHeight: '1.5', color: '#DCE6EC' }}>
                   {'Es una estimación con tus datos, no una promesa.'}
                 </p>{' '}
               </div>{' '}
@@ -347,20 +383,27 @@ export default class CostaPrecios extends Logic {
               </div>{' '}
             </section>{' '}
           </div>{' '}
-          <section className="wrap" aria-labelledby="incluye-kensa" style={{ paddingTop: '80px' }}>
-            <h2 id="incluye-kensa" style={{ margin: '0 0 32px', fontSize: 'clamp(28px,3.4vw,40px)', fontWeight: 600, letterSpacing: '-0.03em' }}>Lo que incluye todo Kensa</h2>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))', gap: '28px 40px' }}>
-              {[
-                ['Solicitudes en un solo lugar', 'Tus pacientes agendan, reagendan o piden hablar con el doctor desde un menú en tu mismo número de WhatsApp. Tu equipo contesta todo desde una sola bandeja.'],
-                ['Agenda sin empalmes', 'Horarios, días cerrados y solicitudes por confirmar. Las confirmaciones salen por WhatsApp.'],
-                ['Lista de espera para cubrir cancelaciones', 'Cuando alguien cancela, tu equipo elige a quién ofrecerle el horario. Kensa envía las ofertas por WhatsApp, una por una, para ayudarte a recuperar ese espacio.'],
-                ['Formatos que se llenan solos', 'El paciente escribe sus datos una vez y salen en todos los formatos de la visita. Usa nuestra biblioteca de 7 formatos o sube los tuyos.'],
-                ['Firma desde el celular', 'Envía los formatos por WhatsApp, correo o enlace. El paciente llena y firma en su teléfono, sin descargar nada.'],
-                ['Expediente sellado', 'El doctor firma con su cédula verificada. El expediente queda bloqueado, con fecha, historial de acceso y página de verificación.'],
-                ['Equipo y roles', 'Recepción, doctores y administración, cada quien con su acceso.'],
-                ['Kensa Contigo', 'Tu propia página en holakensa.com para que los pacientes vean tus horarios libres y pidan su cita, más una invitación por WhatsApp a dejar reseña en Google después de cada visita atendida.'],
-              ].map(([title, description]) => <div key={title} style={{ borderTop: '1px solid #DED3CD', paddingTop: '20px' }}><h3 style={{ margin: '0 0 10px', fontSize: '20px', fontWeight: 600 }}>{title}</h3><p style={{ margin: 0, color: '#4B5D69', fontSize: '16px', lineHeight: 1.7 }}>{description}</p></div>)}
+          <section className="wrap pr-inc" aria-labelledby="incluye-kensa" data-rv="1" style={{ paddingTop: '96px' }}>
+            <div className="pr-inc-head">
+              <h2 id="incluye-kensa">Los cinco módulos, <span>en cualquier plan</span><em>.</em></h2>
+              <p>No hay paquetes ni funciones que se cobren aparte. Cada consultorio o sucursal tiene Kensa completo.</p>
             </div>
+            <ul className="pr-mods">
+              {INCLUDED.map(([name, href, icon, what, items]) => (
+                <li key={name} className={name === 'Kensa Contigo' ? 'pr-mod pr-mod-dark' : 'pr-mod'}>
+                  <a href={link(href)}>
+                    <span className="pr-mod-top"><i aria-hidden="true"><NavIcon name={icon} size={20} /></i><strong>{name}</strong></span>
+                    <span className="pr-mod-what">{what}</span>
+                    <span className="pr-mod-list">{items.map((t) => <span key={t}><NavIcon name="check" size={14} />{t}</span>)}</span>
+                    <span className="pr-mod-go">Ver {name.replace('Kensa ', '')}<NavIcon name="send" size={13} /></span>
+                  </a>
+                </li>
+              ))}
+              <li className="pr-mod-team">
+                <span className="pr-mod-top"><i aria-hidden="true"><NavIcon name="users" size={20} /></i><strong>Para todo tu equipo</strong></span>
+                <span className="pr-mod-what">Recepción, doctores y administración, cada quien con su acceso. Sin cobro por usuario.</span>
+              </li>
+            </ul>
           </section>
           <section id="preguntas" data-rv={'1'} className={'wrap'} style={{ paddingTop: '96px' }}>
             {' '}
@@ -407,8 +450,7 @@ export default class CostaPrecios extends Logic {
                       </button>{' '}
                       <p
                         hidden={!f?.open}
-                        style={{
-                          margin: '0',
+                        style={{ maxWidth: '68ch',                           margin: '0',
                           padding: '0 0 20px',
                           fontSize: '15px',
                           lineHeight: '1.6',
@@ -440,12 +482,13 @@ export default class CostaPrecios extends Logic {
               <h2
                 style={{ margin: '0', fontSize: 'clamp(30px,4vw,48px)', letterSpacing: '-0.03em', fontWeight: '600' }}
               >
-                {'Conecta tu recepción'}
+                {'Prueba 45 días gratis'}
                 <span style={{ color: '#E0987A' }}>{'.'}</span>
               </h2>{' '}
+              <p style={{ margin: '14px 0 0', color: '#4B5D69', fontSize: '17px', lineHeight: 1.6, maxWidth: '44ch' }}>Te ayudamos a configurarlo con tus horarios y tus formatos. Nada llega a pacientes reales hasta que tú activas.</p>
               <a
                 className={'kn-btn'}
-                href={link('Costa-Contacto-cs06.dc.html')}
+                href={TRIAL}
                 style={{
                   marginTop: '24px',
                   textDecoration: 'none',
@@ -457,7 +500,7 @@ export default class CostaPrecios extends Logic {
                   color: '#FFFFFF',
                 }}
               >
-                {'Agenda una demostración'}
+                {'Empezar mi prueba'}
               </a>{' '}
             <WaNote k="precios" where="precios-cierre" />
             </section>{' '}
