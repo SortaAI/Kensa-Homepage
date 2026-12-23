@@ -257,7 +257,7 @@ class Logic extends DCLogic {
     };
     var D = {
       asistente: {
-        stage: 'Conecta',
+        stage: 'Recibe',
         name: 'Asistente de WhatsApp',
         visual: 'whatsapp',
         h1: 'Tu clínica contesta por WhatsApp, de día y de noche.',
@@ -279,7 +279,7 @@ class Logic extends DCLogic {
         links: ['mensajes', 'agenda', 'envios'],
       },
       mensajes: {
-        stage: 'Conecta',
+        stage: 'Recibe',
         name: 'Mensajes',
         visual: 'img',
         src: '/img/laptop-mensajes.webp',
@@ -326,7 +326,7 @@ class Logic extends DCLogic {
         ]),
         steps: S([
           ['Configura tu horario', 'Horario de atención, duración de citas, días cerrados y zona horaria.'],
-          ['Llegan solicitudes', 'Las de WhatsApp esperan en Por confirmar.'],
+          ['Llegan solicitudes', 'Las de WhatsApp esperan en Por confirmar. Recepción también registra citas nuevas.'],
           ['Confirmas con un clic', 'Y al paciente le llega el aviso por WhatsApp.'],
           ['Si alguien cancela', 'Te ofrece cubrir el horario con tu lista de espera.'],
         ]),

@@ -1,4 +1,27 @@
 'use client';
+import ContigoBand from './ContigoBand';
+import { NavIcon } from './navIcons';
+
+const FN_MODULES = [
+  ['Kensa Contigo', 'Contigo.dc.html', 'browser', 'Tu página para que pidan su cita.'],
+  ['Kensa Responde', '/producto/responde/', 'chat', 'Respuesta en WhatsApp, también de noche.'],
+  ['Kensa Agenda', '/producto/agenda/', 'calendar', 'Sin empalmes y con lista de espera.'],
+  ['Kensa Papeles', '/producto/papeles/', 'file', 'Formatos que se llenan en el celular.'],
+  ['Kensa Expedientes', '/producto/expedientes/', 'shield', 'Firmados, bloqueados y comprobables.'],
+];
+const FN_CSS = `.fn-mods h2{margin:0 0 20px;font-size:15px;font-weight:500;color:#4B5D69;text-align:center;letter-spacing:0}
+.fn-mods ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.fn-mods a{display:flex;flex-direction:column;gap:8px;height:100%;padding:18px;border-radius:18px;background:#FFFFFF;border:1px solid #E4D9D2;text-decoration:none;color:#0E2A3B;transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s ease-out}
+.fn-mods a:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(14,42,59,0.09);color:#0E2A3B}
+.fn-mods li:first-child a{background:#0E2A3B;border-color:#0E2A3B;color:#FFFFFF}
+.fn-mods i{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:#EAF2F6;color:#18648A}
+.fn-mods li:first-child i{background:rgba(255,255,255,0.1);color:#F4C7B3}
+.fn-mods strong{font-size:16px;font-weight:600}
+.fn-mods span{font-size:14px;line-height:1.5;color:#4B5D69;text-wrap:pretty}
+.fn-mods li:first-child span{color:#DCE6EC}
+@media (max-width:1000px){.fn-mods ul{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:620px){.fn-mods ul{grid-template-columns:1fr 1fr}.fn-mods li:first-child{grid-column:1/-1}}
+@media (prefers-reduced-motion:reduce){.fn-mods a:hover{transform:none}}`;
 // Generated from the design canvas, Costa palette (Costa-Funciones-cs02.dc.html), then edited by hand where noted.
 import React from 'react';
 import { DCLogic, link } from '@/lib/dc';
@@ -6,6 +29,7 @@ import { G } from '@/lib/gradients';
 import CostaEncabezado from './CostaEncabezado';
 import CostaPiePagina from './CostaPiePagina';
 import WaNote from './WaNote';
+import NewBadge from './NewBadge';
 
 const CSS =
   'body{margin:0;background:#F9F4F0}\n:root{color-scheme:light}\n[id]{scroll-margin-top:24px}\nh1,h2,h3{text-wrap:balance}\np{text-wrap:pretty}\na,button,input,label{touch-action:manipulation;-webkit-tap-highlight-color:rgba(14,42,59,0.08)}\na,button{transition:background-color .15s ease-out,border-color .15s ease-out,color .15s ease-out}\nnav a:not([style*="background: #18648A"]):hover{text-decoration:underline}\n:is(a,button)[style*="background: #18648A"]:hover{background:#114E6C !important}\na[style*="border: 1px solid #D6CBC4"]:hover,a[style*="border: 1px solid #E3D9D3"]:hover{background:#F2E9E5 !important;border-color:#0E2A3B !important}\nbutton[aria-expanded]:hover{color:#4B5D69 !important}\nbutton[aria-pressed="false"]:hover{background:#E8DFDA !important}\nli a:hover > span > span:first-child{text-decoration:underline}\n.skip{position:absolute;left:-9999px;top:12px;z-index:10;background:#0E2A3B;color:#FFFFFF;padding:10px 16px;border-radius:999px;text-decoration:none}\n.skip:focus{left:16px}\n@media (prefers-reduced-motion:reduce){*{transition:none !important}}\na{color:#0E2A3B;text-underline-offset:3px}a:hover{color:#4B5D69}\n*{box-sizing:border-box}\n::selection{background:#0E2A3B;color:#FFFFFF}\n:focus-visible{outline:2px solid #0E2A3B;outline-offset:3px;border-radius:6px}\n.wrap{width:100%;max-width:1200px;margin:0 auto;padding-left:clamp(16px,4vw,40px);padding-right:clamp(16px,4vw,40px)}\n@media (max-width:820px){.hide-sm{display:none !important}.navlinks{display:none !important}}\n.kn-item:hover,.kn-trigger:hover{background:#F2E9E5 !important}\n.show-sm{display:none}\n@media (max-width:820px){.navlinks,.hide-sm{display:none !important}.show-sm{display:flex !important}}\n.fx-step{min-height:440px}\n@media (min-width:821px){.fx-step[data-active="no"]{opacity:.38}}\n@media (max-width:820px){.fx-step{min-height:0}}\n@media (prefers-reduced-motion:reduce){.fx-step,.fx-shot{transition:none !important}}\n/* motion */\n.kn-btn,.kn-ghost{transition:background-color .15s ease-out,border-color .15s ease-out,color .15s ease-out,transform .2s cubic-bezier(.16,1,.3,1),box-shadow .2s ease-out}\n.kn-btn:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(24,100,138,0.22)}\n.kn-btn:active{transform:translateY(0);box-shadow:0 2px 6px rgba(24,100,138,0.18);transition-duration:.08s}\n.kn-ghost:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(14,42,59,0.08)}\nli a > span[aria-hidden] svg{transition:transform .2s cubic-bezier(.16,1,.3,1)}\nli a:hover > span[aria-hidden] svg,li a:focus-visible > span[aria-hidden] svg{transform:translateX(3px)}\n.kn-card{transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s ease-out}\n.kn-card:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(14,42,59,0.10)}\nbutton[aria-expanded="true"] + *{animation:kn-open .3s cubic-bezier(.16,1,.3,1)}\n@keyframes kn-open{from{opacity:0;transform:translateY(-4px)}}\n[data-rv="pre"]{opacity:0;transform:translateY(14px)}\n[data-rv="in"]{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}\n@media (prefers-reduced-motion:reduce){[data-rv]{opacity:1 !important;transform:none !important}.kn-card:hover,.kn-btn:hover,.kn-ghost:hover,li a:hover > span[aria-hidden] svg{transform:none !important}button[aria-expanded="true"] + *{animation:none}}';
@@ -149,8 +173,8 @@ class Logic extends DCLogic {
         {
           id: 'conecta',
           n: '1',
-          name: 'Conecta',
-          line: 'El paciente te escribe por WhatsApp.',
+          name: 'Recibe',
+          line: 'Las solicitudes llegan a un solo lugar.',
           features: [
             F(
               'Asistente de WhatsApp',
@@ -177,7 +201,7 @@ class Logic extends DCLogic {
           id: 'agenda',
           n: '2',
           name: 'Agenda',
-          line: 'Citas con horarios reales.',
+          line: 'Citas con horarios reales, también las que registra recepción.',
           features: [
             F(
               'Agenda y solicitudes',
@@ -353,9 +377,13 @@ class Logic extends DCLogic {
         '/img/laptop-visita-firmada.webp',
         'Kensa en una laptop: visita firmada y bloqueada, con su registro sellado y su huella digital',
       ],
+      [
+        '/img/laptop-oferta.webp',
+        'Kensa en una laptop: un horario cancelado se ofrece a tres pacientes de la lista de espera, en el orden que elige recepción',
+      ],
     ];
     var active = this.state.active;
-    var flow = stages.slice(0, 5).map(function (st, i) {
+    var flow = stages.slice(0, 6).map(function (st, i) {
       return Object.assign({}, st, {
         i: String(i),
         src: shots[i][0],
@@ -368,7 +396,7 @@ class Logic extends DCLogic {
         bar: i <= active ? '#18648A' : '#DED3CD',
       });
     });
-    return { stages: stages, flow: flow, rest: stages.slice(5) };
+    return { stages: stages, flow: flow, rest: stages.slice(6) };
   }
 }
 
@@ -377,7 +405,7 @@ export default class CostaFunciones extends Logic {
     const v = this.renderVals() || {};
     return (
       <>
-        <style dangerouslySetInnerHTML={{ __html: CSS }} />{' '}
+        <style dangerouslySetInnerHTML={{ __html: CSS + FN_CSS }} />{' '}
         <div
           style={{
             fontFamily: "'Poppins', system-ui, sans-serif",
@@ -449,6 +477,23 @@ export default class CostaFunciones extends Logic {
               ))}{' '}
             </nav>{' '}
           </section>{' '}
+          <section className="wrap fn-mods" aria-labelledby="fn-mods-h" style={{ paddingTop: '64px' }}>
+            <h2 id="fn-mods-h">Las funciones, agrupadas en cinco módulos</h2>
+            <ul>
+              {FN_MODULES.map(([name, href, icon, what]) => (
+                <li key={name}>
+                  <a href={link(href)}>
+                    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+                      <i aria-hidden="true"><NavIcon name={icon} size={20} /></i>
+                      {name === 'Kensa Contigo' && <NewBadge dark />}
+                    </div>
+                    <strong>{name}</strong>
+                    <span>{what}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
           <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '88px' }}>
             {' '}
             <div style={{ display: 'flex', gap: '56px', alignItems: 'flex-start' }}>
@@ -869,6 +914,7 @@ export default class CostaFunciones extends Logic {
               </section>{' '}
             </React.Fragment>
           ))}{' '}
+          <ContigoBand />{' '}
           <section
             data-rv={'1'}
             className={'wrap'}

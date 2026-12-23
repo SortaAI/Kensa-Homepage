@@ -3,6 +3,7 @@
 import React from 'react';
 import { DCLogic, link } from '@/lib/dc';
 import { whatsapp } from '@/lib/contact';
+import NewBadge from './NewBadge';
 
 const CSS = 'body{margin:0}';
 
@@ -13,20 +14,20 @@ class Logic extends DCLogic {
         {
           title: 'Producto',
           links: [
-            { t: 'Funciones', href: 'Costa-Funciones-cs02.dc.html' },
-            { t: 'Cómo funciona', href: 'Costa-ComoFunciona-cs03.dc.html' },
-            { t: 'Precios', href: 'Costa-Precios-cs04.dc.html' },
-            { t: 'Seguridad', href: 'Costa-Seguridad-cs05.dc.html' },
+            { t: 'Kensa Contigo', href: 'Contigo.dc.html' },
+            { t: 'Kensa Responde', href: '/producto/responde/' },
+            { t: 'Kensa Agenda', href: '/producto/agenda/' },
+            { t: 'Kensa Papeles', href: '/producto/papeles/' },
+            { t: 'Kensa Expedientes', href: '/producto/expedientes/' },
           ],
         },
         {
-          title: 'Funciones',
+          title: 'Conoce Kensa',
           links: [
-            { t: 'Asistente de WhatsApp', href: 'Funcion-Asistente.dc.html' },
-            { t: 'Agenda', href: 'Funcion-Agenda.dc.html' },
-            { t: 'Lista de espera', href: 'Funcion-ListaDeEspera.dc.html' },
-            { t: 'Formatos médicos', href: 'Funcion-Biblioteca.dc.html' },
-            { t: 'Expedientes sellados', href: 'Funcion-ExpedientesSellados.dc.html' },
+            { t: 'Cómo funciona', href: 'Costa-ComoFunciona-cs03.dc.html' },
+            { t: 'Precios', href: 'Costa-Precios-cs04.dc.html' },
+            { t: 'Seguridad', href: 'Costa-Seguridad-cs05.dc.html' },
+            { t: 'Todas las funciones', href: 'Costa-Funciones-cs02.dc.html' },
           ],
         },
         {
@@ -108,12 +109,12 @@ export default class CostaPiePagina extends Logic {
                 </a>{' '}
                 <p style={{ margin: '0', fontSize: '15px', lineHeight: '1.6', color: '#4B5D69' }}>
                   {
-                    'El flujo de tu clínica, del primer mensaje por WhatsApp al expediente firmado. Hecho para clínicas en México.'
+                    'El flujo de tu clínica, de la solicitud al expediente firmado. Hecho para clínicas en México.'
                   }
                 </p>{' '}
                 <a
                   className={'kn-btn'}
-                  href={link('Costa-Contacto-cs06.dc.html')}
+                  href={'/contacto/?interes=prueba'}
                   style={{
                     alignSelf: 'flex-start',
                     marginTop: '6px',
@@ -126,7 +127,7 @@ export default class CostaPiePagina extends Logic {
                     color: '#FFFFFF',
                   }}
                 >
-                  {'Agenda una demo'}
+                  {'Prueba 45 días gratis'}
                 </a>{' '}
               </div>{' '}
               <div
@@ -172,7 +173,7 @@ export default class CostaPiePagina extends Logic {
                                   gap: '6px',
                                 }}
                               >
-                                {l?.t}
+                                {l?.t}{l?.t === 'Kensa Contigo' && <NewBadge />}
                                 {l?.ext ? (
                                   <>
                                     <svg
