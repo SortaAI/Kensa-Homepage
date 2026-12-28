@@ -25,6 +25,7 @@ const FN_CSS = `.fn-mods h2{margin:0 0 20px;font-size:15px;font-weight:500;color
 @media (prefers-reduced-motion:reduce){.fn-mods a:hover{transform:none}}`;
 // Generated from the design canvas, Costa palette (Costa-Funciones-cs02.dc.html), then edited by hand where noted.
 import React from 'react';
+import DemoVideo from './DemoVideo';
 import { DCLogic, link } from '@/lib/dc';
 import { G } from '@/lib/gradients';
 import CostaEncabezado from './CostaEncabezado';
@@ -935,6 +936,7 @@ export default class CostaFunciones extends Logic {
               {'Velo funcionando con tus propios formatos'}
               <span style={{ color: '#E0987A' }}>{'.'}</span>
             </h2>{' '}
+            <DemoVideo id={'tus-formatos'} style={{ marginTop: '36px' }} />
             <a
               className={'kn-btn'}
               href={link('Costa-Contacto-cs06.dc.html')}

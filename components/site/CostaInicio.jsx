@@ -2,6 +2,7 @@
 import ContigoBand from './ContigoBand';
 // Generated from the design canvas, Costa palette (Costa-Inicio-cs01.dc.html), then edited by hand where noted.
 import React from 'react';
+import DemoVideo, { showsVideo } from './DemoVideo';
 import { DCLogic, link } from '@/lib/dc';
 import { FORMS, sendForm } from '@/lib/forms';
 import { FAQ_INICIO } from '@/lib/faqs';
@@ -725,6 +726,16 @@ export default class CostaInicio extends Logic {
               <span>{'Modo de prueba'}</span>{' '}
             </p>{' '}
           </div>{' '}
+          {showsVideo('recorrido') ? (
+            <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }} aria-labelledby={'recorrido-t'}>
+              <h2 id={'recorrido-t'} style={{ margin: '0 0 36px', textAlign: 'center', fontSize: 'clamp(30px,4vw,48px)', lineHeight: 1.1, letterSpacing: '-0.03em', fontWeight: 600 }}>
+                {'Kensa '}
+                <span style={{ color: '#18648A' }}>{'en un minuto'}</span>
+                <span style={{ color: '#E0987A' }}>{'.'}</span>
+              </h2>
+              <DemoVideo id={'recorrido'} />
+            </section>
+          ) : null}{' '}
           <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '40px 72px' }}>

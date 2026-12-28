@@ -8,6 +8,7 @@
 // hero, before/after, features, the flow in three steps, objections, proof band, FAQ, CTA.
 import React from 'react';
 import CostaShell from './CostaShell';
+import DemoVideo from './DemoVideo';
 import { NavIcon } from './navIcons';
 import { link } from '@/lib/dc';
 import { whatsapp } from '@/lib/contact';
@@ -337,6 +338,7 @@ export default function ModulePage({ m }) {
                 </li>
               ))}
             </ol>
+            {m.video ? <DemoVideo id={m.video} style={{ marginTop: '40px' }} /> : null}
           </section>
 
 
