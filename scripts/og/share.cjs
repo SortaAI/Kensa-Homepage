@@ -1,5 +1,5 @@
 // Imagen para compartir del inicio y de las páginas de Producto y Soluciones.
-// Uso: node scripts/og/share.cjs [--claro] [--out carpeta]   (requiere Playwright y Chrome)
+// Uso: node scripts/og/share.cjs [--azul] [--out carpeta]   (requiere Playwright y Chrome)
 const { chromium } = require(process.env.QA_PLAYWRIGHT_PATH || 'playwright');
 const fs = require('fs');
 const path = require('path');
@@ -7,7 +7,7 @@ const { pathToFileURL } = require('url');
 
 const R = path.resolve(__dirname, '../..');
 const args = process.argv.slice(2);
-const claro = args.includes('--claro');
+const claro = !args.includes('--azul');
 const OUT = args.includes('--out') ? path.resolve(args[args.indexOf('--out') + 1]) : path.join(R, 'public/og');
 const pages = JSON.parse(fs.readFileSync(path.join(R, 'content/seo/pages.json')));
 
