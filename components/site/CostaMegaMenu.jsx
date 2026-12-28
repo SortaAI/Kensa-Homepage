@@ -1,10 +1,12 @@
 'use client';
 // "Producto" mega menu: one entry per Kensa module, each with a single benefit line. The detail
-// lives on the module page. A featured Contigo card on the right shows a patient booking.
+// lives on the module page. A featured Contigo card on the right plays a clip of a patient
+// booking (a small 4:3 cut of public/video/contigo.mp4; remake it when that clip changes).
 import React from 'react';
 import { link } from '@/lib/dc';
 import { NavIcon } from './navIcons';
 import NewBadge from './NewBadge';
+import LoopVideo from './LoopVideo';
 
 export const MENU_CSS = `
 .kn-mm{font-family:'Poppins',system-ui,sans-serif;color:#0E2A3B;box-sizing:border-box;width:100%;background:#FFFFFF;border:1px solid #E8DFDA;border-radius:24px;box-shadow:0 24px 60px rgba(14,42,59,0.14);padding:16px;display:grid;grid-template-columns:minmax(0,1fr) 300px;align-items:stretch;gap:16px}
@@ -21,12 +23,17 @@ export const MENU_CSS = `
 .kn-mm__foot{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin:10px 12px 4px;padding-top:12px;border-top:1px solid #EEE6E2;font-size:13px}
 .kn-mm__foot a{color:#0E2A3B;text-underline-offset:3px}
 .kn-mm__foot a:last-child{margin-left:auto;font-weight:500}
-.kn-mm__feat{display:flex;flex-direction:column;gap:12px;border-radius:18px;background:#0E2A3B;color:#F7F2EF;padding:16px;text-decoration:none}
-.kn-mm__clip{position:relative;aspect-ratio:4/3;border-radius:12px;border:1.5px dashed rgba(220,230,236,.45);display:grid;place-items:center;text-align:center;padding:12px;font-size:12px;line-height:1.45;color:#B9C7D0}
-.kn-mm__clip svg{display:block;margin:0 auto 8px;color:#FFFFFF}
+.kn-mm__feat{position:relative;display:flex;flex-direction:column;gap:12px;border-radius:18px;background:#0E2A3B;color:#F7F2EF;padding:16px}
+.kn-mm__clip video{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:#F1EBE1}
+.kn-mm__clip .kn-video__loop{position:relative}
+.kn-mm__clip .kn-video__loop button{position:absolute;z-index:1;right:8px;bottom:8px;display:flex;align-items:center;justify-content:center;width:36px;height:36px;padding:0;border:0;border-radius:50%;background:rgba(14,42,59,.72);color:#FFFFFF;cursor:pointer}
+.kn-mm__clip .kn-video__loop button:hover{background:#0E2A3B}
+.kn-mm__clip .kn-video__loop button:focus-visible{outline:3px solid #FFFFFF;outline-offset:-5px}
 .kn-mm__feat b{font-size:16px;font-weight:600;line-height:1.3;color:#FFFFFF;text-wrap:balance}
-.kn-mm__feat span.kn-mm__go{font-size:14px;color:#F2C4AE;text-decoration:underline;text-underline-offset:3px}
-.kn-mm__feat:hover span.kn-mm__go{color:#FFFFFF}
+.kn-mm__feat a.kn-mm__go{font-size:14px;color:#F2C4AE;text-decoration:underline;text-underline-offset:3px}
+.kn-mm__feat:hover a.kn-mm__go{color:#FFFFFF}
+.kn-mm__go::after{content:'';position:absolute;inset:0;border-radius:18px}
+.kn-mm__go:focus-visible{outline:none}.kn-mm__go:focus-visible::after{outline:2px solid #0E2A3B;outline-offset:3px}
 .kn-mm__cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .kn-mm__plain a{display:block;padding:9px 12px;border-radius:10px;text-decoration:none;color:#0E2A3B;font-size:14px}
 .kn-mm__plain a:hover,.kn-mm__plain a:focus-visible{background:#F2E9E5}
@@ -66,19 +73,16 @@ export default function CostaMegaMenu() {
             <a href={link('Costa-Funciones-cs02.dc.html')}>Todas las funciones</a>
           </div>
         </div>
-        <a className="kn-mm__feat" href="https://www.holakensa.com/c/clinica-valle-norte/" target="_blank" rel="noopener">
-          <span className="kn-mm__clip">
-            <span>
-              <NavIcon name="play" size={28} />
-              Clip pendiente: un paciente agenda en la página de ejemplo (Screen Studio, en bucle, sin sonido).
-            </span>
-          </span>
-          <span>
+        <div className="kn-mm__feat">
+          <div className="kn-mm__clip">
+            <LoopVideo src="/video/contigo-menu.mp4" poster="/video/contigo-menu.jpg" label="Una paciente pide su cita y tu equipo la confirma" />
+          </div>
+          <div>
             <b>Mira cómo agenda un paciente</b>
             <br />
-            <span className="kn-mm__go">Abrir la página de ejemplo</span>
-          </span>
-        </a>
+            <a className="kn-mm__go" href="https://www.holakensa.com/c/clinica-valle-norte/" target="_blank" rel="noopener">Abrir la página de ejemplo</a>
+          </div>
+        </div>
       </div>
     </>
   );

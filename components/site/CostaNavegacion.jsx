@@ -8,8 +8,10 @@ import CostaSoluciones from './CostaSoluciones';
 import CostaDropdown from './CostaDropdown';
 import NewBadge from './NewBadge';
 
+// Browsers give buttons their own font (Arial), so the menu buttons must ask for the site's here:
+// this bar is on every page, and only some pages set it for all buttons.
 const CSS =
-  '@media (max-width:1040px){.kn-navlinks,.kn-navlogin{display:none !important}.kn-navmenu{display:flex !important}}body{margin:0}\n@keyframes kn-drop{from{opacity:0;transform:translateY(-6px)}}\n#menu-funciones,#menu-recursos,#menu-movil{animation:kn-drop .22s cubic-bezier(.16,1,.3,1)}\n@media (prefers-reduced-motion:reduce){#menu-funciones,#menu-recursos,#menu-movil{animation:none}}\n@media (max-width:600px){.kn-nav{padding:6px 6px 6px 16px !important;gap:8px !important}.kn-navdemo{padding:10px 14px !important;font-size:14px !important}}';
+  '.kn-nav button{font:inherit;cursor:pointer}\n@media (max-width:1040px){.kn-navlinks,.kn-navlogin{display:none !important}.kn-navmenu{display:flex !important}}body{margin:0}\n@keyframes kn-drop{from{opacity:0;transform:translateY(-6px)}}\n#menu-funciones,#menu-recursos,#menu-movil{animation:kn-drop .22s cubic-bezier(.16,1,.3,1)}\n@media (prefers-reduced-motion:reduce){#menu-funciones,#menu-recursos,#menu-movil{animation:none}}\n@media (max-width:600px){.kn-nav{padding:6px 6px 6px 16px !important;gap:8px !important}.kn-navdemo{padding:10px 14px !important;font-size:14px !important}}';
 
 const TRIAL = '/contacto/?interes=prueba';
 
