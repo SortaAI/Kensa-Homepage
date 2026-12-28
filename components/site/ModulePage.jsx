@@ -84,13 +84,13 @@ const CSS = `
 .mp-shot{margin:6px 0 0;font-size:12px;color:#4B5D69}
 .mp-shot b{font-weight:600;color:#7A4D00}
 .mp-flow{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:16px;counter-reset:mp}
-@media (min-width:900px){.mp-flow{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.mp-flow li{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 16px;align-items:start;background:#FFFFFF;border:1px solid #E8DFDA;border-radius:22px;padding:24px}
+@media (min-width:900px){.mp-flow{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}}
+.mp-flow li{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);grid-template-rows:auto 1fr;gap:4px 16px;align-items:start;background:#FFFFFF;border:1px solid #E8DFDA;border-radius:22px;padding:24px}
 .mp-flow li i{grid-row:span 2;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;font-style:normal}
 .mp-flow li:nth-child(1) i{background:#FBEDE6;color:#9E4A29}.mp-flow li:nth-child(2) i{background:#E3EEF4;color:#18648A}.mp-flow li:nth-child(3) i{background:#E6F2EC;color:#1F6B45}
 .mp-flow h3{margin:10px 0 0;font-size:19px;line-height:1.3;font-weight:600}
 .mp-flow p{grid-column:2;margin:6px 0 0;font-size:15px;line-height:1.6;color:#4B5D69}
-@media (min-width:900px){.mp-flow li:not(:last-child)::after{content:"";position:absolute;top:50px;right:-17px;width:18px;height:2px;background:#D6CBC4}}
+@media (min-width:900px){.mp-flow li:not(:last-child)::after{content:"";position:absolute;top:50%;left:calc(100% + 1px);width:24px;height:2px;transform:translateY(-50%);background:#D6CBC4}}
 .mp-mods{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
 @media (min-width:860px){.mp-mods{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .mp-mods a{display:flex;align-items:center;gap:16px;padding:20px;border-radius:20px;background:#FFFFFF;border:1px solid #E8DFDA;text-decoration:none;color:#0E2A3B;transition:background-color .15s ease-out,border-color .15s ease-out}
