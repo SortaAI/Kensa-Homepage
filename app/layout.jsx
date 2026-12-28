@@ -1,6 +1,6 @@
 import CookieBanner from '@/components/site/CookieBanner';
 import WhatsAppButton from '@/components/site/WhatsAppButton';
-import { SITE } from '@/lib/seo';
+import { shareImage, SITE } from '@/lib/seo';
 
 export const metadata = {
   metadataBase: new URL(SITE),
@@ -12,7 +12,7 @@ export const metadata = {
   publisher: 'Kensa',
   formatDetection: { telephone: false, email: false, address: false },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
-  openGraph: { siteName: 'Kensa', locale: 'es_MX', type: 'website', images: [{ url: '/og/inicio.jpg?v=2', width: 1200, height: 630 }] },
+  openGraph: { siteName: 'Kensa', locale: 'es_MX', type: 'website', images: [{ url: shareImage('/'), width: 1200, height: 630 }] },
 };
 
 export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#F9F4F0' };
