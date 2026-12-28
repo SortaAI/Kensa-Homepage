@@ -1,4 +1,5 @@
-import AudiencePage from '@/components/site/AudiencePage';
+import ModulePage from '@/components/site/ModulePage';
+import { paraToModule } from '@/lib/paraModule';
 import JsonLd from '@/components/site/JsonLd';
 import { readContent } from '@/lib/content';
 import { pageMeta } from '@/lib/seo';
@@ -19,5 +20,5 @@ export default async function Page({ params }) {
   const page = readContent('para', `${slug}.json`);
   const path = `/para/${slug}/`;
   const faq = page.faqs ? faqPage(path, page.faqs) : null;
-  return <><JsonLd data={graph(webPage(path), breadcrumbs([[page.label, path]]), faq)} /><AudiencePage page={page} /></>;
+  return <><JsonLd data={graph(webPage(path), breadcrumbs([[page.label, path]]), faq)} /><ModulePage m={paraToModule(page)} /></>;
 }

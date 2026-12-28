@@ -2,20 +2,20 @@
   "slug": "consultorios-medicos",
   "label": "Consultorios médicos",
   "title": "Software para consultorio médico",
-  "lead": "Kensa junta en un solo lugar las citas que llegan por WhatsApp, la agenda y los formatos que el paciente llena en su celular antes de la consulta. Tu equipo confirma cada cita y sabe qué falta para cada visita, sin reconstruirla entre chats y papeles.",
+  "lead": "Kensa junta en un solo lugar la agenda de uno o varios médicos, las solicitudes de cita que llegan por WhatsApp o registra recepción, y los formatos que el paciente llena en su celular antes de la consulta. Tu equipo confirma cada cita y sabe qué falta para cada visita, sin reconstruirla entre chats y papeles.",
   "intro": "Mira el flujo con datos de ejemplo y revisa si encaja con la operación de tu consultorio.",
   "points": [
-    [
-      "Citas por WhatsApp, confirmadas por tu equipo",
-      "El paciente agenda o reagenda desde un menú en tu mismo número. Ninguna cita entra a la agenda sin que alguien la confirme.",
-      "/funciones/asistente-de-whatsapp/",
-      "Ver el asistente"
-    ],
     [
       "Agenda para uno o varios médicos",
       "Vista de día, semana y mes, sin citas empalmadas. Cada médico y cada persona de recepción entra con su propio usuario y rol.",
       "/funciones/agenda/",
       "Ver la agenda"
+    ],
+    [
+      "Solicitudes confirmadas por tu equipo",
+      "El paciente agenda o reagenda por WhatsApp desde tu mismo número, o recepción registra la cita. Ninguna solicitud entra a la agenda sin que alguien la confirme.",
+      "/funciones/asistente-de-whatsapp/",
+      "Ver el asistente"
     ],
     [
       "Tus formatos, llenados antes de llegar",

@@ -2,12 +2,12 @@
   "slug": "ginecologos",
   "label": "Ginecólogos",
   "title": "Software para ginecología y obstetricia",
-  "lead": "Kensa ordena las citas por WhatsApp, la historia clínica gineco-obstétrica y los consentimientos de tu consultorio de ginecología. Una paciente pide cita, otra reagenda su control prenatal y otra pregunta por un resultado: tu equipo da seguimiento sin depender de un celular personal.",
+  "lead": "Kensa ordena la agenda, la historia clínica gineco-obstétrica y los consentimientos de tu consultorio de ginecología, con las citas que llegan por WhatsApp en un solo lugar. Una paciente pide cita, otra reagenda su control prenatal y otra pregunta por un resultado: tu equipo da seguimiento sin depender de un celular personal.",
   "intro": "Mira el flujo con datos de ejemplo y revisa si encaja con tu consultorio.",
   "points": [
     [
-      "Citas y controles prenatales por WhatsApp",
-      "La paciente pide o reagenda su cita desde un menú y tu equipo confirma cada solicitud antes de que entre a la agenda.",
+      "Citas y controles prenatales confirmados",
+      "La paciente pide o reagenda su cita por WhatsApp y tu equipo confirma cada solicitud antes de que entre a la agenda.",
       "/funciones/agenda/",
       "Ver la agenda"
     ],
