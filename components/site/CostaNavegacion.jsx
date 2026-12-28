@@ -1,6 +1,7 @@
 'use client';
 // Main navigation. Two ways in: Producto (what Kensa does, by module) and Soluciones (is it for a
-// clinic like mine, by situation or type of clinic). Precios and Recursos follow, then the trial CTA.
+// clinic like mine, by situation or type of clinic). Cómo funciona, Precios and Recursos follow, then
+// the trial CTA. Under 1180px there is no room for Cómo funciona; it stays in the Producto menu.
 import React from 'react';
 import { link } from '@/lib/dc';
 import CostaMegaMenu from './CostaMegaMenu';
@@ -8,8 +9,10 @@ import CostaSoluciones from './CostaSoluciones';
 import CostaDropdown from './CostaDropdown';
 import NewBadge from './NewBadge';
 
+// Browsers give buttons their own font (Arial), so the menu buttons must ask for the site's here:
+// this bar is on every page, and only some pages set it for all buttons.
 const CSS =
-  '@media (max-width:1040px){.kn-navlinks,.kn-navlogin{display:none !important}.kn-navmenu{display:flex !important}}body{margin:0}\n@keyframes kn-drop{from{opacity:0;transform:translateY(-6px)}}\n#menu-funciones,#menu-recursos,#menu-movil{animation:kn-drop .22s cubic-bezier(.16,1,.3,1)}\n@media (prefers-reduced-motion:reduce){#menu-funciones,#menu-recursos,#menu-movil{animation:none}}\n@media (max-width:600px){.kn-nav{padding:6px 6px 6px 16px !important;gap:8px !important}.kn-navdemo{padding:10px 14px !important;font-size:14px !important}}';
+  '.kn-nav button{font:inherit;cursor:pointer}\n@media (max-width:1180px){.kn-navhow{display:none}}\n@media (max-width:1040px){.kn-navlinks,.kn-navlogin{display:none !important}.kn-navmenu{display:flex !important}}body{margin:0}\n@keyframes kn-drop{from{opacity:0;transform:translateY(-6px)}}\n#menu-funciones,#menu-recursos,#menu-movil{animation:kn-drop .22s cubic-bezier(.16,1,.3,1)}\n@media (prefers-reduced-motion:reduce){#menu-funciones,#menu-recursos,#menu-movil{animation:none}}\n@media (max-width:600px){.kn-nav{padding:6px 6px 6px 16px !important;gap:8px !important}.kn-navdemo{padding:10px 14px !important;font-size:14px !important}}\n@media (max-width:400px){.kn-nav{padding-left:12px !important;gap:6px !important}.kn-navdemo{padding:10px 11px !important;font-size:13px !important}}\n@media (max-width:370px){.kn-nav img{height:21px !important}}';
 
 const TRIAL = '/contacto/?interes=prueba';
 
@@ -42,6 +45,7 @@ const MOBILE = [
   ['Producto', link('Costa-Funciones-cs02.dc.html')],
   ['Kensa Contigo', link('Contigo.dc.html')],
   ['Soluciones', '/para/consultorios-medicos/'],
+  ['Cómo funciona', link('Costa-ComoFunciona-cs03.dc.html')],
   ['Precios', link('Costa-Precios-cs04.dc.html')],
   ['Recursos', '/recursos/'],
   ['Seguridad', link('Costa-Seguridad-cs05.dc.html')],
@@ -84,6 +88,11 @@ export default class CostaNavegacion extends React.Component {
                   </button>
                 </li>
               ))}
+              <li className="kn-navhow">
+                <a className="kn-trigger" href={link('Costa-ComoFunciona-cs03.dc.html')} style={{ display: 'block', textDecoration: 'none', color: '#0E2A3B', borderRadius: '999px', padding: '10px 14px' }}>
+                  Cómo funciona
+                </a>
+              </li>
               <li>
                 <a className="kn-trigger" href={link('Costa-Precios-cs04.dc.html')} style={{ display: 'block', textDecoration: 'none', color: '#0E2A3B', borderRadius: '999px', padding: '10px 14px' }}>
                   Precios
