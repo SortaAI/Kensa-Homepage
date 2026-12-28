@@ -1,6 +1,7 @@
 'use client';
 // Generated from the design canvas, Costa palette (Funcion-ListaDeEspera-7vlu.dc.html), then edited by hand where noted.
 import React from 'react';
+import DemoVideo from './DemoVideo';
 import { DCLogic, link } from '@/lib/dc';
 import { FAQ_LISTA_DE_ESPERA } from '@/lib/faqs';
 import CostaEncabezado from './CostaEncabezado';
@@ -259,6 +260,7 @@ export default class FuncionListaDeEspera extends Logic {
                 </span>
               </li>{' '}
             </ol>{' '}
+            <DemoVideo id={'agenda'} style={{ marginTop: '48px' }} />
           </section>{' '}
           <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '112px' }}>
             {' '}

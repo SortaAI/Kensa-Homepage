@@ -1,6 +1,7 @@
 'use client';
 // Generated from the design canvas, Costa palette (Costa-ComoFunciona-cs03.dc.html), then edited by hand where noted.
 import React from 'react';
+import DemoVideo, { showsVideo } from './DemoVideo';
 import { DCLogic, link } from '@/lib/dc';
 import { G } from '@/lib/gradients';
 import CostaEncabezado from './CostaEncabezado';
@@ -279,6 +280,16 @@ export default class CostaComoFunciona extends Logic {
               </ol>{' '}
             </div>{' '}
           </section>{' '}
+          {showsVideo('recorrido') ? (
+            <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }} aria-labelledby={'recorrido-t'}>
+              <h2 id={'recorrido-t'} style={{ margin: '0 0 36px', textAlign: 'center', fontSize: 'clamp(30px,4vw,48px)', lineHeight: 1.1, letterSpacing: '-0.03em', fontWeight: 600 }}>
+                {'Kensa '}
+                <span style={{ color: '#18648A' }}>{'en acción'}</span>
+                <span style={{ color: '#E0987A' }}>{'.'}</span>
+              </h2>
+              <DemoVideo id={'recorrido'} />
+            </section>
+          ) : null}{' '}
           <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <h2

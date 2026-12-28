@@ -1,6 +1,7 @@
 'use client';
 // Generated from the design canvas, Costa palette (FuncionPlantilla-ifzy.dc.html), then edited by hand where noted.
 import React from 'react';
+import DemoVideo, { showsVideo } from './DemoVideo';
 import { DCLogic, link } from '@/lib/dc';
 import CostaEncabezado from './CostaEncabezado';
 import CostaPiePagina from './CostaPiePagina';
@@ -11,6 +12,9 @@ const CSS =
   'body{margin:0}\n/* motion */\n.kn-btn,.kn-ghost{transition:background-color .15s ease-out,border-color .15s ease-out,color .15s ease-out,transform .2s cubic-bezier(.16,1,.3,1),box-shadow .2s ease-out}\n.kn-btn:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(24,100,138,0.22)}\n.kn-btn:active{transform:translateY(0);box-shadow:0 2px 6px rgba(24,100,138,0.18);transition-duration:.08s}\n.kn-ghost:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(14,42,59,0.08)}\nli a > span[aria-hidden] svg{transition:transform .2s cubic-bezier(.16,1,.3,1)}\nli a:hover > span[aria-hidden] svg,li a:focus-visible > span[aria-hidden] svg{transform:translateX(3px)}\n.kn-card{transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s ease-out}\n.kn-card:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(14,42,59,0.10)}\nbutton[aria-expanded="true"] + *{animation:kn-open .3s cubic-bezier(.16,1,.3,1)}\n@keyframes kn-open{from{opacity:0;transform:translateY(-4px)}}\n[data-rv="pre"]{opacity:0;transform:translateY(14px)}\n[data-rv="in"]{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}\n@media (prefers-reduced-motion:reduce){[data-rv]{opacity:1 !important;transform:none !important}.kn-card:hover,.kn-btn:hover,.kn-ghost:hover,li a:hover > span[aria-hidden] svg{transform:none !important}button[aria-expanded="true"] + *{animation:none}}';
 
 // Guides from the blog that go deeper on each feature (internal links for readers and search).
+// Feature pages that carry a demo video (lib/videos.js).
+const VIDEO_BY_SLUG = { asistente: 'responde', celular: 'formatos', tusformatos: 'tus-formatos', firmar: 'expedientes' };
+
 const GUIDES = {
   asistente: [
     ['WhatsApp Business API para clínicas: qué permite y qué no', 'whatsapp-business-api-clinicas'],
@@ -1570,6 +1574,11 @@ export default class FuncionPlantilla extends Logic {
               ))}{' '}
             </ul>{' '}
           </div>{' '}
+          {VIDEO_BY_SLUG[this.props.slug] && showsVideo(VIDEO_BY_SLUG[this.props.slug]) ? (
+            <section style={{ maxWidth: '1200px', margin: '0 auto', padding: '104px clamp(16px,4vw,40px) 0' }}>
+              <DemoVideo id={VIDEO_BY_SLUG[this.props.slug]} />
+            </section>
+          ) : null}{' '}
           <section style={{ maxWidth: '1200px', margin: '0 auto', padding: '104px clamp(16px,4vw,40px) 0' }}>
             {' '}
             <h2

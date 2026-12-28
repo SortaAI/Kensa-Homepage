@@ -12,6 +12,8 @@ const onVercel = Boolean(process.env.VERCEL);
 const nextConfig = {
   ...(onVercel ? {} : { output: 'export' }),
   trailingSlash: true,
+  // Places for videos that aren't recorded yet show everywhere except the live site.
+  env: { NEXT_PUBLIC_PENDING_VIDEOS: process.env.VERCEL_ENV === 'production' ? '' : '1' },
   images: { unoptimized: true },
   ...(onVercel && {
     async rewrites() {
