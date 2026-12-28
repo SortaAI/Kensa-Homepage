@@ -15,7 +15,7 @@ const INCLUDED = [
   ['Kensa Contigo', 'Contigo.dc.html', 'browser', 'Tu propia página para que los pacientes pidan su cita.', ['Horarios libres a la vista', 'Solicitudes llegan a Por confirmar', 'Invitación a reseñar en Google']],
   ['Kensa Responde', '/producto/responde/', 'chat', 'Cada mensaje de WhatsApp recibe respuesta, también de noche.', ['Menú en tu mismo número', 'Una bandeja para el equipo']],
   ['Kensa Agenda', '/producto/agenda/', 'calendar', 'Citas sin empalmes y huecos que se vuelven a ofrecer.', ['Vista de día, semana y mes', 'Lista de espera, una oferta a la vez']],
-  ['Kensa Papeles', '/producto/papeles/', 'file', 'El paciente llena y firma en su celular.', ['7 formatos o los tuyos', 'Sus datos se escriben una vez']],
+  ['Kensa Formatos', '/producto/papeles/', 'file', 'El paciente llena y firma en su celular.', ['7 formatos o los tuyos', 'Sus datos se escriben una vez']],
   ['Kensa Expedientes', '/producto/expedientes/', 'shield', 'Expedientes firmados, bloqueados y comprobables.', ['Firma con cédula verificada', 'Sello y página de verificación']],
 ];
 const INC_CSS = `.pr-inc-head{display:grid;grid-template-columns:1.1fr 1fr;gap:24px 48px;align-items:end;margin-bottom:36px}

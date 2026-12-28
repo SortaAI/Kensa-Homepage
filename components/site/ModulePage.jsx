@@ -1,5 +1,5 @@
 'use client';
-// One page per Kensa module (Contigo, Responde, Agenda, Papeles, Expedientes), built from the
+// One page per Kensa module (Contigo, Responde, Agenda, Formatos, Expedientes), built from the
 // module's entry in lib/modules.js. Same visual language as the home page: centered hero with
 // the arc and soft glow, floating UI chips, cream cards, navy bands. Every section is short:
 // a heading, one sentence, and a picture-like vignette instead of paragraphs.
