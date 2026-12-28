@@ -267,14 +267,14 @@ export default function ModulePage({ m }) {
             </h1>
             <p className="mp-lead">{m.lead}</p>
             <div className="mp-ctas">
-              <a className="mp-btn" href={TRIAL}>Prueba 45 días gratis</a>
+              <a className="mp-btn" href={TRIAL}>Prueba 14 días gratis</a>
               {m.secondary ? (
                 <a className="mp-ghost" href={m.secondary.href} {...(m.secondary.href.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {})}>{m.secondary.label}</a>
               ) : (
                 <a className="mp-ghost" href="/contacto/?interes=demo">Ver una demo</a>
               )}
             </div>
-            <p className="mp-small">Piloto de 45 días sin costo. Te ayudamos a configurarlo.</p>
+            <p className="mp-small">14 días gratis, o 45 si eres clínica fundadora. Te ayudamos a configurarlo.</p>
             <div className={`mp-stage${m.hero.phone ? ' has-phone' : ''}`}>
               {m.chips.map((c, i) => <Chip c={c} i={i} key={c.text} />)}
               <Hero hero={m.hero} />
@@ -411,7 +411,7 @@ export default function ModulePage({ m }) {
           </section>
 
           <section className="mp-end" aria-labelledby="mp-end">
-            <h2 id="mp-end" className="mp-h2">Prueba 45 días gratis. <span>Te ayudamos a configurarlo</span><em>.</em></h2>
+            <h2 id="mp-end" className="mp-h2">Prueba 14 días gratis. <span>Te ayudamos a configurarlo</span><em>.</em></h2>
             <div className="mp-ctas">
               <a className="mp-btn" href={TRIAL}>Empezar mi prueba</a>
               <a className="mp-ghost" href={whatsapp(m.wa || 'funciones')} target="_blank" rel="noopener">Pregúntanos por WhatsApp</a>

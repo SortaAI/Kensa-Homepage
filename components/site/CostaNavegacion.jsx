@@ -101,7 +101,7 @@ export default class CostaNavegacion extends React.Component {
                 Iniciar sesión
               </a>
               <a className="kn-btn kn-navdemo" href={TRIAL} style={{ textDecoration: 'none', fontSize: '15px', fontWeight: '500', padding: '11px 20px', borderRadius: '999px', background: '#18648A', color: '#FFFFFF', whiteSpace: 'nowrap' }}>
-                Prueba 45 días gratis
+                Prueba 14 días gratis
               </a>
               <button
                 type="button"

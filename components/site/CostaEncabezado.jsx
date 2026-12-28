@@ -46,7 +46,7 @@ export default class CostaEncabezado extends Logic {
           >
             {' '}
             <span className={'kn-long'}>{'Clínicas fundadoras: piloto de 45 días sin costo y precio fundador reducido.'}</span>
-            <span className={'kn-short'}>{'Piloto de 45 días sin costo.'}</span>{' '}
+            <span className={'kn-short'}>{'Clínicas fundadoras: 45 días gratis.'}</span>{' '}
             <a
               href={CONTACT.fundadora}
               style={{ color: '#FFFFFF', fontWeight: '500', textUnderlineOffset: '3px' }}
