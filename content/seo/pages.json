@@ -29,8 +29,8 @@
     "og": "Sin empalmes, y los huecos se vuelven a ofrecer",
     "priority": 0.8
   },
-  "/producto/papeles/": {
-    "title": "Formatos médicos que el paciente llena en su celular | Kensa Papeles",
+  "/producto/formatos/": {
+    "title": "Formatos médicos que el paciente llena en su celular | Kensa Formatos",
     "description": "Manda los formatos por WhatsApp, correo o enlace. El paciente los llena y firma en su celular, y sus datos se escriben una sola vez.",
     "og": "El paciente llena sus datos una sola vez",
     "priority": 0.8

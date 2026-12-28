@@ -7,7 +7,7 @@ const FN_MODULES = [
   ['Kensa Contigo', 'Contigo.dc.html', 'browser', 'Tu página para que pidan su cita.'],
   ['Kensa Responde', '/producto/responde/', 'chat', 'Respuesta en WhatsApp, también de noche.'],
   ['Kensa Agenda', '/producto/agenda/', 'calendar', 'Sin empalmes y con lista de espera.'],
-  ['Kensa Formatos', '/producto/papeles/', 'file', 'Formatos que se llenan en el celular.'],
+  ['Kensa Formatos', '/producto/formatos/', 'file', 'Formatos que se llenan en el celular.'],
   ['Kensa Expedientes', '/producto/expedientes/', 'shield', 'Firmados, bloqueados y comprobables.'],
 ];
 const FN_CSS = `.fn-mods h2{margin:0 0 20px;font-size:15px;font-weight:500;color:#4B5D69;text-align:center;letter-spacing:0}

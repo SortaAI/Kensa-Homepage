@@ -17,7 +17,7 @@ class Logic extends DCLogic {
             { t: 'Kensa Contigo', href: 'Contigo.dc.html' },
             { t: 'Kensa Responde', href: '/producto/responde/' },
             { t: 'Kensa Agenda', href: '/producto/agenda/' },
-            { t: 'Kensa Papeles', href: '/producto/papeles/' },
+            { t: 'Kensa Formatos', href: '/producto/formatos/' },
             { t: 'Kensa Expedientes', href: '/producto/expedientes/' },
           ],
         },
