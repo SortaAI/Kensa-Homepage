@@ -1,12 +1,13 @@
 'use client';
 import ContigoBand from './ContigoBand';
 import { NavIcon } from './navIcons';
+import StepModule from './StepModule';
 
 const FN_MODULES = [
   ['Kensa Contigo', 'Contigo.dc.html', 'browser', 'Tu página para que pidan su cita.'],
   ['Kensa Responde', '/producto/responde/', 'chat', 'Respuesta en WhatsApp, también de noche.'],
   ['Kensa Agenda', '/producto/agenda/', 'calendar', 'Sin empalmes y con lista de espera.'],
-  ['Kensa Papeles', '/producto/papeles/', 'file', 'Formatos que se llenan en el celular.'],
+  ['Kensa Formatos', '/producto/papeles/', 'file', 'Formatos que se llenan en el celular.'],
   ['Kensa Expedientes', '/producto/expedientes/', 'shield', 'Firmados, bloqueados y comprobables.'],
 ];
 const FN_CSS = `.fn-mods h2{margin:0 0 20px;font-size:15px;font-weight:500;color:#4B5D69;text-align:center;letter-spacing:0}
@@ -517,6 +518,9 @@ export default class CostaFunciones extends Logic {
                       }}
                     >
                       {' '}
+                      <div style={{ marginBottom: '12px' }}>
+                        <StepModule step={s?.name} />
+                      </div>{' '}
                       <h2
                         style={{
                           margin: '0',

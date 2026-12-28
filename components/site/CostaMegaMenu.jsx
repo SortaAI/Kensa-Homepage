@@ -37,7 +37,7 @@ const MODULES = [
   ['Kensa Contigo', 'Que tus pacientes te encuentren y agenden.', 'Contigo.dc.html', 'browser'],
   ['Kensa Responde', 'Respuesta a cada paciente.', '/producto/responde/', 'chat'],
   ['Kensa Agenda', 'Sin empalmes, y los huecos se vuelven a ofrecer.', '/producto/agenda/', 'calendar'],
-  ['Kensa Papeles', 'El paciente llena sus datos una sola vez.', '/producto/papeles/', 'file'],
+  ['Kensa Formatos', 'El paciente llena sus datos una sola vez.', '/producto/papeles/', 'file'],
   ['Kensa Expedientes', 'Firmados y protegidos.', '/producto/expedientes/', 'shield'],
 ];
 
