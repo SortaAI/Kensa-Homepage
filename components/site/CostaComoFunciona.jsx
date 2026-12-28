@@ -284,7 +284,7 @@ export default class CostaComoFunciona extends Logic {
             <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }} aria-labelledby={'recorrido-t'}>
               <h2 id={'recorrido-t'} style={{ margin: '0 0 36px', textAlign: 'center', fontSize: 'clamp(30px,4vw,48px)', lineHeight: 1.1, letterSpacing: '-0.03em', fontWeight: 600 }}>
                 {'Kensa '}
-                <span style={{ color: '#18648A' }}>{'en un minuto'}</span>
+                <span style={{ color: '#18648A' }}>{'en acción'}</span>
                 <span style={{ color: '#E0987A' }}>{'.'}</span>
               </h2>
               <DemoVideo id={'recorrido'} />
