@@ -1154,7 +1154,7 @@ export default class CostaContacto extends Logic {
                   >
                     <span style={{ fontSize: '13px', color: '#5F707B' }}>{'3'}</span>
                     <span style={{ fontSize: '15px', lineHeight: '1.5' }}>
-                      {'Si hay encaje y un lugar disponible, arranca tu piloto de 45 días sin costo.'}
+                      {'Arranca tu prueba gratis: 14 días en el plan Estándar, o 45 si eres clínica fundadora y hay lugar.'}
                     </span>
                   </li>{' '}
                 </ol>{' '}

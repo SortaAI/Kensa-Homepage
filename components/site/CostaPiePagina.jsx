@@ -127,7 +127,7 @@ export default class CostaPiePagina extends Logic {
                     color: '#FFFFFF',
                   }}
                 >
-                  {'Prueba 45 días gratis'}
+                  {'Prueba 14 días gratis'}
                 </a>{' '}
               </div>{' '}
               <div

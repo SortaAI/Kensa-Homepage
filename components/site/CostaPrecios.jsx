@@ -483,7 +483,7 @@ export default class CostaPrecios extends Logic {
               <h2
                 style={{ margin: '0', fontSize: 'clamp(30px,4vw,48px)', letterSpacing: '-0.03em', fontWeight: '600' }}
               >
-                {'Prueba 45 días gratis'}
+                {'Prueba 14 días gratis'}
                 <span style={{ color: '#E0987A' }}>{'.'}</span>
               </h2>{' '}
               <p style={{ margin: '14px 0 0', color: '#4B5D69', fontSize: '17px', lineHeight: 1.6, maxWidth: '44ch' }}>Te ayudamos a configurarlo con tus horarios y tus formatos. Nada llega a pacientes reales hasta que tú activas.</p>
