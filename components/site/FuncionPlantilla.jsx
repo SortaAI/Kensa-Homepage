@@ -273,8 +273,8 @@ class Logic extends DCLogic {
         ]),
         steps: S([
           ['El paciente escribe', 'Recibe un menú: Agendar, Reagendar o Hablar con doctor.'],
-          ['Si sus formatos ya están listos', 'Le manda su enlace personal en ese momento.'],
-          ['Si quiere reagendar', 'Ve días y horas libres reales. Tu equipo confirma la solicitud.'],
+          ['Si quiere una cita', 'Ve días y horas libres reales y manda su solicitud.'],
+          ['Si quiere reagendar', 'Elige otro horario. Tu equipo confirma la solicitud.'],
           ['Si pide a una persona', 'La conversación pasa a Mensajes.'],
         ]),
         why1: W('Para recepción', 'Las preguntas de siempre se resuelven solas. Tú ves solo lo que te necesita.'),
