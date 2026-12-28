@@ -17,7 +17,7 @@ const CSS = `body{margin:0}
 .kn-foot a.kn-foot__cta{display:inline-block;padding:11px 18px;border-radius:999px;background:#18648A;color:#FFFFFF;font-size:14px;font-weight:500;text-decoration:none}
 .kn-foot a.kn-foot__cta:hover{background:#114E6C}
 .kn-foot__groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px}
-.kn-foot h2{margin:0 0 8px;font-size:13px;line-height:1.5;font-weight:500;color:#4B5D69}
+.kn-foot h2{margin:0 0 8px;font-size:13px;line-height:1.5;font-weight:600;color:#9E4A29}
 .kn-foot ul{list-style:none;margin:0;padding:0}
 .kn-foot li{font-size:14px;line-height:1.5}
 .kn-foot li a{display:inline-flex;align-items:center;gap:6px;padding:5px 0;color:#0E2A3B;text-decoration:none}

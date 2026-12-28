@@ -1,6 +1,6 @@
 'use client';
-// "Producto" mega menu: one entry per Kensa module, each with a single benefit line. The detail
-// lives on the module page. A featured Contigo card on the right plays a clip of a patient
+// "Producto" mega menu: the Kensa modules, each with a single benefit line, then the pages that
+// explain Kensa as a whole. The detail lives on each page. A featured Contigo card on the right plays a clip of a patient
 // booking (a small 4:3 cut of public/video/contigo.mp4; remake it when that clip changes).
 import React from 'react';
 import { link } from '@/lib/dc';
@@ -9,9 +9,9 @@ import NewBadge from './NewBadge';
 import LoopVideo from './LoopVideo';
 
 export const MENU_CSS = `
-.kn-mm{font-family:'Poppins',system-ui,sans-serif;color:#0E2A3B;box-sizing:border-box;width:100%;background:#FFFFFF;border:1px solid #E8DFDA;border-radius:24px;box-shadow:0 24px 60px rgba(14,42,59,0.14);padding:16px;display:grid;grid-template-columns:minmax(0,1fr) 300px;align-items:stretch;gap:16px}
+.kn-mm{font-family:'Poppins',system-ui,sans-serif;color:#0E2A3B;box-sizing:border-box;width:100%;background:#FFFFFF;border:1px solid #E8DFDA;border-radius:24px;box-shadow:0 24px 60px rgba(14,42,59,0.14);padding:16px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 300px;align-items:stretch;gap:16px}
 .kn-mm *{box-sizing:border-box}
-.kn-mm h2.kn-mm__h{margin:0;padding:10px 12px 6px;font-size:13px;font-weight:500;color:#4B5D69}
+.kn-mm h2.kn-mm__h{margin:0;padding:8px 12px 6px;font-size:13px;line-height:1.5;font-weight:600;color:#9E4A29}
 .kn-mm ul{list-style:none;margin:0;padding:0}
 .kn-mm__mods{display:flex;flex-direction:column;gap:2px}
 .kn-mm__it{display:flex;align-items:flex-start;gap:12px;padding:12px;border-radius:14px;text-decoration:none;color:#0E2A3B}
@@ -37,7 +37,7 @@ export const MENU_CSS = `
 .kn-mm__cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .kn-mm__plain a{display:block;padding:9px 12px;border-radius:10px;text-decoration:none;color:#0E2A3B;font-size:14px}
 .kn-mm__plain a:hover,.kn-mm__plain a:focus-visible{background:#F2E9E5}
-@media (max-width:1180px){.kn-mm{grid-template-columns:minmax(0,1fr) 260px}}@media (max-width:720px){.kn-mm{grid-template-columns:minmax(0,1fr)}.kn-mm__cols{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:1180px){.kn-mm{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) 250px;gap:12px}}@media (max-width:720px){.kn-mm{grid-template-columns:minmax(0,1fr)}.kn-mm__cols{grid-template-columns:minmax(0,1fr)}}
 `;
 
 const MODULES = [
@@ -48,31 +48,41 @@ const MODULES = [
   ['Kensa Expedientes', 'Firmados y protegidos.', '/producto/expedientes/', 'shield'],
 ];
 
+const ABOUT = [
+  ['Cómo funciona', 'De la solicitud al expediente.', 'Costa-ComoFunciona-cs03.dc.html', 'play'],
+  ['Todas las funciones', 'Todo lo que hace Kensa.', 'Costa-Funciones-cs02.dc.html', 'clipboard'],
+  ['Seguridad', 'Cuidamos los datos de tus pacientes.', 'Costa-Seguridad-cs05.dc.html', 'lock'],
+  ['Clínicas fundadoras', 'Piloto de 45 días y precio reducido.', '/precios/#planes', 'star'],
+];
+
+function Group({ id, title, items }) {
+  return (
+    <div>
+      <h2 className="kn-mm__h" id={id}>{title}</h2>
+      <ul className="kn-mm__mods" aria-labelledby={id}>
+        {items.map(([name, line, href, icon]) => (
+          <li key={name}>
+            <a className="kn-mm__it" href={link(href)}>
+              <span className="kn-mm__ic"><NavIcon name={icon} size={20} /></span>
+              <span>
+                <b>{name}{name === 'Kensa Contigo' && <NewBadge />}</b>
+                <span className="kn-mm__l">{line}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export default function CostaMegaMenu() {
   return (
     <>
       <style dangerouslySetInnerHTML={{ __html: MENU_CSS }} />
       <div className="kn-mm">
-        <div>
-          <ul className="kn-mm__mods" aria-label="Módulos de Kensa">
-            {MODULES.map(([name, line, href, icon]) => (
-              <li key={name}>
-                <a className="kn-mm__it" href={link(href)}>
-                  <span className="kn-mm__ic"><NavIcon name={icon} size={20} /></span>
-                  <span>
-                    <b>{name}{name === 'Kensa Contigo' && <NewBadge />}</b>
-                    <span className="kn-mm__l">{line}</span>
-                  </span>
-                </a>
-              </li>
-            ))}
-          </ul>
-          <div className="kn-mm__foot">
-            <a href={link('Costa-ComoFunciona-cs03.dc.html')}>Cómo funciona</a>
-            <a href={link('Costa-Seguridad-cs05.dc.html')}>Seguridad</a>
-            <a href={link('Costa-Funciones-cs02.dc.html')}>Todas las funciones</a>
-          </div>
-        </div>
+        <Group id="prod-mod" title="Módulos" items={MODULES} />
+        <Group id="prod-conoce" title="Conoce Kensa" items={ABOUT} />
         <div className="kn-mm__feat">
           <div className="kn-mm__clip">
             <LoopVideo src="/video/contigo-menu.mp4" poster="/video/contigo-menu.jpg" label="Una paciente pide su cita y tu equipo la confirma" />
