@@ -1,0 +1,21 @@
+<!doctype html><html lang="es-MX"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
+<style>
+/* WhatsApp a veces recorta la imagen a un cuadrado: logo y título viven en los 630 px centrales;
+   las tarjetas quedan completas afuera, para que el recorte nunca corte una a la mitad. */
+*{margin:0;box-sizing:border-box}
+body{width:1200px;height:630px;overflow:hidden;position:relative;font-family:Poppins,sans-serif;color:#fff;
+ background:radial-gradient(55% 75% at 50% 112%,#2F86AE 0,transparent 78%),radial-gradient(38% 60% at 100% 0,rgba(224,152,122,.42) 0,transparent 78%),radial-gradient(38% 60% at 0 0,rgba(47,134,174,.5) 0,transparent 78%),linear-gradient(165deg,#0E2A3B,#18648A)}
+.arc{position:absolute;width:1260px;height:1260px;left:-30px;top:20px;border-radius:50%;border:2px solid rgba(255,255,255,.13)}
+.logo{position:absolute;height:68px;top:50px;left:50%;transform:translateX(-50%)}
+.box{position:absolute;left:305px;width:590px;top:146px;height:440px;display:grid;place-items:center;text-align:center}
+h1{font-weight:600;letter-spacing:-.04em;line-height:1.03}
+h1>span{display:block;text-wrap:balance}
+.t{color:#F4BDA6}.d{color:#E0987A}
+.chip{position:absolute;display:flex;align-items:center;gap:13px;background:#fff;color:#0E2A3B;border-radius:22px;padding:14px 20px 14px 14px;box-shadow:0 16px 40px rgba(4,18,28,.35);font-size:25px;font-weight:500;line-height:1.15;white-space:nowrap}
+.chip i{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;flex:none}
+.chip svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.azul{background:#DDEAF2;color:#18648A}.terracota{background:#FBE5DB;color:#9E4A29}.verde{background:#DFF1E6;color:#22724A}
+body.claro{color:#0E2A3B;background:radial-gradient(60% 75% at 50% 0,#FADFD1 0,transparent 75%),radial-gradient(50% 60% at 0 100%,#D3E3EE 0,transparent 75%),radial-gradient(50% 60% at 100% 100%,#D3E3EE 0,transparent 75%),#F9F4F0}
+.claro .t{color:#18648A}.claro .arc{border-color:rgba(24,100,138,.18)}.claro .chip{box-shadow:0 14px 36px rgba(14,42,59,.13)}
+</style></head><body><div class="arc"></div><img class="logo" id="logo" alt=""><div class="box"><h1 id="h"></h1></div><div id="chips"></div></body></html>
