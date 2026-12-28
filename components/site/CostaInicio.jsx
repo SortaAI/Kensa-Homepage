@@ -8,6 +8,7 @@ import { FAQ_INICIO } from '@/lib/faqs';
 import { G } from '@/lib/gradients';
 import CostaEncabezado from './CostaEncabezado';
 import CostaPiePagina from './CostaPiePagina';
+import StepModule from './StepModule';
 import WaNote from './WaNote';
 
 const CSS =
@@ -1003,7 +1004,19 @@ export default class CostaInicio extends Logic {
                             <path d={s?.ic} />
                           </svg>
                         </span>{' '}
-                        <span style={{ flex: '1', fontSize: '19px', fontWeight: '500' }}>{s?.verb}</span>{' '}
+                        <span
+                          style={{
+                            flex: '1',
+                            display: 'flex',
+                            flexWrap: 'wrap',
+                            alignItems: 'baseline',
+                            justifyContent: 'space-between',
+                            gap: '4px 12px',
+                          }}
+                        >
+                          <span style={{ fontSize: '19px', fontWeight: '500' }}>{s?.verb}</span>{' '}
+                          <StepModule step={s?.verb} />
+                        </span>{' '}
                         <span aria-hidden={'true'} style={{ fontSize: '18px', color: '#5F707B' }}>
                           {s?.sign}
                         </span>{' '}
