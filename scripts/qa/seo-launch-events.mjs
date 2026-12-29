@@ -9,7 +9,9 @@ const events=[];
 let consent=null;
 globalThis.window={location:{hostname:'www.holakensa.com'},localStorage:{getItem:()=>consent},gtag:(...args)=>events.push(args)};
 const copy=()=>trackEvent('resource_copy',{resource:'mensajes-confirmar-citas-whatsapp',message_id:'mensaje-1',patient:'must never leak'});
-copy();consent='denied';copy();assert.equal(events.length,0);
+copy();assert.equal(events.length,0); // nothing before analytics is allowed to load
+window.__kensaAnalyticsLoaded=true;copy();assert.equal(events.length,1);events.pop(); // Mexican notice: no stored choice yet
+consent='denied';copy();assert.equal(events.length,0);
 consent='granted';copy();assert.deepEqual(events.pop(),['event','resource_copy',{resource:'mensajes-confirmar-citas-whatsapp',message_id:'mensaje-1'}]);
 window.location.hostname='localhost';copy();assert.equal(events.length,0);window.location.hostname='www.holakensa.com';
 window.localStorage.getItem=()=>{throw new Error('storage unavailable')};copy();assert.equal(events.length,0);window.localStorage.getItem=()=>consent;

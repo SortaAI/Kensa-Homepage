@@ -1,7 +1,7 @@
 'use client';
 // Small floating WhatsApp button, bottom-right on every page. It stays out of the way:
-// a white disc with the WhatsApp glyph, a label only on hover or focus, hidden while the
-// cookie banner is open and when printing. The first message depends on the page.
+// a white disc with the WhatsApp glyph, a label only on hover or focus, hidden when printing
+// and while the cookie banner is open (the small Mexican notice only covers it on phones). The first message depends on the page.
 import React from 'react';
 import { whatsapp, whatsappKeyFor } from '@/lib/contact';
 import { trackEvent } from '@/lib/analytics';
@@ -17,8 +17,8 @@ const CSS = `
 .kn-wa:hover .kn-wa-label,.kn-wa:focus-visible .kn-wa-label{opacity:1;transform:none}
 .kn-wa:focus-visible{outline:none}
 .kn-wa:focus-visible .kn-wa-disc{outline:3px solid #18648A;outline-offset:3px}
-body:has(.kn-cookie) .kn-wa{display:none}
-@media (max-width:600px){.kn-wa{right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom))}.kn-wa-disc{width:48px;height:48px}.kn-wa-label{display:none}}
+body:has(.kn-cookie:not(.kn-cookie-mx)) .kn-wa{display:none}
+@media (max-width:600px){body:has(.kn-cookie) .kn-wa{display:none}.kn-wa{right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom))}.kn-wa-disc{width:48px;height:48px}.kn-wa-label{display:none}}
 @media (prefers-reduced-motion:reduce){.kn-wa-disc,.kn-wa-label{transition:none}.kn-wa:hover .kn-wa-disc{transform:none}}
 @media print{.kn-wa{display:none}}
 `;
