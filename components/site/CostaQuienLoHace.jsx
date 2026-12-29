@@ -397,6 +397,37 @@ export default class CostaQuienLoHace extends Logic {
                 {'contacto@holakensa.com'}
               </a>{' '}
             </div>{' '}
+            {/* ComparaSoftware verification badge: their markup, kept as given so the listing can verify. */}
+            <div
+              style={{
+                marginTop: '56px',
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                gap: '10px',
+              }}
+            >
+              <a href="https://www.comparasoftware.com/kensa">
+                <img
+                  src="https://www.comparasoftware.com/badges/kensa.svg?v=compacta"
+                  alt="Kensa — opiniones en ComparaSoftware"
+                  width="200"
+                  height="60"
+                  loading="lazy"
+                />
+              </a>
+              <p style={{ margin: '0', fontSize: '14px', lineHeight: '1.5', color: '#5F707B', maxWidth: '520px', textWrap: 'pretty' }}>
+                {'Kensa es un perfil verificado de '}
+                <a href="https://www.comparasoftware.com/kensa" style={{ color: 'inherit' }}>
+                  {'ComparaSoftware'}
+                </a>
+                {', el comparador de '}
+                <a href="https://www.comparasoftware.com/consulta-medica" style={{ color: 'inherit' }}>
+                  {'software para consulta médica en México'}
+                </a>
+                {'.'}
+              </p>
+            </div>
           </section>{' '}
           <CostaPiePagina />{' '}
         </div>{' '}
