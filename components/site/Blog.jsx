@@ -2,11 +2,14 @@ import CostaShell from './CostaShell';
 import { G } from '@/lib/gradients';
 import resourceIcons from '@/lib/resourceIcons.json';
 import BlogBrowser from './BlogBrowser';
+import TemplateOffer from './TemplateOffer';
 import { whatsapp } from '@/lib/contact';
 import { authorFor } from '@/lib/authors';
 
 // Guides link to WhatsApp with #whatsapp-<message key>; the number lives in lib/contact.js.
-const withWhatsApp = (html) => html.replace(/href="#whatsapp-([a-z]+)"/g, (_, k) => `href="${whatsapp(k)}" data-wa="guia"`);
+// #whatsapp-<message key>@<placement> also names the link in GA4 (default: guia).
+const withWhatsApp = (html) =>
+  html.replace(/href="#whatsapp-([a-z]+)(?:@([a-z0-9-]+))?"/g, (_, k, at) => `href="${whatsapp(k)}" data-wa="${at || 'guia'}"`);
 
 // The resource library ("Recursos"): guides and free tools for clinic reception teams,
 // ported from the old Sorta México library and rebranded.
@@ -279,6 +282,7 @@ export function BlogPost({ post, index }) {
               <nav>{toc}</nav>
             </details>
             <article className="kn-prose" dangerouslySetInnerHTML={{ __html: withWhatsApp(post.body) }} />
+            {post.offer ? <TemplateOffer offer={post.offer} /> : null}
             {faqs.length ? (
               <section className="kn-prose kn-faq" aria-labelledby="preguntas-frecuentes" style={{ marginTop: '56px' }}>
                 <h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
