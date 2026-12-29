@@ -1,7 +1,7 @@
 'use client';
 // Cookie consent. There are two versions, chosen by the visitor's country:
-// - "ask" (everywhere except Mexico, and whenever the country is unknown): Google Analytics
-//   and Microsoft Clarity load only after "Aceptar".
+// - "ask" (everywhere except Mexico, and whenever the country is unknown): Google Analytics,
+//   Microsoft Clarity and Metricool load only after "Aceptar".
 // - "notice" (Mexico, where tacit consent is valid): a small notice says they are in use and
 //   how to turn them off. They load when the notice shows, and never after being turned off.
 // Analytics runs only on holakensa.com (never on previews or localhost).
@@ -10,6 +10,7 @@ import React from 'react';
 const KEY = 'kensa_cookie_consent_v1';
 const GA_ID = 'G-8TMPZ18FTY'; // Google Analytics 4, holakensa.com stream
 const CLARITY_ID = 'z68d2oodee'; // Microsoft Clarity project
+const METRICOOL_HASH = 'b35fa2a216b64f0f8ea32c20ec3e7a93'; // Metricool website connection
 const PRODUCTION = ['www.holakensa.com', 'holakensa.com'];
 
 function read() {
@@ -72,6 +73,14 @@ function loadAnalytics() {
     c.async = true;
     c.src = 'https://www.clarity.ms/tag/' + CLARITY_ID;
     document.head.appendChild(c);
+  }
+  if (METRICOOL_HASH) {
+    // Counts one page view per load; it sets no cookies.
+    const m = document.createElement('script');
+    m.async = true;
+    m.src = 'https://tracker.metricool.com/resources/be.js';
+    m.onload = () => window.beTracker?.t({ hash: METRICOOL_HASH });
+    document.head.appendChild(m);
   }
 }
 
@@ -185,7 +194,7 @@ export default function CookieBanner() {
       {view === 'ask' && (
         <>
           <p id="kensa-cookie-text">
-            Usamos herramientas de analítica, como Google Analytics y Microsoft Clarity, para entender cómo se usa el sitio.
+            Usamos herramientas de analítica, como Google Analytics, Microsoft Clarity y Metricool, para entender cómo se usa el sitio.
             Puedes aceptarlas o continuar solo con las cookies esenciales. <a href="/privacidad/#cookies">Leer más</a>.
           </p>
           <div>
@@ -227,7 +236,7 @@ export default function CookieBanner() {
             />
           </label>
           <p id="kensa-cookie-text">
-            Google Analytics y Microsoft Clarity nos muestran cómo se usa el sitio. Las cookies esenciales siempre están activas.{' '}
+            Google Analytics, Microsoft Clarity y Metricool nos muestran cómo se usa el sitio. Las cookies esenciales siempre están activas.{' '}
             <a href="/privacidad/#cookies">Leer más</a>
           </p>
           <div>
