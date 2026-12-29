@@ -6,10 +6,12 @@ import LoopVideo from './LoopVideo';
 
 export const showsVideo = (id) => Boolean(VIDEOS[id]) && (VIDEOS[id].ready || process.env.NEXT_PUBLIC_PENDING_VIDEOS === '1');
 
+// The border leaves the video a box that isn't exactly 16:9, so without object-fit:cover the
+// background shows as a thin bar on each side.
 const CSS = `
 .kn-video{margin:0 auto;width:100%;max-width:960px}
 .kn-video video,.kn-video__pending{display:block;width:100%;aspect-ratio:16/9;border-radius:20px;box-sizing:border-box}
-.kn-video video{height:auto;background:#0E2A3B;border:1px solid #E4D9D2;box-shadow:0 30px 70px -20px rgba(14,42,59,.22)}
+.kn-video video{height:auto;object-fit:cover;background:#F1EBE1;border:1px solid #E4D9D2;box-shadow:0 30px 70px -20px rgba(14,42,59,.22)}
 .kn-video__loop{position:relative}
 .kn-video__loop button{position:absolute;right:12px;bottom:12px;display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(14,42,59,.72);color:#fff;cursor:pointer}
 .kn-video__loop button:hover{background:#0E2A3B}
