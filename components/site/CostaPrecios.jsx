@@ -6,7 +6,7 @@ import { FAQ_PRECIOS } from '@/lib/faqs';
 import CostaEncabezado from './CostaEncabezado';
 import CostaPiePagina from './CostaPiePagina';
 import WaNote from './WaNote';
-import { CONTACT } from '@/lib/contact';
+import { CHECKOUT, CONTACT } from '@/lib/contact';
 import { NavIcon } from './navIcons';
 import NewBadge from './NewBadge';
 
@@ -171,8 +171,8 @@ export default class CostaPrecios extends Logic {
             </p>
             <div id="planes" style={{ scrollMarginTop: '24px', maxWidth: '1000px', margin: '40px auto 0', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))', gap: '24px' }}>
               {[
-                { name: 'Clínicas fundadoras', price: '$999', founder: true, description: 'Para las primeras clínicas que construyen Kensa con nosotros.', features: ['Todo Kensa, sin límites de citas ni cobro por usuario', '45 días gratis, contados desde que tu clínica está lista', 'Precio de fundador fijo mientras tu suscripción siga activa', 'Configuración personal: dejamos tus formatos y tu agenda listos', 'Línea directa con Emiliano, el fundador', 'Voz en lo que construimos después'], cta: 'Quiero ser clínica fundadora' },
-                { name: 'Estándar', price: '$1,499', founder: false, description: 'Recepción, médicos y dirección trabajan en un solo lugar.', features: ['Todo Kensa, sin límites de citas ni cobro por usuario', '14 días gratis, contados desde que tu clínica está lista', 'Todo tu equipo, sin cobro por usuario', 'Soporte por WhatsApp y correo', 'Sin plazo forzoso: cancela cuando quieras'], cta: 'Empezar prueba gratis' },
+                { name: 'Clínicas fundadoras', price: '$999', founder: true, description: 'Para las primeras clínicas que construyen Kensa con nosotros.', features: ['Todo Kensa, sin límites de citas ni cobro por usuario', '45 días gratis, contados desde que tu clínica está lista', 'Precio de fundador fijo mientras tu suscripción siga activa', 'Configuración personal: dejamos tus formatos y tu agenda listos', 'Línea directa con Emiliano, el fundador', 'Voz en lo que construimos después'], cta: 'Suscribirme por $999 al mes', pay: CHECKOUT.fundadora, trial: 'Empezar con 45 días gratis', trialHref: CONTACT.fundadora },
+                { name: 'Estándar', price: '$1,499', founder: false, description: 'Recepción, médicos y dirección trabajan en un solo lugar.', features: ['Todo Kensa, sin límites de citas ni cobro por usuario', '14 días gratis, contados desde que tu clínica está lista', 'Todo tu equipo, sin cobro por usuario', 'Soporte por WhatsApp y correo', 'Sin plazo forzoso: cancela cuando quieras'], cta: 'Suscribirme por $1,499 al mes', pay: CHECKOUT.estandar, trial: 'Empezar con 14 días gratis', trialHref: CONTACT.prueba },
               ].map((plan) => (
                 <section key={plan.name} className="kn-card" aria-label={plan.name} style={{ background: plan.founder ? '#F2E9E5' : '#FFFFFF', border: '1px solid #D6CBC4', borderRadius: '24px', padding: 'clamp(24px,4vw,36px)', display: 'flex', flexDirection: 'column', gap: '16px' }}>
                   <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '12px' }}>
@@ -184,7 +184,8 @@ export default class CostaPrecios extends Logic {
                   <ul style={{ margin: 0, padding: '20px 0', listStyle: 'none', borderTop: '1px solid #DED3CD', display: 'grid', gap: '14px' }}>
                     {plan.features.map((feature) => <li key={feature} style={{ display: 'flex', gap: '10px', fontSize: '15px', lineHeight: 1.5 }}><span aria-hidden="true" style={{ color: '#18648A' }}>✓</span><span>{feature}</span></li>)}
                   </ul>
-                  <a className={plan.founder ? 'kn-btn' : 'kn-ghost'} href={plan.founder ? CONTACT.fundadora : CONTACT.prueba} style={{ marginTop: 'auto', textDecoration: 'none', textAlign: 'center', fontSize: '15px', fontWeight: 500, padding: '14px 20px', borderRadius: '999px', background: plan.founder ? '#18648A' : '#FFFFFF', color: plan.founder ? '#FFFFFF' : '#0E2A3B', border: '1px solid ' + (plan.founder ? '#18648A' : '#D6CBC4') }}>{plan.cta}</a>
+                  <a className={plan.founder ? 'kn-btn' : 'kn-ghost'} href={plan.pay} style={{ marginTop: 'auto', textDecoration: 'none', textAlign: 'center', fontSize: '15px', fontWeight: 500, padding: '14px 20px', borderRadius: '999px', background: plan.founder ? '#18648A' : '#FFFFFF', color: plan.founder ? '#FFFFFF' : '#0E2A3B', border: '1px solid ' + (plan.founder ? '#18648A' : '#D6CBC4') }}>{plan.cta}</a>
+                  <a href={plan.trialHref} style={{ alignSelf: 'center', padding: '12px', fontSize: '15px', fontWeight: 500, color: '#18648A', textUnderlineOffset: '3px' }}>{plan.trial}</a>
                   {plan.founder ? <p style={{ margin: 0, fontSize: '13px', color: '#4B5D69', lineHeight: 1.5 }}>Disponible para las primeras 10 ubicaciones que continúen con una suscripción de pago después de su piloto. El precio se mantiene mientras la suscripción siga activa.</p> : null}
                 </section>
               ))}
