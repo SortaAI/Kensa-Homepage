@@ -884,12 +884,12 @@ export default class CostaContacto extends Logic {
                       {' '}
                       <p style={{ margin: '0', fontSize: '26px', fontWeight: '600', letterSpacing: '-0.02em' }}>
                         {'Listo, '}
-                        {v.firstName}
+                        <span data-clarity-mask="true">{v.firstName}</span>
                         {'. Recibimos tu solicitud.'}
                       </p>{' '}
                       <p style={{ margin: '0', fontSize: '16px', lineHeight: '1.6', color: '#4B5D69' }}>
                         {'Te escribimos por WhatsApp al '}
-                        {v.v?.whatsapp}
+                        <span data-clarity-mask="true">{v.v?.whatsapp}</span>
                         {v.copy.done}
                       </p>{' '}
                       <div style={{ marginTop: 'auto', display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
@@ -1061,6 +1061,7 @@ export default class CostaContacto extends Logic {
                           {r?.has ? (
                             <>
                               <dd
+                                data-clarity-mask="true"
                                 style={{ margin: '0', fontSize: '14px', fontWeight: '500', overflowWrap: 'anywhere' }}
                               >
                                 {r?.v}
