@@ -86,7 +86,7 @@ export default function TemplateOffer({ offer }) {
   const number =
     status === 'sent' ? (
       <p key="number" className="kn-offer-done" role="status">
-        Listo. Te escribimos por WhatsApp al {phone.trim()}.
+        Listo. Te escribimos por WhatsApp al <span data-clarity-mask="true">{phone.trim()}</span>.
       </p>
     ) : (
       <form key="number" onSubmit={submit} noValidate>
