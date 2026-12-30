@@ -13,9 +13,9 @@
 const API = 'https://sortawa-fkfqapbtezdvbsg6.canadacentral-01.azurewebsites.net';
 const onVercel = Boolean(process.env.VERCEL);
 
-// The email signup on the template guides (lib/suscripcion.js) shows in previews and locally.
-// Set this to true, together with the approved lines in content/legal/privacidad.json, to
-// open it on the live site.
+// The email signup on the template guides and its lines in the privacy notice
+// (lib/suscripcion.js) show in previews and locally. Set this to true to open both on the
+// live site.
 const SIGNUP_LIVE = false;
 
 const nextConfig = {

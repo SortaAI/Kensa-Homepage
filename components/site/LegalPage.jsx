@@ -1,4 +1,5 @@
 import CostaShell from './CostaShell';
+import { textoLegal } from '@/lib/suscripcion';
 
 // Privacy notice and terms. Show a draft notice only when the document supplies one.
 export default function LegalPage({ doc }) {
@@ -64,7 +65,7 @@ export default function LegalPage({ doc }) {
               <summary>Contenido</summary>
               <nav>{toc}</nav>
             </details>
-            <article className="kn-prose" dangerouslySetInnerHTML={{ __html: doc.body }} />
+            <article className="kn-prose" dangerouslySetInnerHTML={{ __html: textoLegal(doc.body) }} />
           </div>
         </div>
       </section>
