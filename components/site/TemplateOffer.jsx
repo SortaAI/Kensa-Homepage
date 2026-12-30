@@ -8,6 +8,7 @@ import { whatsapp } from '@/lib/contact';
 import { FORMS, sendForm } from '@/lib/forms';
 
 const FILE = 'a[href^="/recursos/descargas/"]';
+const BOX = '.resource-download__copy, .resource-summary, .resource-download';
 
 export default function TemplateOffer({ offer }) {
   const [host, setHost] = React.useState(null);
@@ -23,7 +24,9 @@ export default function TemplateOffer({ offer }) {
     let node = null;
     const onClick = (e) => {
       const a = e.target.closest && e.target.closest(FILE);
-      const box = a && a.closest('.resource-download__copy, .resource-summary, .resource-download');
+      // A download from the hero opens the offer in the page's download box, and brings it into view.
+      const hero = a && a.closest('.resource-hero-actions');
+      const box = hero ? document.querySelector(BOX) : a && a.closest(BOX);
       if (!box || node) return;
       node = document.createElement('div');
       node.className = 'kn-offer';
@@ -34,6 +37,10 @@ export default function TemplateOffer({ offer }) {
       else box.appendChild(node);
       setComputer(window.matchMedia('(hover: hover) and (pointer: fine)').matches);
       setHost(node);
+      if (hero) {
+        const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        (box.closest('.resource-download') || box).scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+      }
     };
     document.addEventListener('click', onClick);
     return () => {
