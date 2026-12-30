@@ -27,7 +27,7 @@ const CARDS = {
   '/producto/responde/': ['Cada paciente', [[...W, '¿Hay cita?'], null, null, [...S, 'Respondido']]],
   '/producto/agenda/': ['Sin empalmes,', [[...C, 'Tu agenda'], null, null, [...T, 'Hueco libre']]],
   '/producto/formatos/': ['El paciente llena sus datos', [[...F, 'Su ficha'], null, null, [...S, 'Lista']]],
-  '/producto/expedientes/': ['Firmados,', [[...F, 'Expediente'], null, null, [...L, 'Firmado']]],
+  '/producto/expedientes/': ['Expediente clínico electrónico', [[...F, 'Expediente'], null, null, [...L, 'Firmado']]],
   '/soluciones/recepcion-saturada-whatsapp/': ['Que tu recepción deje de', [[...W, '¿Horarios?'], null, null, [...W, '¿Precios?']]],
   '/soluciones/cancelaciones-de-ultimo-momento/': ['Un hueco', [[...T, 'Canceló'], null, null, [...C, 'Ocupado']]],
   '/soluciones/ya-uso-doctoralia/': ['Quédate en tu directorio y', [[...S, 'Directorio'], null, null, [...C, 'Tu página']]],
