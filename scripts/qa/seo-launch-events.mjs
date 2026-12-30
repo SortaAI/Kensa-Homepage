@@ -16,6 +16,9 @@ consent='granted';copy();assert.deepEqual(events.pop(),['event','resource_copy',
 window.location.hostname='localhost';copy();assert.equal(events.length,0);window.location.hostname='www.holakensa.com';
 window.localStorage.getItem=()=>{throw new Error('storage unavailable')};copy();assert.equal(events.length,0);window.localStorage.getItem=()=>consent;
 trackEvent('resource_copy',{resource:'unknown',message_id:'mensaje-1'});trackEvent('generate_lead',{form_id:'unknown'});assert.equal(events.length,0);
+trackEvent('suscripcion_formatos',{rol:'consultorio',origen:'ficha-identificacion-paciente',email:'must never leak'});
+assert.deepEqual(events.pop(),['event','suscripcion_formatos',{rol:'consultorio',origen:'ficha-identificacion-paciente'}]);
+trackEvent('suscripcion_formatos',{rol:'unknown',origen:'x'});assert.equal(events.length,0);
 for (const endpoint of [FORMS.contacto,FORMS.demoInicio]) {
  let request;
  globalThis.fetch=async(url,init)=>{request={url,init};return {ok:true}};

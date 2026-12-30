@@ -2,7 +2,9 @@ import CostaShell from './CostaShell';
 import { G } from '@/lib/gradients';
 import resourceIcons from '@/lib/resourceIcons.json';
 import BlogBrowser from './BlogBrowser';
+import { GUIAS_SUSCRIPCION, MARCA, SUSCRIPCION_ACTIVA } from '@/lib/suscripcion';
 import TemplateOffer from './TemplateOffer';
+import CapturaFormatos from './CapturaFormatos';
 import { whatsapp } from '@/lib/contact';
 import { authorFor } from '@/lib/authors';
 
@@ -220,6 +222,9 @@ export function BlogPost({ post, index }) {
       {label}
     </a>
   ));
+  // The signup form goes where the body has its mark, below the download box.
+  const [antes, despues = ''] = withWhatsApp(post.body).split(MARCA);
+  const conSuscripcion = SUSCRIPCION_ACTIVA && despues && post.slug in GUIAS_SUSCRIPCION;
   // The old "related" block opens with an all-caps kicker; the heading carries it fine without one.
   const related = post.related.replace(/^\s*<p>[^<]*<\/p>\s*/, '');
   const meta = post.metaText.filter((t) => t && !/^Equipo/.test(t));
@@ -283,7 +288,15 @@ export function BlogPost({ post, index }) {
               <summary>En esta guía</summary>
               <nav>{toc}</nav>
             </details>
-            <article className="kn-prose" dangerouslySetInnerHTML={{ __html: withWhatsApp(post.body) }} />
+            {conSuscripcion ? (
+              <article>
+                <div className="kn-prose kn-antes" dangerouslySetInnerHTML={{ __html: antes }} />
+                <CapturaFormatos slug={post.slug} />
+                <div className="kn-prose" dangerouslySetInnerHTML={{ __html: despues }} />
+              </article>
+            ) : (
+              <article className="kn-prose" dangerouslySetInnerHTML={{ __html: antes + despues }} />
+            )}
             {post.offer ? <TemplateOffer offer={post.offer} /> : null}
             {faqs.length ? (
               <section className="kn-prose kn-faq" aria-labelledby="preguntas-frecuentes" style={{ marginTop: '56px' }}>

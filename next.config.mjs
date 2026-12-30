@@ -13,11 +13,21 @@
 const API = 'https://sortawa-fkfqapbtezdvbsg6.canadacentral-01.azurewebsites.net';
 const onVercel = Boolean(process.env.VERCEL);
 
+// The email signup on the template guides (lib/suscripcion.js) shows in previews and locally.
+// Set this to true, together with the approved lines in content/legal/privacidad.json, to
+// open it on the live site.
+const SIGNUP_LIVE = false;
+
 const nextConfig = {
   ...(onVercel ? {} : { output: 'export' }),
   trailingSlash: true,
+  // Server routes (route.vercel.js) exist only on Vercel; a static export can't include them.
+  pageExtensions: onVercel ? ['vercel.js', 'jsx', 'js'] : ['jsx', 'js'],
   // Places for videos that aren't recorded yet show everywhere except the live site.
-  env: { NEXT_PUBLIC_PENDING_VIDEOS: process.env.VERCEL_ENV === 'production' ? '' : '1' },
+  env: {
+    NEXT_PUBLIC_PENDING_VIDEOS: process.env.VERCEL_ENV === 'production' ? '' : '1',
+    NEXT_PUBLIC_SUSCRIPCION: SIGNUP_LIVE || process.env.VERCEL_ENV !== 'production' ? '1' : '',
+  },
   images: { unoptimized: true },
   ...(onVercel && {
     async rewrites() {
