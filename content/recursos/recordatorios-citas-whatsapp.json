@@ -1,0 +1,68 @@
+{
+ "slug": "recordatorios-citas-whatsapp",
+ "label": "WhatsApp en recepción",
+ "title": "Recordatorios de citas por WhatsApp: cuándo enviarlos y cómo automatizarlos",
+ "seoTitle": "Recordatorios de citas por WhatsApp para consultorios | Kensa",
+ "lead": "Un buen recordatorio llega con tiempo para mover la cita y pide una respuesta. Aquí tienes cuándo enviarlo, cinco textos para copiar y qué necesitas para que salga solo.",
+ "description": "Recordatorios de citas médicas por WhatsApp: cuándo enviarlos, cinco textos para copiar, qué hacer si no contestan y cómo automatizarlos con tu número.",
+ "dates": [
+  {
+   "iso": "2026-12-30",
+   "text": "Publicado el 30 de diciembre de 2026"
+  }
+ ],
+ "metaText": [
+  "Guía práctica"
+ ],
+ "toc": [
+  [
+   "#cuando",
+   "Cuándo enviar el recordatorio"
+  ],
+  [
+   "#textos",
+   "Cinco textos para copiar"
+  ],
+  [
+   "#respuestas",
+   "Qué hacer con cada respuesta"
+  ],
+  [
+   "#automatizar",
+   "Tres formas de enviarlos"
+  ],
+  [
+   "#reglas",
+   "Reglas y costos de Meta"
+  ],
+  [
+   "#funcionan",
+   "¿Sirven para bajar las inasistencias?"
+  ],
+  [
+   "#kensa",
+   "Cómo se hace en Kensa"
+  ]
+ ],
+ "actions": "<div class=\"resource-hero-actions\"><a class=\"button\" href=\"#mensaje-1\">Copiar un mensaje ↓</a><span>Gratis · Sin registro</span></div>",
+ "body": "<section class=\"resource-summary\"><h2 id=\"summary-title\">Respuesta corta</h2><p>Envía el recordatorio uno o dos días antes, en horario de atención, y pide que respondan CONFIRMO o CAMBIAR. Si envías pocos, bastan los textos de esta guía. Si son muchos, conecta tu número a un software que los mande solo.</p><a href=\"#textos\">Ver los textos ↓</a></section>\n<h2 id=\"cuando\">Cuándo enviar el recordatorio</h2>\n<p>El momento depende de cuánto tarda tu recepción en volver a llenar un horario. Usa esta tabla como punto de partida y ajústala a tu consulta:</p>\n<div class=\"launch-table\" role=\"region\" aria-label=\"Cuándo enviar recordatorios según el tipo de cita\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Tipo de cita</th><th scope=\"col\">Primer recordatorio</th><th scope=\"col\">Segundo aviso</th></tr></thead><tbody><tr><td>Consulta de seguimiento</td><td>La víspera, por la mañana</td><td>No suele hacer falta</td></tr><tr><td>Primera vez</td><td>48 horas antes, con dirección y qué llevar</td><td>La víspera, si no contestó</td></tr><tr><td>Procedimiento o cita larga</td><td>3 a 5 días antes</td><td>48 horas antes, con las indicaciones administrativas</td></tr><tr><td>Cita agendada con más de tres semanas</td><td>Una semana antes</td><td>La víspera</td></tr></tbody></table></div>\n<p>Un aviso una hora antes ayuda a quien va en camino, pero ya no te deja ofrecer el lugar a otra persona. Tampoco escribas de noche ni en domingo.</p>\n<h2 id=\"textos\">Cinco textos para copiar</h2>\n<section class=\"message-example\"><h3>La víspera</h3><blockquote id=\"mensaje-1\">Hola, [nombre]. Te recordamos tu cita en [clínica] mañana, [día y fecha], a las [hora]. Responde CONFIRMO si vienes o CAMBIAR si necesitas otro horario.</blockquote><p>Pide una sola palabra. Así recepción sabe qué hacer sin interpretar el mensaje.</p></section>\n<section class=\"message-example\"><h3>Primera visita</h3><blockquote id=\"mensaje-2\">Hola, [nombre]. Tu primera cita en [clínica] es el [fecha] a las [hora], en [dirección]. Llega 10 minutos antes y trae una identificación. ¿Confirmas? Responde CONFIRMO o CAMBIAR.</blockquote><p>Quien viene por primera vez no conoce el lugar. La dirección evita llamadas de último momento.</p></section>\n<section class=\"message-example\"><h3>Con formatos pendientes</h3><blockquote id=\"mensaje-3\">Hola, [nombre]. Te esperamos el [fecha] a las [hora]. Para no llenar papeles en la sala, completa tus datos aquí: [enlace]. Si tienes dudas, escríbenos.</blockquote><p>Manda un enlace personal. No pidas datos de salud dentro del chat.</p></section>\n<section class=\"message-example\"><h3>Sin respuesta</h3><blockquote id=\"mensaje-4\">Hola, [nombre]. Aún no tenemos tu confirmación para la cita del [fecha] a las [hora]. ¿La conservamos? Responde CONFIRMO o CAMBIAR.</blockquote><p>Envíalo una sola vez. Si tampoco contesta, llama.</p></section>\n<section class=\"message-example\"><h3>El mismo día</h3><blockquote id=\"mensaje-5\">Hola, [nombre]. Hoy te esperamos en [clínica] a las [hora]. Si se te complicó llegar, avísanos por aquí.</blockquote><p>Úsalo solo con quien ya confirmó o en citas de la tarde.</p></section>\n<p>No escribas el motivo de la consulta, el diagnóstico ni el nombre de un tratamiento. Otra persona puede ver la pantalla. Si buscas textos para confirmar, reagendar o cancelar, están en <a href=\"/recursos/mensajes-confirmar-citas-whatsapp/\">ocho mensajes para confirmar citas</a>.</p>\n<h2 id=\"respuestas\">Qué hacer con cada respuesta</h2>\n<p>El recordatorio no sirve de mucho si nadie revisa lo que contestan. Acuerda esto con tu equipo:</p>\n<div class=\"launch-table\" role=\"region\" aria-label=\"Qué hacer con cada respuesta al recordatorio\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">El paciente</th><th scope=\"col\">Tu equipo</th></tr></thead><tbody><tr><td>Responde CONFIRMO</td><td>Marca la cita como confirmada en la agenda</td></tr><tr><td>Responde CAMBIAR</td><td>Ofrece dos horarios y conserva la cita original hasta acordar la nueva</td></tr><tr><td>Cancela</td><td>Registra la cancelación y ofrece el lugar a tu <a href=\"/recursos/lista-espera-citas-medicas/\">lista de espera</a></td></tr><tr><td>Pregunta algo médico</td><td>Pasa el mensaje al doctor; recepción no da indicaciones clínicas</td></tr><tr><td>No contesta</td><td>Envía un segundo aviso o llama. La cita sigue sin confirmar</td></tr><tr><td>Pide no recibir mensajes</td><td>Regístralo y deja de escribirle por WhatsApp</td></tr></tbody></table></div>\n<h2 id=\"automatizar\">Tres formas de enviarlos</h2>\n<div class=\"launch-table\" role=\"region\" aria-label=\"Comparación de formas de enviar recordatorios\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Forma</th><th scope=\"col\">Cuándo conviene</th><th scope=\"col\">Límite</th></tr></thead><tbody><tr><td>A mano, copiando el texto</td><td>Pocas citas al día</td><td>Depende de que alguien se acuerde</td></tr><tr><td>App de WhatsApp Business, con respuestas rápidas</td><td>Una persona atiende el chat</td><td>Guarda los textos, pero no lee tu agenda ni los programa por cita</td></tr><tr><td>Software conectado a tu número</td><td>Muchas citas o varios doctores</td><td>Tiene costo mensual y Meta cobra mensajes aparte</td></tr></tbody></table></div>\n<p>Antes de contratar un software, pregunta esto:</p>\n<div class=\"article-checklist\"><div><span>✓</span><p>¿Los recordatorios salen de mi número o de uno ajeno?</p></div><div><span>✓</span><p>¿Puedo elegir con cuánta anticipación se envían?</p></div><div><span>✓</span><p>¿La respuesta del paciente llega a una bandeja que mi equipo revisa?</p></div><div><span>✓</span><p>¿Se detiene el recordatorio si la cita se canceló o cambió?</p></div><div><span>✓</span><p>¿Hay un límite de mensajes al mes? ¿Cuánto cuesta el excedente?</p></div></div>\n<h2 id=\"reglas\">Reglas y costos de Meta</h2>\n<ul><li><strong>Permiso.</strong> El paciente debe haber aceptado recibir mensajes de tu clínica. Lo pide la <a href=\"https://business.whatsapp.com/policy\" rel=\"noopener\">política de WhatsApp Business</a>.</li><li><strong>Plantilla aprobada.</strong> Si pasaron más de 24 horas desde el último mensaje del paciente, un software solo puede escribirle con una plantilla que Meta ya revisó.</li><li><strong>Costo por mensaje.</strong> Meta cobra las plantillas entregadas, según su categoría y el país del paciente. Desde el 1 de octubre de 2026 también cobra las de utilidad que se envían dentro de las 24 horas. Consulta la <a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing\" rel=\"noopener\">tabla vigente de Meta</a>.</li><li><strong>Sin promociones.</strong> Un recordatorio con una oferta puede pasar a la categoría de marketing, que se cobra aparte.</li></ul>\n<p>La app de WhatsApp Business en tu celular no cobra por mensaje. Las diferencias están en <a href=\"/recursos/whatsapp-business-api-clinicas/\">WhatsApp Business API para clínicas</a>.</p>\n<h2 id=\"funcionan\">¿Sirven para bajar las inasistencias?</h2>\n<p>Sí, según la evidencia sobre mensajes de texto. Una <a href=\"https://pubmed.ncbi.nlm.nih.gov/24310741/\" rel=\"noopener\">revisión Cochrane de 2013</a> encontró una asistencia de 78.6 % con recordatorio por mensaje y de 67.8 % sin él. El resultado fue parecido al de una llamada. Los estudios usaron mensajes de texto, no WhatsApp, así que mide tu propio cambio.</p>\n<p>Anota durante un mes cuántas personas faltan sin avisar, empieza con los recordatorios y compara. Aquí explicamos <a href=\"/recursos/reducir-inasistencias-citas-medicas/\">cómo medir y reducir las inasistencias</a>.</p>\n<h2 id=\"kensa\">Cómo se hace en Kensa</h2>\n<p>Kensa manda los recordatorios de cita por WhatsApp, desde tu propio número. Cada clínica los ajusta a su forma de trabajar. Si el paciente contesta, el chat llega a <a href=\"/funciones/mensajes/\">Mensajes</a>, donde lo ve todo tu equipo.</p>\n<p>Si pide otro horario, tu equipo confirma el cambio en la <a href=\"/producto/agenda/\">agenda</a>. Si cancela, puedes ofrecer el lugar a la <a href=\"/funciones/lista-de-espera/\">lista de espera</a>. Meta cobra los mensajes de WhatsApp directamente a tu clínica; Kensa no agrega comisión.</p>",
+ "related": "<h2>¿Recepción sigue mandando recordatorios uno por uno?</h2><p>Te mostramos en 15 minutos cómo quedarían los de tu clínica, con datos de ejemplo.</p><a class=\"button\" href=\"/contacto/\">Ver una demo</a> <a class=\"text-link\" href=\"/precios/\">Ver precios de Kensa →</a>",
+ "faqs": [
+  [
+   "¿Con cuánta anticipación se manda un recordatorio de cita?",
+   "Uno o dos días antes. El paciente todavía puede avisar un cambio y tu equipo alcanza a ofrecer el lugar a otra persona. Para procedimientos o citas largas, conviene escribir de 3 a 5 días antes."
+  ],
+  [
+   "¿Cómo mando recordatorios de citas automáticos por WhatsApp?",
+   "Necesitas un software que lea tu agenda y esté conectado a la plataforma de WhatsApp Business. La app gratuita guarda respuestas rápidas, pero no programa un mensaje por cada cita."
+  ],
+  [
+   "¿Cuánto cuesta enviar recordatorios por WhatsApp?",
+   "Desde la app de WhatsApp Business no pagas por mensaje. Con un software, pagas su mensualidad y lo que Meta cobra por cada plantilla entregada, según la categoría y el país del paciente."
+  ],
+  [
+   "¿Necesito permiso del paciente?",
+   "Sí. Pídelo al agendar, guarda cuándo lo aceptó y respeta a quien pida no recibir más mensajes."
+  ]
+ ]
+}
