@@ -75,6 +75,8 @@ function PostCard({ e, big = false }) {
 const DOWNLOADS = [
   ['historia-clinica-formato-nom-004', 'Historia clínica NOM-004', 'Word · PDF'],
   ['consentimiento-informado-formato', 'Consentimiento informado', 'Word · PDF'],
+  ['historia-clinica-dental-formato', 'Historia clínica dental', 'Word · PDF'],
+  ['consentimiento-informado-psicologia', 'Consentimiento para psicología', 'Word · PDF'],
   ['aviso-privacidad-consultorio-medico', 'Aviso de privacidad para consultorio', 'Word · PDF'],
   ['ficha-identificacion-paciente', 'Ficha de identificación del paciente', 'Word · PDF'],
   ['agenda-citas-medicas-excel', 'Agenda de citas médicas', 'Excel'],

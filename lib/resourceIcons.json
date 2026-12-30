@@ -1,6 +1,10 @@
 {
   "fallback": ["M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z", "M14 2v6h6M8 13h8M8 17h6"],
   "articles": {
+    "doctoralia-precios-mexico": ["M12 3v18M16.5 7.5C16 6 14.3 5.2 12 5.2c-2.6 0-4.3 1.2-4.3 3.2 0 4.4 9 2.2 9 6.8 0 2.2-1.9 3.5-4.7 3.5-2.5 0-4.4-1-4.9-2.8"],
+    "aviso-de-funcionamiento-cofepris-consultorio": ["M4 21V8l8-5 8 5v13Z", "M9 13l2 2 4-4M9 21v-3h6v3"],
+    "consentimiento-informado-psicologia": ["M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.3-4A8 8 0 1 1 20 11.5Z", "m9 12 2 2 4-4"],
+    "historia-clinica-dental-formato": ["M8 3c1.6 0 2.4 1 4 1s2.4-1 4-1c2.4 0 4 2 4 5 0 2.6-1 4-1.6 6.5-.6 2.5-.8 6.5-2.4 6.5-1.8 0-1.5-5-4-5s-2.2 5-4 5c-1.6 0-1.8-4-2.4-6.5C5 12 4 10.6 4 8c0-3 1.6-5 4-5Z"],
     "alternativa-a-doctoralia": ["M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12ZM14.5 14.5 20 20", "M7 10h6M10 7v6"],
     "kensa-vs-agendapro": ["M3 5h18v15H3ZM3 10h18M8 3v4M16 3v4", "M7 14h4M7 17h2M15 14l2 2 3-4"],
     "kensa-vs-nimbo": ["M6 3h9l4 4v14H6Z", "M14 3v5h5M9 12h6M9 16h4"],

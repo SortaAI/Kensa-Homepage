@@ -2,6 +2,38 @@
  "entries": [
   {
    "group": "documentos",
+   "slug": "historia-clinica-dental-formato",
+   "title": "Historia clínica dental: formato gratis en Word y PDF",
+   "summary": "Formato de historia clínica dental en Word y PDF, con odontograma, plan de tratamiento y nota de evolución según la NOM-013.",
+   "meta": "Publicado · 30/12/2026",
+   "iso": "2026-12-30"
+  },
+  {
+   "group": "documentos",
+   "slug": "consentimiento-informado-psicologia",
+   "title": "Consentimiento informado en psicología: formato gratis en Word y PDF",
+   "summary": "Consentimiento informado para psicólogos en Word y PDF, con confidencialidad, honorarios y un anexo para menores de edad.",
+   "meta": "Publicado · 30/12/2026",
+   "iso": "2026-12-30"
+  },
+  {
+   "group": "documentos",
+   "slug": "aviso-de-funcionamiento-cofepris-consultorio",
+   "title": "Aviso de funcionamiento COFEPRIS para consultorios: requisitos y pasos",
+   "summary": "Cómo presentar el aviso de funcionamiento en DIGIPRiS y qué requisitos aplican a consultorios médicos, dentales y de psicología.",
+   "meta": "Publicado · 30/12/2026",
+   "iso": "2026-12-30"
+  },
+  {
+   "group": "evaluacion",
+   "slug": "doctoralia-precios-mexico",
+   "title": "Doctoralia precios: cuánto cuestan sus planes en México",
+   "summary": "Cuánto cuestan los planes Starter, Plus, VIP y Practice de Doctoralia, su costo real al año con IVA y cuántas consultas los pagan.",
+   "meta": "Publicado · 30/12/2026",
+   "iso": "2026-12-30"
+  },
+  {
+   "group": "documentos",
    "slug": "nom-004-expediente-clinico",
    "title": "NOM-004-SSA3-2012 explicada: qué debe tener un expediente clínico (guía 2026)",
    "summary": "Qué exige la norma al expediente de un consultorio: identificación, historia clínica, notas de evolución, consentimientos, firmas y 5 años de conservación.",

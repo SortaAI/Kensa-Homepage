@@ -2,8 +2,9 @@
  "slug": "reducir-papeleo-consultorio",
  "label": "Operación de recepción",
  "title": "Cómo reducir el papeleo repetido en la recepción de un consultorio",
+ "seoTitle": "Cómo reducir el papeleo en la recepción de un consultorio | Kensa",
  "lead": "El problema no siempre es que exista papel. Es que el mismo nombre, teléfono y fecha vuelvan a escribirse en hojas distintas durante la misma visita.",
- "description": "Detecta dónde se repiten los datos del paciente y reduce el papeleo de recepción. Guía para consultorios en México que quieren mejorar sin cambiar todo su sistema.",
+ "description": "Detecta dónde se repiten los datos del paciente y reduce el papeleo de recepción. Guía para consultorios en México que no quieren cambiar todo su sistema.",
  "dates": [
   {
    "iso": "2026-10-06",

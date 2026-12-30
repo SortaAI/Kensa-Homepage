@@ -1,19 +1,19 @@
 {
   "/": {
     "title": "Software para clínicas: agenda, expediente y WhatsApp | Kensa",
-    "description": "Kensa conecta las solicitudes de tus pacientes, la agenda, la lista de espera, los formatos y los expedientes firmados de tu clínica en México. Tu equipo confirma cada cita. Prueba gratis.",
+    "description": "Kensa conecta solicitudes, agenda, lista de espera, formatos y expedientes firmados de tu clínica en México. Tu equipo confirma cada cita. Prueba gratis.",
     "og": "Del primer mensaje al expediente firmado",
     "priority": 1
   },
   "/funciones/": {
     "title": "Funciones de software médico para clínicas en México | Kensa",
-    "description": "Asistente de WhatsApp, agenda médica, lista de espera, formatos digitales, firma y expedientes sellados: todo lo que hace Kensa por la recepción de tu clínica, en seis pasos.",
+    "description": "Agenda médica, asistente de WhatsApp, lista de espera, formatos digitales, firma y expedientes sellados: lo que hace Kensa por tu recepción, en seis pasos.",
     "og": "Seis pasos. Una sola herramienta",
     "priority": 0.9
   },
   "/contigo/": {
     "title": "Página para agendar citas en línea y reseñas en Google | Kensa",
-    "description": "Kensa Contigo le da a tu clínica su propia página conectada a tu agenda: el paciente ve tus horarios libres y pide su cita, y después de la visita recibe tu enlace de reseña en Google por WhatsApp.",
+    "description": "Kensa Contigo le da a tu clínica una página conectada a tu agenda. El paciente ve horarios libres, pide su cita y después recibe tu enlace de reseña.",
     "og": "Tu página para que te encuentren y agenden",
     "priority": 0.9
   },
@@ -36,9 +36,9 @@
     "priority": 0.8
   },
   "/producto/expedientes/": {
-    "title": "Expediente clínico firmado y sellado | Kensa Expedientes",
-    "description": "Expedientes firmados con cédula verificada, bloqueados y sellados con huella SHA-256, con historial de accesos y paquete de evidencia.",
-    "og": "Firmados, protegidos y comprobables",
+    "title": "Expediente clínico electrónico firmado y sellado | Kensa",
+    "description": "Expediente clínico electrónico para consultorios: firma con cédula verificada, bloqueo contra cambios, historial de accesos y exportación en PDF.",
+    "og": "Expediente clínico electrónico firmado y protegido",
     "priority": 0.8
   },
   "/soluciones/recepcion-saturada-whatsapp/": {
@@ -67,19 +67,19 @@
   },
   "/como-funciona/": {
     "title": "Cómo digitalizar la recepción de tu clínica, paso a paso | Kensa",
-    "description": "Así trabaja una clínica con Kensa: la paciente reagenda por WhatsApp, recepción confirma, llena sus formatos en el celular y el doctor firma un expediente sellado.",
+    "description": "Así trabaja una clínica con Kensa: la paciente reagenda por WhatsApp, recepción confirma, llena sus formatos en el celular y el doctor firma y sella.",
     "og": "Tu recepción hace 5 trabajos a la vez",
     "priority": 0.8
   },
   "/precios/": {
     "title": "Precios de Kensa: $999 fundador / $1,499 estándar + IVA",
-    "description": "Kensa por consultorio al mes: $999 MXN + IVA para las primeras 10 ubicaciones fundadoras o $1,499 estándar. Piloto de 45 días o prueba de 14. Meta cobra WhatsApp aparte.",
+    "description": "Kensa cuesta $1,499 MXN + IVA al mes por consultorio, o $999 para las primeras 10 ubicaciones. Prueba de 14 días o piloto de 45. Meta cobra WhatsApp aparte.",
     "og": "Todo Kensa. $999 fundador · $1,499 estándar + IVA",
     "priority": 0.9
   },
   "/seguridad/": {
     "title": "Seguridad y privacidad de los datos de tus pacientes | Kensa",
-    "description": "Datos separados por clínica, enlaces que vencen, WhatsApp cifrado, respaldos y aviso de privacidad con consentimiento registrado. Tu clínica sigue siendo responsable de sus datos.",
+    "description": "Datos separados por clínica, enlaces que vencen, WhatsApp cifrado, respaldos y aviso de privacidad con consentimiento registrado. Conoce qué hace cada parte.",
     "og": "Los datos de tus pacientes, con el cuidado que requieren",
     "priority": 0.7
   },
@@ -97,19 +97,19 @@
   },
   "/funciones/asistente-de-whatsapp/": {
     "title": "Asistente de WhatsApp para consultorios y clínicas | Kensa",
-    "description": "Un menú automático de WhatsApp para que tus pacientes agenden, reagenden o pidan hablar con el doctor de día y de noche, y que pasa el chat a tu equipo cuando hace falta.",
+    "description": "Un menú automático de WhatsApp para que tus pacientes agenden, reagenden o pidan hablar con una persona, de día y de noche. Tu equipo recibe el chat.",
     "og": "Tu clínica contesta por WhatsApp, de día y de noche",
     "priority": 0.8
   },
   "/funciones/mensajes/": {
     "title": "Bandeja de WhatsApp compartida para la recepción médica | Kensa",
-    "description": "Los chats de WhatsApp que necesitan a una persona llegan a una sola bandeja que todo tu equipo ve, con el motivo de cada chat y aviso cuando se cierra la ventana de 24 horas.",
+    "description": "Los chats de WhatsApp que necesitan a una persona llegan a una bandeja que todo tu equipo ve, con su motivo y aviso cuando cierra la ventana de 24 horas.",
     "og": "Cada chat que necesita a una persona, en una sola bandeja",
     "priority": 0.7
   },
   "/funciones/agenda/": {
     "title": "Software de agenda médica en línea con WhatsApp | Kensa",
-    "description": "Software de agenda médica para consultorios en México: evita empalmes, respeta tus días cerrados y avisa al paciente por WhatsApp al confirmar. Vista de día, semana y mes.",
+    "description": "Software de agenda médica para consultorios en México: evita empalmes, respeta tus días cerrados y avisa al paciente al confirmar. Por día, semana y mes.",
     "og": "Agenda médica con avisos por WhatsApp",
     "priority": 0.8
   },
@@ -127,7 +127,7 @@
   },
   "/funciones/biblioteca-de-documentos/": {
     "title": "Formatos médicos digitales basados en la NOM-004 | Kensa",
-    "description": "Ficha de identificación, antecedentes, historia clínica, nota de evolución, consentimiento y aviso de privacidad: una biblioteca de formatos médicos lista para usar.",
+    "description": "Ficha de identificación, antecedentes, historia clínica, nota de evolución, consentimiento y aviso de privacidad: formatos médicos listos para usar.",
     "og": "Formatos médicos listos para usar",
     "priority": 0.8
   },
@@ -205,43 +205,43 @@
   },
   "/para/consultorios-medicos/": {
     "title": "Software para consultorio médico con WhatsApp | Kensa",
-    "description": "Software para consultorio médico: agenda para varios médicos, citas por WhatsApp confirmadas por tu equipo y formatos que el paciente llena en su celular. Pide una demo.",
+    "description": "Software para consultorio médico: agenda para varios médicos, citas confirmadas por tu equipo y formatos que el paciente llena en su celular. Pide una demo.",
     "og": "Software para consultorio médico",
     "priority": 0.8
   },
   "/para/clinicas-dentales/": {
     "title": "Software para consultorio dental con WhatsApp | Kensa",
-    "description": "Software para consultorio dental: agenda de sillones, historia clínica odontológica que el paciente llena en su celular y lista de espera para cancelaciones. Pide una demo.",
+    "description": "Software para consultorio dental: agenda de sillones, historia clínica que el paciente llena en su celular y lista de espera para cancelaciones. Pide una demo.",
     "og": "Software para consultorio dental y clínicas dentales",
     "priority": 0.8
   },
   "/para/psicologos/": {
     "title": "Software para psicólogos: agenda y consentimientos | Kensa",
-    "description": "Agenda de sesiones, cuestionarios de primera vez y consentimientos firmados para tu consultorio de psicología, con solicitudes por WhatsApp que tu equipo confirma. Solicita una demo.",
+    "description": "Agenda de sesiones, cuestionarios de primera vez y consentimientos firmados para tu consultorio de psicología. Tu equipo confirma cada cita. Pide una demo.",
     "og": "Agenda y formatos para tu consultorio de psicología",
     "priority": 0.8
   },
   "/para/pediatras/": {
     "title": "Software para pediatras: agenda y ficha del paciente | Kensa",
-    "description": "Agenda de controles, ficha del niño y consentimientos del tutor llenados antes de la consulta pediátrica, con solicitudes de las familias por WhatsApp. Solicita una demo.",
+    "description": "Agenda de controles, ficha del niño y consentimientos del tutor llenados antes de la consulta pediátrica. Tu equipo confirma cada cita. Solicita una demo.",
     "og": "Recepción para pediatras, pensada para mamás y papás",
     "priority": 0.8
   },
   "/para/ginecologos/": {
     "title": "Software para ginecología y obstetricia | Kensa",
-    "description": "Software para ginecólogos: agenda de citas y controles prenatales, historia clínica gineco-obstétrica en el celular y consentimientos firmados. Solicita una demo.",
+    "description": "Software para ginecólogos: agenda de citas y controles prenatales, historia clínica gineco-obstétrica en el celular y consentimientos firmados. Pide una demo.",
     "og": "Software para ginecología y obstetricia",
     "priority": 0.8
   },
   "/para/dermatologos/": {
     "title": "Software para dermatólogos: citas y consentimientos | Kensa",
-    "description": "Consentimientos por procedimiento, agenda con lista de espera y solicitudes por WhatsApp en tu consultorio de dermatología. Tu equipo confirma cada cita. Solicita una demo.",
+    "description": "Consentimientos por procedimiento, agenda con lista de espera y solicitudes por WhatsApp para tu consultorio de dermatología. Solicita una demo.",
     "og": "Recepción para dermatología, de la consulta al procedimiento",
     "priority": 0.8
   },
   "/para/fisioterapeutas/": {
     "title": "Software para fisioterapeutas: agenda y valoraciones | Kensa",
-    "description": "Agenda de sesiones, lista de espera para los huecos y valoración inicial antes de la primera cita en tu consultorio o clínica de rehabilitación. Solicita una demo de Kensa.",
+    "description": "Agenda de sesiones, lista de espera para los huecos y valoración inicial antes de la primera cita en tu clínica de fisioterapia. Solicita una demo.",
     "og": "Agenda y formatos para fisioterapia",
     "priority": 0.8
   },
@@ -253,7 +253,7 @@
   },
   "/para/clinicas-esteticas/": {
     "title": "Software para clínicas estéticas y consentimientos | Kensa",
-    "description": "Cuestionarios previos, consentimientos por tratamiento firmados y sellados, y agenda para tu clínica de medicina estética. Tu equipo confirma cada cita. Solicita una demo.",
+    "description": "Cuestionarios previos, consentimientos por tratamiento firmados y sellados, y agenda para tu clínica de medicina estética. Solicita una demo.",
     "og": "Agenda y consentimientos para tu clínica estética",
     "priority": 0.8
   }
