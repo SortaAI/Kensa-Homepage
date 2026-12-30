@@ -41,10 +41,6 @@ const CSS = `
 .mp-chip b{margin-left:6px;border-radius:999px;padding:1px 7px;font-size:11px;font-weight:600;color:#FFFFFF;background:#9E4A29}
 .t-blue i{background:#E3EEF4;color:#18648A}.t-coral i{background:#FBEDE6;color:#9E4A29}.t-green i{background:#E6F2EC;color:#1F6B45}
 @keyframes mp-arrive{from{opacity:0;transform:translateY(12px) scale(.97)}}
-.mp-slot{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;min-height:100%;border:1.5px dashed #C9B8AE;border-radius:20px;background:rgba(255,255,255,.6);padding:24px;text-align:center;color:#33495A;font-size:13px;line-height:1.5}
-.mp-slot strong{font-size:12px;font-weight:600;color:#7A4D00}
-.mp-slot span{max-width:46ch}
-.mp-stage .mp-slot{aspect-ratio:16/9;border:1px solid #EADFD8;border-radius:32px;background:linear-gradient(160deg,#FFFFFF 0%,#F1E7E1 100%);box-shadow:0 30px 80px rgba(14,42,59,.08)}
 .mp-trust{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 0;margin:28px auto 0;padding:0;list-style:none;font-size:14px;color:#4B5D69}
 .mp-trust li{display:flex;align-items:center}
 .mp-trust li+li::before{content:"/";margin:0 14px;color:#C9B8AE}
@@ -81,8 +77,6 @@ const CSS = `
 .mp-vig .mp-card i{flex:0 0 34px;height:34px;border-radius:10px;display:grid;place-items:center;font-style:normal}
 .mp-vig .mp-card .mp-tag{margin-left:auto;flex:0 0 auto;font-size:12px;font-weight:500;padding:3px 9px;border-radius:999px}
 .tag-coral{background:#FBEDE6;color:#9E4A29}.tag-green{background:#E6F2EC;color:#1F6B45}.tag-blue{background:#E3EEF4;color:#18648A}
-.mp-shot{margin:6px 0 0;font-size:12px;color:#4B5D69}
-.mp-shot b{font-weight:600;color:#7A4D00}
 .mp-flow{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:16px;counter-reset:mp}
 @media (min-width:900px){.mp-flow{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}}
 .mp-flow li{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);grid-template-rows:auto 1fr;gap:4px 16px;align-items:start;background:#FFFFFF;border:1px solid #E8DFDA;border-radius:22px;padding:24px}
@@ -135,7 +129,7 @@ const CSS = `
 .mp-related svg{color:#18648A}
 @media (max-width:1100px){.mp-chip.c-far{display:none}}
 @media (max-width:1180px){.mp-chip.c-0{left:-12px!important}}
-@media (max-width:760px){.mp-chip{position:static;margin:10px auto 0;width:max-content;max-width:100%;white-space:normal}.mp-stage{display:flex;flex-direction:column}.mp-chip{box-shadow:none}.mp-stage .mp-slot{order:-1}.mp-chip.c-far{display:flex}.mp-lead{font-size:16px}.mp-trust{flex-direction:column;align-items:center}.mp-trust li+li::before{display:none}.mp-vig .mp-card:nth-child(n){margin-left:0}}
+@media (max-width:760px){.mp-chip{position:static;margin:10px auto 0;width:max-content;max-width:100%;white-space:normal}.mp-stage{display:flex;flex-direction:column}.mp-chip{box-shadow:none}.mp-chip.c-far{display:flex}.mp-lead{font-size:16px}.mp-trust{flex-direction:column;align-items:center}.mp-trust li+li::before{display:none}.mp-vig .mp-card:nth-child(n){margin-left:0}}
 @media (prefers-reduced-motion:reduce){.mp-chip{animation:none}.mp-btn:hover{transform:none}}
 `;
 
@@ -184,17 +178,6 @@ function Chip({ c, i }) {
   );
 }
 
-function Slot({ shot }) {
-  return (
-    <div className="mp-slot" role="img" aria-label={`Imagen pendiente: ${shot.what}`} data-shot-frame={shot.frame} data-shot-mockup={shot.mockup}>
-      <strong>Imagen pendiente</strong>
-      <span>{shot.what}</span>
-      <span>Tablero: {shot.frame} · shots.so: {shot.mockup}</span>
-    </div>
-  );
-}
-
-
 function Phone({ img, className = '' }) {
   return (
     <div className={`mp-phone${img.framed ? ' is-framed' : ''} ${className}`}>
@@ -204,7 +187,6 @@ function Phone({ img, className = '' }) {
 }
 
 function Hero({ hero }) {
-  if (!hero.img) return <Slot shot={hero} />;
   const i = hero.img;
   return (
     <div className="mp-media">
@@ -247,7 +229,6 @@ function Vignette({ f }) {
           </div>
         ))}
       </div>
-      <p className="mp-shot"><b>Captura:</b> {f.shot}</p>
     </div>
   );
 }

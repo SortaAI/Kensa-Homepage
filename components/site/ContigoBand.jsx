@@ -22,8 +22,6 @@ const CSS = `
 .kn-cb__btn{display:inline-block;background:#18648A;color:#FFFFFF;text-decoration:none;font-size:15px;font-weight:500;padding:12px 20px;border-radius:999px}
 .kn-cb__btn:hover{background:#114E6C;color:#FFFFFF}
 .kn-cb a.kn-cb__link{color:#0E2A3B;font-size:15px;text-underline-offset:3px}
-.kn-cb .kn-slot{background:none;border-radius:0;border-width:0 0 0 1.5px;border-color:rgba(220,230,236,.45);color:#DCE6EC}
-.kn-cb .kn-slot b{color:#F2C4AE}.kn-cb .kn-slot dt{color:#F2C4AE}.kn-cb .kn-slot dd{color:#FFFFFF}
 `;
 
 // The same request on both sides: the patient asks for it on a phone, the team confirms it in Kensa.
