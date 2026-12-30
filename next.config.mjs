@@ -21,8 +21,9 @@ const SIGNUP_LIVE = false;
 const nextConfig = {
   ...(onVercel ? {} : { output: 'export' }),
   trailingSlash: true,
-  // Server routes (route.vercel.js) exist only on Vercel; a static export can't include them.
-  pageExtensions: onVercel ? ['vercel.js', 'jsx', 'js'] : ['jsx', 'js'],
+  // Server routes (route.mjs) exist only on Vercel; a static export can't include them. Keep that
+  // exact name: with one like route.vercel.js, Next skips a file that the deployment needs.
+  pageExtensions: onVercel ? ['mjs', 'jsx', 'js'] : ['jsx', 'js'],
   // Places for videos that aren't recorded yet show everywhere except the live site.
   env: {
     NEXT_PUBLIC_PENDING_VIDEOS: process.env.VERCEL_ENV === 'production' ? '' : '1',

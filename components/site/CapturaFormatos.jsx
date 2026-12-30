@@ -1,6 +1,6 @@
 'use client';
 // Optional email signup below the download box of the template guides. The downloads never
-// depend on it. Saved by app/api/suscribir/route.vercel.js; which guides show it: lib/suscripcion.js.
+// depend on it. Saved by app/api/suscribir/route.mjs; which guides show it: lib/suscripcion.js.
 import React from 'react';
 import { trackEvent } from '@/lib/analytics';
 import { whatsapp } from '@/lib/contact';
