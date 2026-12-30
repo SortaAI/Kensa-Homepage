@@ -496,7 +496,7 @@ export default class CostaFunciones extends Logic {
               ))}
             </ul>
           </section>
-          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '88px' }}>
+          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <div style={{ display: 'flex', gap: '56px', alignItems: 'flex-start' }}>
               {' '}
@@ -713,7 +713,7 @@ export default class CostaFunciones extends Logic {
           {(v.rest || []).map((s, $index) => (
             <React.Fragment key={$index}>
               {' '}
-              <section id={s?.id} data-rv={'1'} className={'wrap'} style={{ paddingTop: '104px' }}>
+              <section id={s?.id} data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
                 {' '}
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '32px 56px', alignItems: 'center' }}>
                   {' '}
@@ -728,7 +728,7 @@ export default class CostaFunciones extends Logic {
                         fontWeight: '600',
                       }}
                     >
-                      <span style={{ color: '#18648A', marginRight: '10px' }}>{s?.n}</span>
+                      {s?.n ? <span style={{ color: '#18648A', marginRight: '10px' }}>{s.n}</span> : null}
                       {s?.name}
                     </h2>{' '}
                     <p style={{ margin: '10px 0 0', fontSize: '16px', color: '#4B5D69' }}>{s?.line}</p>{' '}
@@ -924,7 +924,8 @@ export default class CostaFunciones extends Logic {
             data-rv={'1'}
             className={'wrap'}
             style={{
-              paddingTop: '128px',
+              paddingTop: '120px',
+              paddingBottom: '72px',
               display: 'flex',
               flexDirection: 'column',
               alignItems: 'center',

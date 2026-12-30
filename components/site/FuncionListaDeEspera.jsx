@@ -180,7 +180,7 @@ export default class FuncionListaDeEspera extends Logic {
               </div>{' '}
             </section>{' '}
           </div>{' '}
-          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '112px' }}>
+          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <h2
               style={{ margin: '0', fontSize: 'clamp(28px,3.4vw,42px)', letterSpacing: '-0.03em', fontWeight: '600' }}
@@ -195,7 +195,7 @@ export default class FuncionListaDeEspera extends Logic {
                 padding: '0',
                 display: 'grid',
                 gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
-                gap: '0 24px',
+                gap: '28px 24px',
               }}
             >
               {' '}
@@ -262,7 +262,7 @@ export default class FuncionListaDeEspera extends Logic {
             </ol>{' '}
             <DemoVideo id={'agenda'} style={{ marginTop: '48px' }} />
           </section>{' '}
-          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '112px' }}>
+          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '40px 64px', alignItems: 'center' }}>
               {' '}
@@ -345,7 +345,7 @@ export default class FuncionListaDeEspera extends Logic {
               </div>{' '}
             </div>{' '}
           </section>{' '}
-          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '112px' }}>
+          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <div style={{ display: 'flex', flexWrap: 'wrap-reverse', gap: '40px 64px', alignItems: 'center' }}>
               {' '}
@@ -472,7 +472,7 @@ export default class FuncionListaDeEspera extends Logic {
               </div>{' '}
             </div>{' '}
           </section>{' '}
-          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '112px' }}>
+          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '40px 64px' }}>
               {' '}
@@ -529,7 +529,7 @@ export default class FuncionListaDeEspera extends Logic {
               </div>{' '}
             </div>{' '}
           </section>{' '}
-          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '96px' }}>
+          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <div style={{ maxWidth: '820px' }}>
               {' '}
@@ -580,7 +580,7 @@ export default class FuncionListaDeEspera extends Logic {
           </section>{' '}
           <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '72px' }}>
             <div style={{ maxWidth: '760px' }}>
-              <h2 style={{ margin: '0 0 6px', fontSize: '18px', fontWeight: '600' }}>{'Guías relacionadas'}</h2>
+              <h2 style={{ margin: '0 0 16px', fontSize: '18px', fontWeight: '600' }}>{'Guías relacionadas'}</h2>
               <ul style={{ margin: '0', padding: '0', listStyle: 'none' }}>
                 {[
                   ['Lista de espera en clínicas: cómo llenar cancelaciones de último minuto', 'lista-espera-citas-medicas'],
@@ -621,7 +621,8 @@ export default class FuncionListaDeEspera extends Logic {
             data-rv={'1'}
             className={'wrap'}
             style={{
-              paddingTop: '112px',
+              paddingTop: '120px',
+              paddingBottom: '72px',
               display: 'flex',
               flexWrap: 'wrap',
               alignItems: 'center',

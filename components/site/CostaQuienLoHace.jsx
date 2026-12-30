@@ -134,7 +134,7 @@ export default class CostaQuienLoHace extends Logic {
               </figure>{' '}
             </div>{' '}
           </section>{' '}
-          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '112px' }}>
+          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '32px 72px' }}>
               {' '}
@@ -177,7 +177,7 @@ export default class CostaQuienLoHace extends Logic {
               </div>{' '}
             </div>{' '}
           </section>{' '}
-          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '112px' }}>
+          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <h2
               style={{
@@ -270,7 +270,7 @@ export default class CostaQuienLoHace extends Logic {
               </div>{' '}
             </div>{' '}
           </section>{' '}
-          <div data-rv={'1'} className={'wrap'} style={{ paddingTop: '112px' }}>
+          <div data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <section
               style={{
@@ -334,7 +334,8 @@ export default class CostaQuienLoHace extends Logic {
             data-rv={'1'}
             className={'wrap'}
             style={{
-              paddingTop: '112px',
+              paddingTop: '120px',
+              paddingBottom: '72px',
               display: 'flex',
               flexDirection: 'column',
               alignItems: 'center',

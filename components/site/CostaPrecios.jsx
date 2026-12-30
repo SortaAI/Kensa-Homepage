@@ -191,12 +191,12 @@ export default class CostaPrecios extends Logic {
             </div>
             <p style={{ maxWidth: '760px', margin: '24px auto 0', textAlign: 'center', fontSize: '15px', lineHeight: 1.6, color: '#4B5D69' }}>Cada consultorio o sucursal es una ubicación física. Dos sucursales en Estándar pagan $2,998 MXN al mes + IVA. Todo el equipo de cada ubicación está incluido.</p>
           </section>
-          <p id="cargos-whatsapp" className="wrap" style={{ maxWidth: '760px', margin: '10px auto 0', textAlign: 'center', fontSize: '13px', lineHeight: 1.5, color: '#5F707B' }}>
+          <p id="cargos-whatsapp" className="wrap" style={{ maxWidth: '760px', margin: '16px auto 0', textAlign: 'center', fontSize: '13px', lineHeight: 1.5, color: '#5F707B' }}>
             <span aria-hidden="true" style={{ marginRight: '6px' }}>ⓘ</span>
             Los mensajes de WhatsApp los cobra Meta aparte, directo a tu clínica: unos $175–$550 MXN al mes con 350 visitas. Kensa no cobra comisión.{' '}
             <a href="#preguntas" style={{ color: '#18648A', textUnderlineOffset: '3px' }}>Más detalles</a>
           </p>
-          <div id="calculadora" className={'wrap'} style={{ paddingTop: '48px', scrollMarginTop: '24px' }}>
+          <div id="calculadora" className={'wrap'} style={{ paddingTop: '120px', scrollMarginTop: '24px' }}>
             {' '}
             <section
               style={{
@@ -384,7 +384,7 @@ export default class CostaPrecios extends Logic {
               </div>{' '}
             </section>{' '}
           </div>{' '}
-          <section className="wrap pr-inc" aria-labelledby="incluye-kensa" data-rv="1" style={{ paddingTop: '96px' }}>
+          <section className="wrap pr-inc" aria-labelledby="incluye-kensa" data-rv="1" style={{ paddingTop: '120px' }}>
             <div className="pr-inc-head">
               <h2 id="incluye-kensa">Los cinco módulos, <span>en cualquier plan</span><em>.</em></h2>
               <p>No hay paquetes ni funciones que se cobren aparte. Cada consultorio o sucursal tiene Kensa completo.</p>
@@ -406,7 +406,7 @@ export default class CostaPrecios extends Logic {
               </li>
             </ul>
           </section>
-          <section id="preguntas" data-rv={'1'} className={'wrap'} style={{ paddingTop: '96px' }}>
+          <section id="preguntas" data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <div style={{ maxWidth: '820px', margin: '0 auto' }}>
               {' '}
@@ -466,7 +466,7 @@ export default class CostaPrecios extends Logic {
               </div>{' '}
             </div>{' '}
           </section>{' '}
-          <div id={'demo'} data-rv={'1'} className={'wrap'} style={{ paddingTop: '96px' }}>
+          <div id={'demo'} data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <section
               style={{

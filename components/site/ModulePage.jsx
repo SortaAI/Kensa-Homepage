@@ -44,7 +44,7 @@ const CSS = `
 .mp-trust{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 0;margin:28px auto 0;padding:0;list-style:none;font-size:14px;color:#4B5D69}
 .mp-trust li{display:flex;align-items:center}
 .mp-trust li+li::before{content:"/";margin:0 14px;color:#C9B8AE}
-.mp-sec{padding-top:clamp(80px,10vw,128px)}
+.mp-sec{padding-top:120px}
 .mp-h2{margin:0;font-size:clamp(30px,3.8vw,46px);line-height:1.08;letter-spacing:-.03em;font-weight:600}
 .mp-h2 span{color:#18648A}
 .mp-h2 em{font-style:normal;color:#E0987A}
@@ -61,7 +61,7 @@ const CSS = `
 .mp-ba__before li::before{content:"";flex:0 0 8px;height:8px;margin-top:9px;border-radius:50%;background:#C9A08C}
 .mp-ba__after li{color:#DCE6EC}
 .mp-ba__after svg{flex:0 0 20px;margin-top:3px;color:#8FD3B0}
-.mp-feats{display:flex;flex-direction:column;gap:clamp(56px,8vw,96px);margin-top:56px}
+.mp-feats{display:flex;flex-direction:column;gap:clamp(80px,8vw,96px);margin-top:56px}
 .mp-feat{display:grid;grid-template-columns:minmax(0,1fr);gap:28px 64px;align-items:center}
 @media (min-width:900px){.mp-feat{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}.mp-feat:nth-child(even)>:first-child{order:2}}
 .mp-feat h3{margin:0;font-size:clamp(24px,2.6vw,32px);line-height:1.15;letter-spacing:-.02em;font-weight:600}
@@ -94,7 +94,7 @@ const CSS = `
 .mp-mods b{display:block;font-size:17px;font-weight:600}
 .mp-mods a>span>span{display:block;margin-top:4px;font-size:15px;line-height:1.55;color:#4B5D69}
 .mp-mods svg{flex:0 0 auto;color:#4B5D69}
-.mp-obj{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:40px}
+.mp-obj{display:grid;grid-template-columns:minmax(0,1fr);gap:36px 32px;margin-top:40px}
 @media (min-width:860px){.mp-obj{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .mp-obj>div{border-top:2px solid #0E2A3B;padding-top:20px}
 .mp-obj h3{margin:0;font-size:19px;line-height:1.35;font-weight:600}
@@ -102,13 +102,13 @@ const CSS = `
 .mp-proof{display:grid;grid-template-columns:minmax(0,1fr);gap:32px 64px;border-radius:32px;background:#0E2A3B;color:#F7F2EF;padding:clamp(32px,5vw,64px)}
 @media (min-width:960px){.mp-proof{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
 .mp-proof .mp-h2{color:#FFFFFF}.mp-proof .mp-h2 em{color:#F2C4AE}
-.mp-proof .mp-sub{color:#DCE6EC}
 .mp-proof ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
 .mp-proof li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:20px 0;border-top:1px solid rgba(220,230,236,.2)}
 .mp-proof li:first-child{border-top:0;padding-top:0}
 .mp-proof li>span{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.08);color:#F2C4AE;font-weight:600}
 .mp-proof h3{margin:0;font-size:18px;font-weight:600;color:#FFFFFF}
 .mp-proof p{margin:6px 0 8px;font-size:15px;line-height:1.6;color:#DCE6EC}
+.mp-proof .mp-sub{margin:16px 0 0;font-size:17px;color:#DCE6EC}
 .mp-proof a{color:#FFFFFF;font-size:15px;font-weight:500;text-underline-offset:3px}
 .mp-faq{display:grid;grid-template-columns:minmax(0,1fr);gap:24px 72px}
 @media (min-width:900px){.mp-faq{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr)}}
@@ -120,7 +120,7 @@ const CSS = `
 .mp-faq details[open] summary::after{content:"−"}
 .mp-faq details p{margin:0;padding:0 0 20px;font-size:15px;line-height:1.65;color:#4B5D69}
 .mp-note{margin:20px 0 0;font-size:14px;line-height:1.6;color:#4B5D69;max-width:32em}
-.mp-end{position:relative;text-align:center;padding:clamp(80px,10vw,128px) 0 clamp(80px,9vw,112px);isolation:isolate;overflow:hidden}
+.mp-end{position:relative;text-align:center;padding:120px 0 72px;isolation:isolate;overflow:hidden}
 .mp-end::before{content:"";position:absolute;left:50%;top:40px;width:1200px;height:1200px;margin-left:-600px;border-radius:50%;border:1px solid rgba(24,100,138,.16);z-index:-1;-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 18%,transparent 34%);mask-image:linear-gradient(to bottom,#000 0,#000 18%,transparent 34%)}
 .mp-end .mp-h2{max-width:760px;margin:0 auto}
 .mp-related{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:36px 0 0;padding:0;list-style:none}
@@ -319,7 +319,7 @@ export default function ModulePage({ m }) {
                 </li>
               ))}
             </ol>
-            {m.video ? <DemoVideo id={m.video} style={{ marginTop: '40px' }} /> : null}
+            {m.video ? <DemoVideo id={m.video} style={{ marginTop: '56px' }} /> : null}
           </section>
 
 
