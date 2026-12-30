@@ -54,7 +54,7 @@ export default function LegalPage({ doc }) {
           </div>
         ) : null}
       </section>
-      <section className="wrap" style={{ paddingBottom: '112px' }}>
+      <section className="wrap" style={{ paddingBottom: '72px' }}>
         <div className="kn-article-grid">
           <aside className="kn-toc" aria-label="Contenido">
             <p>Contenido</p>

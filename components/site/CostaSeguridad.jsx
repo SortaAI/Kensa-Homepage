@@ -161,7 +161,7 @@ export default class CostaSeguridad extends Logic {
               ))}{' '}
             </div>{' '}
           </section>{' '}
-          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '96px' }}>
+          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '32px 72px' }}>
               {' '}
@@ -253,7 +253,7 @@ export default class CostaSeguridad extends Logic {
               </dl>{' '}
             </div>{' '}
           </section>{' '}
-          <div data-rv={'1'} className={'wrap'} style={{ paddingTop: '96px' }}>
+          <div data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <section
               style={{
@@ -343,7 +343,7 @@ export default class CostaSeguridad extends Logic {
               </span>{' '}
             </div>{' '}
           </section>{' '}
-          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '96px' }}>
+          <section data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <h2
               style={{ margin: '0', fontSize: 'clamp(28px,3.4vw,40px)', letterSpacing: '-0.03em', fontWeight: '600' }}
@@ -384,7 +384,7 @@ export default class CostaSeguridad extends Logic {
               </div>{' '}
             </dl>{' '}
           </section>{' '}
-          <div id={'demo'} data-rv={'1'} className={'wrap'} style={{ paddingTop: '96px' }}>
+          <div id={'demo'} data-rv={'1'} className={'wrap'} style={{ paddingTop: '120px' }}>
             {' '}
             <section
               style={{

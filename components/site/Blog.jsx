@@ -154,7 +154,7 @@ export function BlogIndex({ index }) {
 
 function Cierre() {
   return (
-    <section data-rv="1" className="wrap" style={{ paddingTop: '112px', paddingBottom: '112px' }}>
+    <section data-rv="1" className="wrap" style={{ paddingTop: '120px', paddingBottom: '72px' }}>
       <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '24px' }}>
         <h2 style={{ margin: 0, fontSize: 'clamp(28px,3.4vw,42px)', letterSpacing: '-0.03em', fontWeight: 600 }}>
           Lleva la guía a tu recepción<span style={{ color: '#E0987A' }}>.</span>
@@ -321,7 +321,7 @@ export function BlogPost({ post, index }) {
         </div>
       </section>
 
-      <section data-rv="1" className="wrap" style={{ paddingTop: '104px' }}>
+      <section data-rv="1" className="wrap" style={{ paddingTop: '120px' }}>
         <h2 style={{ margin: 0, fontSize: 'clamp(26px,3vw,36px)', letterSpacing: '-0.03em', fontWeight: 600 }}>
           Sigue leyendo<span style={{ color: '#E0987A' }}>.</span>
         </h2>

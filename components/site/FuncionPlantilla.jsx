@@ -669,6 +669,7 @@ class Logic extends DCLogic {
           btnFg: '#18648A',
           badgeBg: '#FFFFFF',
           badgeFg: '#18648A',
+          link: '#FFFFFF',
           dir: 'row-reverse',
         }
       : {
@@ -836,7 +837,7 @@ export default class FuncionPlantilla extends Logic {
                 >
                   {'Agenda una demostración'}
                 </a>{' '}
-                <WaNote k={["biblioteca", "tusformatos", "celular", "autollenado", "envios"].includes(this.props.slug) ? "formatos" : "funciones"} where="funcion" align="left" style={{ margin: 0 }} />
+                <WaNote k={["biblioteca", "tusformatos", "celular", "autollenado", "envios"].includes(this.props.slug) ? "formatos" : "funciones"} where="funcion" align="left" style={{ margin: 0, color: v.t?.sub }} linkColor={v.t?.link} />
               </div>{' '}
               <div
                 style={{
@@ -1575,11 +1576,11 @@ export default class FuncionPlantilla extends Logic {
             </ul>{' '}
           </div>{' '}
           {VIDEO_BY_SLUG[this.props.slug] && showsVideo(VIDEO_BY_SLUG[this.props.slug]) ? (
-            <section style={{ maxWidth: '1200px', margin: '0 auto', padding: '104px clamp(16px,4vw,40px) 0' }}>
+            <section style={{ maxWidth: '1200px', margin: '0 auto', padding: '120px clamp(16px,4vw,40px) 0' }}>
               <DemoVideo id={VIDEO_BY_SLUG[this.props.slug]} />
             </section>
           ) : null}{' '}
-          <section style={{ maxWidth: '1200px', margin: '0 auto', padding: '104px clamp(16px,4vw,40px) 0' }}>
+          <section style={{ maxWidth: '1200px', margin: '0 auto', padding: '120px clamp(16px,4vw,40px) 0' }}>
             {' '}
             <h2
               style={{ margin: '0', fontSize: 'clamp(28px,3.4vw,42px)', letterSpacing: '-0.03em', fontWeight: '600' }}
@@ -1618,7 +1619,7 @@ export default class FuncionPlantilla extends Logic {
               ))}{' '}
             </ol>{' '}
           </section>{' '}
-          <section style={{ maxWidth: '1200px', margin: '0 auto', padding: '104px clamp(16px,4vw,40px) 0' }}>
+          <section style={{ maxWidth: '1200px', margin: '0 auto', padding: '120px clamp(16px,4vw,40px) 0' }}>
             {' '}
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '16px' }}>
               {' '}
@@ -1706,8 +1707,8 @@ export default class FuncionPlantilla extends Logic {
               </>
             ) : null}{' '}
             {v.f?.faqs ? (
-              <section aria-labelledby={'funcion-faq'} style={{ marginTop: '56px', maxWidth: '760px' }}>
-                <h2 id={'funcion-faq'} style={{ margin: '0 0 12px', fontSize: 'clamp(24px,3vw,32px)', lineHeight: '1.2', fontWeight: '600' }}>
+              <section aria-labelledby={'funcion-faq'} style={{ marginTop: '120px', maxWidth: '760px' }}>
+                <h2 id={'funcion-faq'} style={{ margin: '0 0 28px', fontSize: 'clamp(28px,3.4vw,42px)', lineHeight: '1.1', letterSpacing: '-0.03em', fontWeight: '600' }}>
                   {'Preguntas frecuentes'}
                 </h2>
                 {v.f.faqs.map(([q, a], i) => (
@@ -1720,7 +1721,7 @@ export default class FuncionPlantilla extends Logic {
             ) : null}
             <div
               style={{
-                marginTop: '32px',
+                marginTop: v.f?.faqs ? '56px' : '40px',
                 display: 'flex',
                 flexWrap: 'wrap',
                 alignItems: 'center',
@@ -1767,8 +1768,8 @@ export default class FuncionPlantilla extends Logic {
               ))}{' '}
             </div>{' '}
             {(v.f?.guides || []).length ? (
-              <div style={{ marginTop: '40px', maxWidth: '760px' }}>
-                <h2 style={{ margin: '0 0 6px', fontSize: '18px', fontWeight: '600' }}>{'Guías relacionadas'}</h2>
+              <div style={{ marginTop: '72px', maxWidth: '760px' }}>
+                <h2 style={{ margin: '0 0 16px', fontSize: '18px', fontWeight: '600' }}>{'Guías relacionadas'}</h2>
                 <ul style={{ margin: '0', padding: '0', listStyle: 'none' }}>
                   {v.f.guides.map((g) => (
                     <li key={g.href} style={{ borderTop: '1px solid #E8DFDA' }}>
@@ -1797,7 +1798,7 @@ export default class FuncionPlantilla extends Logic {
           </section>{' '}
           <nav
             aria-label={'Más funciones'}
-            style={{ maxWidth: '1200px', margin: '0 auto', padding: '104px clamp(16px,4vw,40px) 0' }}
+            style={{ maxWidth: '1200px', margin: '0 auto', padding: '96px clamp(16px,4vw,40px) 0' }}
           >
             {' '}
             <div

@@ -132,7 +132,7 @@ export default function BlogBrowser({ groups, entries, downloadsCount, featured 
       <div style={{ paddingTop: '56px' }}>{featured}</div>
 
       {/* Library */}
-      <div ref={listRef} id="biblioteca" style={{ scrollMarginTop: '24px', paddingTop: '72px' }}>
+      <div ref={listRef} id="biblioteca" style={{ scrollMarginTop: '24px', paddingTop: '120px' }}>
         <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'flex-end', justifyContent: 'space-between', gap: '16px 32px' }}>
           <h2 style={{ margin: 0, fontSize: 'clamp(28px,3.4vw,40px)', letterSpacing: '-0.03em', fontWeight: 600 }}>
             Toda la biblioteca<span style={{ color: '#E0987A' }}>.</span>
@@ -155,7 +155,7 @@ export default function BlogBrowser({ groups, entries, downloadsCount, featured 
           const visible = items.filter(matches).length;
           const capped = interactive && browsing && items.length > PREVIEW;
           return (
-            <section key={g.id} id={g.id} hidden={visible === 0} aria-labelledby={`t-${g.id}`} style={{ marginTop: '36px', scrollMarginTop: '24px' }}>
+            <section key={g.id} id={g.id} hidden={visible === 0} aria-labelledby={`t-${g.id}`} style={{ marginTop: '56px', scrollMarginTop: '24px' }}>
               <h3 id={`t-${g.id}`} className="kn-group-h">
                 <span className="kn-group-dot" aria-hidden="true">
                   <Icon paths={GROUP_ICONS[g.id] || resourceIcons.fallback} size={18} stroke={1.8} />

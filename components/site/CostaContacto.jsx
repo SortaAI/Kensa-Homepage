@@ -1096,7 +1096,7 @@ export default class CostaContacto extends Logic {
                 </div>{' '}
               </div>{' '}
             </section>{' '}
-            <section style={{ marginTop: '96px', display: 'flex', flexWrap: 'wrap', gap: '48px 72px' }}>
+            <section style={{ marginTop: '120px', display: 'flex', flexWrap: 'wrap', gap: '48px 72px' }}>
               {' '}
               <div style={{ flex: '1.3 1 440px', minWidth: '0' }}>
                 {' '}
@@ -1185,7 +1185,7 @@ export default class CostaContacto extends Logic {
                 <p style={{ margin: '0', fontSize: '15px', lineHeight: '1.55', color: '#4B5D69' }}>
                   {'Escríbenos desde el teléfono del consultorio o sigue por correo.'}
                 </p>{' '}
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', marginTop: '12px' }}>
                   {' '}
                   <a
                     className={'kn-btn'}

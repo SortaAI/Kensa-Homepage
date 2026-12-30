@@ -514,7 +514,8 @@ export default class CostaComoFunciona extends Logic {
             data-rv={'1'}
             className={'wrap'}
             style={{
-              paddingTop: '128px',
+              paddingTop: '120px',
+              paddingBottom: '72px',
               display: 'flex',
               flexDirection: 'column',
               alignItems: 'center',
